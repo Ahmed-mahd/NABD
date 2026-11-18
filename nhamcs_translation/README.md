@@ -59,9 +59,15 @@ Fine-tuning Nile-Chat is optional: only if the pilot acceptance rate is low.
 
 NHAMCS public-use data: NCHS Data User's Agreement - statistical reporting and analysis only, no attempt to identify any person or establishment, no linkage with identifiable data. Confirm redistribution of the bilingual file with the supervisor before publishing.
 
-## Getting the data (not in this repository)
+## Data in this repository
 
-The record-level NHAMCS files are not committed. Download the 2022 ED public-use Stata file from the CDC
-(https://www.cdc.gov/nchs/ahcd/datasets_documentation_related.htm), put `ed2022-stata.dta` in `data/raw/`,
-then run steps 1-2 to regenerate `data/processed/`. The documentation (`doc22-ed-508.pdf`, `ed2022.do`),
-the lookups and the term dictionary are included.
+The repository is private and includes the NHAMCS 2022 ED public-use file (`data/raw/ed2022-stata.dta`) and the
+generated record files in `data/processed/`. NCHS data-use rules apply (statistical use only, no attempt to identify
+anyone). Confirm with the supervisor before making the repository or the bilingual file public. Source:
+https://www.cdc.gov/nchs/ahcd/datasets_documentation_related.htm
+
+## Working on Colab from GitHub
+
+Open `scripts/04_nilechat_colab.ipynb` in Colab (File -> Open notebook -> GitHub, tick "include private repos").
+In step 0a choose **Option B**: it clones this repo with a GitHub token. After each run, the last cell of
+step 0a pushes the new files (model runs, review sheets) back to the branch, so the next person can continue.
