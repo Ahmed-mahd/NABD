@@ -1,0 +1,88 @@
+﻿variable,group,label_en,value_label_set,n_value_labels,translate_values
+VMONTH,survey,Month of Visit,VMONTHF,12,True
+VDAYR,survey,Day of Week of Visit,VDAYRF,7,True
+ARRTIME,survey,Arrival time (military time),,0,False
+WAITTIME,survey,"Wait time to first provider (Physician/APRN/PA) contact, in minutes",WAITTIMEF,2,False
+LOS,survey,"If admitted, length of stay in hospital in days",LOSF,3,False
+PATWT,survey,Patient visit weight,,0,False
+CSTRATM,survey,Clustered CSTRATM -- masked,,0,False
+CPSUM,survey,Clustered CPSUM -- masked,,0,False
+REGION,survey,Geographic region,REGIONF,4,True
+MSA,survey,Metropolitan statistical area status,MSAF,2,True
+AGE,demographics,Patient age in years,AGEF,2,False
+AGER,demographics,Age recode,AGERF,6,True
+SEX,demographics,Patient sex,SEXF,2,True
+RACERETH,demographics,RACER and ETHNIC combination,RACERETHF,4,True
+RESIDNCE,demographics,Patient residence,RESIDF,6,True
+PAYTYPER,demographics,Recoded primary expected source of payment for this visit (based on hierarchy),PAYTYPERF,9,True
+ARREMS,arrival,Arrival by ambulance,ARREMSF,4,True
+AMBTRANSFER,arrival,Was the patient transferred from another hospital or urgent care facility?,AMBTRANF,5,True
+SEEN72,arrival,Was patient seen in this ED within the last 72 hours?,CONTRASTF,5,True
+EPISODE,arrival,Episode of care,EPISODEF,4,True
+IMMEDR,triage,Immediacy with which patient should be seen (unimputed),IMMEDRF,9,True
+TEMPF,triage,Initial vital signs: Temperature (Fahrenheit),TEMPFF,514,False
+PULSE,triage,Initial vital signs: Heart rate per minute,PULSEF,2,False
+RESPR,triage,Initial vital signs: Respiratory rate per minute,RESPRF,1,False
+BPSYS,triage,Initial vital signs: Blood pressure - Systolic,BPSYSF,1,False
+BPDIAS,triage,Initial vital signs: Blood pressure - Diastolic,BPDIASF,2,False
+POPCT,triage,Initial vital signs: Pulse oximetry (percent),POPCTF,1,False
+PAINSCALE,triage,Pain scale (0-10),PAINSCALEF,2,False
+RFV1,reasons,"Patient's complaint, symptom, or other reason for visit #1 - detailed category",RFVF,838,True
+RFV2,reasons,"Patient's complaint, symptom, or other reason for visit #2 - detailed category",RFVF,838,True
+RFV3,reasons,"Patient's complaint, symptom, or other reason for visit #3 - detailed category",RFVF,838,True
+RFV4,reasons,"Patient's complaint, symptom, or other reason for visit #4 - detailed category",RFVF,838,True
+RFV5,reasons,"Patient's complaint, symptom, or other reason for visit #5 - detailed category",RFVF,838,True
+INJURY,injury,"Is visit related to an injury/trauma, overdose/poisoning, or adverse effect of m",INJURYF,5,True
+INJPOISAD,injury,"Is visit related to an injury/trauma, overdose/poisoning or adverse effect of me",INJPOISADF,7,True
+INJURY72,injury,"Did the injury/trauma, overdose/poisoning, or adverse effect occur within 72 hou",INJURY72F,6,True
+INTENT15,injury,Is this injury/trauma or overdose/poisoning intentional or unintentional?,INTENT15F,5,True
+INJURY_ENC,injury,Type of encounter for injury visits,INJURYENCF,8,True
+CAUSE1,injury,"Cause #1 of injury/trauma, overdose/poisoning, or adverse effect  of medical/sur",ICD-10-CM,0,True
+CAUSE2,injury,"Cause #2 of injury/trauma, overdose/poisoning, or adverse effect  of medical/sur",ICD-10-CM,0,True
+CAUSE3,injury,"Cause #3 of injury/trauma, overdose/poisoning, or adverse effect  of medical/sur",ICD-10-CM,0,True
+DIAG1,diagnoses,Diagnosis #1,ICD-10-CM,0,True
+DIAG2,diagnoses,Diagnosis #2,ICD-10-CM,0,True
+DIAG3,diagnoses,Diagnosis #3,ICD-10-CM,0,True
+DIAG4,diagnoses,Diagnosis #4,ICD-10-CM,0,True
+DIAG5,diagnoses,Diagnosis #5,ICD-10-CM,0,True
+ETOHAB,chronic,"Does patient have: Alcohol misuse, abuse, or dependence",NOYESF,2,True
+ALZHD,chronic,Does patient have: Alzheimer's disease/Dementia,NOYESF,2,True
+ASTHMA,chronic,Does patient have: Asthma,NOYESF,2,True
+CANCER,chronic,Does patient have: Cancer,NOYESF,2,True
+CEBVD,chronic,Does patient have:  Cerebrovascular disease/History of stroke (CVA) or transient,NOYESF,2,True
+CKD,chronic,Does patient have: Chronic kidney disease (CKD),NOYESF,2,True
+COPD,chronic,Does patient have: Chronic obstructive pulmonary disease (COPD),NOYESF,2,True
+CHF,chronic,Does patient have: Congestive heart failure (CHF),NOYESF,2,True
+CAD,chronic,"Does patient have: Coronary artery disease (CAD), ischemic heart disease (IHD) o",NOYESF,2,True
+DEPRN,chronic,Does patient have: Depression,NOYESF,2,True
+DIABTYP1,chronic,Does patient have: Diabetes mellitus (DM) - Type I,NOYESF,2,True
+DIABTYP2,chronic,Does patient have: Diabetes mellitus (DM) - Type II,NOYESF,2,True
+DIABTYP0,chronic,Does patient have: Diabetes mellitus (DM) - Type unspecified,NOYESF,2,True
+ESRD,chronic,Does patient have: End-stage renal disease (ESRD),NOYESF,2,True
+HPE,chronic,"Does patient have: History of pulmonary embolism (PE), deep vein thrombosis (DVT",NOYESF,2,True
+EDHIV,chronic,Does patient have: HIV infection/AIDS,NOYESF,2,True
+HYPLIPID,chronic,Does patient have: Hyperlipidemia,NOYESF,2,True
+HTN,chronic,Does patient have: Hypertension,NOYESF,2,True
+OBESITY,chronic,Does patient have: Obesity (BMI >=30),NOYESF,2,True
+OSA,chronic,Does patient have: Obstructive sleep apnea (OSA),NOYESF,2,True
+OSTPRSIS,chronic,Does patient have: Osteoporosis,NOYESF,2,True
+SUBSTAB,chronic,Does patient have: Substance abuse or dependence,NOYESF,2,True
+NOCHRON,chronic,Does patient have: None of the above,PROCF,3,True
+TOTCHRON,chronic,Total number of chronic conditions,TOTPROCF,1,False
+NODISP,disposition,No answer to disposition item,NODISPF,2,True
+NOFU,disposition,No follow-up planned,NOYESF,2,True
+RETRNED,disposition,Return to ED,NOYESF,2,True
+RETREFFU,disposition,Return/refer to physician/clinic for FU,NOYESF,2,True
+LWBS,disposition,Left without being seen (LWBS),NOYESF,2,True
+LBTC,disposition,Left before treatment complete (LBTC),NOYESF,2,True
+LEFTAMA,disposition,Left AMA (against medical advice),NOYESF,2,True
+DOA,disposition,DOA,NOYESF,2,True
+DIEDED,disposition,Died in ED,NOYESF,2,True
+TRANNH,disposition,Return/Transfer to nursing home,NOYESF,2,True
+TRANPSYC,disposition,Transfer to psychiatric hospital,NOYESF,2,True
+TRANOTH,disposition,Transfer to non-psychiatric hospital,NOYESF,2,True
+ADMITHOS,disposition,Admit to this hospital,NOYESF,2,True
+OBSHOS,disposition,"Admit to observation unit, then hospitalized",NOYESF,2,True
+OBSDIS,disposition,"Admit to observation unit, then discharged",NOYESF,2,True
+OTHDISP,disposition,Other disposition,NOYESF,2,True
+ADMIT,disposition,Admitted to:,ADMITF,9,True

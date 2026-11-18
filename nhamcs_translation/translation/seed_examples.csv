@@ -1,0 +1,20 @@
+category,english,ar_msa,ar_eg,note
+reason_for_visit,Fever,حُمّى,سخونية / حرارة / جسمي سخن,DRAFT - needs clinician review
+reason_for_visit,Chest pain,ألم في الصدر,وجع في الصدر / صدري بيوجعني / صدري تاقل,DRAFT - needs clinician review
+reason_for_visit,Shortness of breath,ضيق في التنفس,ضيق نفس / نفسي مقطوع / مش عارف آخد نفسي,DRAFT - needs clinician review
+reason_for_visit,Vomiting,قيء,ترجيع / برجّع / عمال أرجّع,DRAFT - needs clinician review
+reason_for_visit,"Abdominal pain, cramps, spasms, NOS",ألم أو تقلصات أو تشنجات في البطن، غير محدد,وجع في البطن / مغص / بطني بتوجعني,DRAFT - needs clinician review
+reason_for_visit,Vertigo - dizziness,دُوار,دوخة / دايخ / الدنيا بتلف بيا,DRAFT - needs clinician review
+reason_for_visit,"Headache, pain in head",صداع، ألم في الرأس,صداع / راسي بتوجعني / وجع في الراس,DRAFT - needs clinician review
+reason_for_visit,Cough,سعال,كحة / بكح / عندي كحة,DRAFT - needs clinician review
+diagnosis_icd,"Chest pain, unspecified",ألم في الصدر، غير محدد,وجع في الصدر / صدري بيوجعني,DRAFT - needs clinician review
+diagnosis_icd,COVID-19,كوفيد-19,كورونا / كوفيد,DRAFT - needs clinician review
+diagnosis_icd,Essential (primary) hypertension,ارتفاع ضغط الدم الأساسي (الأولي),ضغط عالي / عندي ضغط,DRAFT - needs clinician review
+diagnosis_icd,Type 2 diabetes mellitus without complications,داء السكري من النوع 2 بدون مضاعفات,سكر / عندي السكر / سكر النوع التاني,DRAFT - needs clinician review
+injury_cause_icd,Unspecified fall,سقوط غير محدد,وقعة / وقعت,DRAFT - needs clinician review
+value_label,Immediate,فوري,,DRAFT - needs review
+value_label,Semi-urgent,شبه عاجل,,DRAFT - needs review
+value_label,Private residence,مسكن خاص,,DRAFT - needs review
+value_label,Blank,فارغ (لم يُسجَّل),,DRAFT - needs review
+value_label,Unknown,غير معروف,,DRAFT - needs review
+variable_name,Patient age in years,عمر المريض بالسنوات,,DRAFT - needs review

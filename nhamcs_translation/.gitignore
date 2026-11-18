@@ -1,0 +1,10 @@
+# record-level NHAMCS data: download from CDC and regenerate (see README)
+data/raw/*.dta
+data/processed/nhamcs2022_*.csv
+# generated / local
+__pycache__/
+_to_delete/
+translation/llm_runs/
+translation/finetune/
+adapters/
+~$*

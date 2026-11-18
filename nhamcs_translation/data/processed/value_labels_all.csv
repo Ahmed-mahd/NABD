@@ -1,0 +1,4021 @@
+﻿label_set,code,label_en
+YESNOUBF,-9,Blank
+YESNOUBF,-8,Unknown
+YESNOUBF,1,Yes
+YESNOUBF,2,No
+WAITTIMEF,-9,Blank
+WAITTIMEF,-7,Not Applicable
+VMONTHF,1,January
+VMONTHF,2,February
+VMONTHF,3,March
+VMONTHF,4,April
+VMONTHF,5,May
+VMONTHF,6,June
+VMONTHF,7,July
+VMONTHF,8,August
+VMONTHF,9,September
+VMONTHF,10,October
+VMONTHF,11,November
+VMONTHF,12,December
+VDAYRF,1,Sunday
+VDAYRF,2,Monday
+VDAYRF,3,Tuesday
+VDAYRF,4,Wednesday
+VDAYRF,5,Thursday
+VDAYRF,6,Friday
+VDAYRF,7,Saturday
+TOTPROCF,-9,'None' box and all item fields are blank
+TOTHRDIVRF,-9,Blank
+TOTHRDIVRF,-8,Unknown
+TOTHRDIVRF,-7,Not applicable
+TOTHRDIVRF,-6,Refused to answer
+TOTHRDIVRF,2,1-99 hours on diversion
+TOTHRDIVRF,3,100-499 hours on diversion
+TOTHRDIVRF,4,500 or more hours on diversion
+TOTHRDIVRF,5,Diversion data not available
+TOTDIAGF,-9,'None' box and all item fields are blank
+TEMPFF,-9,Blank
+TEMPFF,600,60.0
+TEMPFF,601,60.1
+TEMPFF,602,60.2
+TEMPFF,603,60.3
+TEMPFF,604,60.4
+TEMPFF,605,60.5
+TEMPFF,606,60.6
+TEMPFF,607,60.7
+TEMPFF,608,60.8
+TEMPFF,609,60.9
+TEMPFF,610,61.0
+TEMPFF,611,61.1
+TEMPFF,612,61.2
+TEMPFF,613,61.3
+TEMPFF,614,61.4
+TEMPFF,615,61.5
+TEMPFF,616,61.6
+TEMPFF,617,61.7
+TEMPFF,618,61.8
+TEMPFF,619,61.9
+TEMPFF,620,62.0
+TEMPFF,621,62.1
+TEMPFF,622,62.2
+TEMPFF,623,62.3
+TEMPFF,624,62.4
+TEMPFF,625,62.5
+TEMPFF,626,62.6
+TEMPFF,627,62.7
+TEMPFF,628,62.8
+TEMPFF,629,62.9
+TEMPFF,630,63.0
+TEMPFF,631,63.1
+TEMPFF,632,63.2
+TEMPFF,633,63.3
+TEMPFF,634,63.4
+TEMPFF,635,63.5
+TEMPFF,636,63.6
+TEMPFF,637,63.7
+TEMPFF,638,63.8
+TEMPFF,639,63.9
+TEMPFF,640,64.0
+TEMPFF,641,64.1
+TEMPFF,642,64.2
+TEMPFF,643,64.3
+TEMPFF,644,64.4
+TEMPFF,645,64.5
+TEMPFF,646,64.6
+TEMPFF,647,64.7
+TEMPFF,648,64.8
+TEMPFF,649,64.9
+TEMPFF,650,65.0
+TEMPFF,651,65.1
+TEMPFF,652,65.2
+TEMPFF,653,65.3
+TEMPFF,654,65.4
+TEMPFF,655,65.5
+TEMPFF,656,65.6
+TEMPFF,657,65.7
+TEMPFF,658,65.8
+TEMPFF,659,65.9
+TEMPFF,660,65.0
+TEMPFF,661,66.1
+TEMPFF,662,66.2
+TEMPFF,663,66.3
+TEMPFF,664,66.4
+TEMPFF,665,66.5
+TEMPFF,666,66.6
+TEMPFF,667,66.7
+TEMPFF,668,66.8
+TEMPFF,669,66.9
+TEMPFF,670,67.0
+TEMPFF,671,67.1
+TEMPFF,672,67.2
+TEMPFF,673,67.3
+TEMPFF,674,67.4
+TEMPFF,675,67.5
+TEMPFF,676,67.6
+TEMPFF,677,67.7
+TEMPFF,678,67.8
+TEMPFF,679,67.9
+TEMPFF,680,68.0
+TEMPFF,681,68.1
+TEMPFF,682,68.2
+TEMPFF,683,68.3
+TEMPFF,684,68.4
+TEMPFF,685,68.5
+TEMPFF,686,68.6
+TEMPFF,687,68.7
+TEMPFF,688,68.8
+TEMPFF,689,68.9
+TEMPFF,690,69.0
+TEMPFF,691,69.1
+TEMPFF,692,69.2
+TEMPFF,693,69.3
+TEMPFF,694,69.4
+TEMPFF,695,69.5
+TEMPFF,696,69.6
+TEMPFF,697,69.7
+TEMPFF,698,69.8
+TEMPFF,699,69.9
+TEMPFF,700,70.0
+TEMPFF,701,70.1
+TEMPFF,702,70.2
+TEMPFF,703,70.3
+TEMPFF,704,70.4
+TEMPFF,705,70.5
+TEMPFF,706,70.6
+TEMPFF,707,70.7
+TEMPFF,708,70.8
+TEMPFF,709,70.9
+TEMPFF,710,71.0
+TEMPFF,711,71.1
+TEMPFF,712,71.2
+TEMPFF,713,71.3
+TEMPFF,714,71.4
+TEMPFF,715,71.5
+TEMPFF,716,71.6
+TEMPFF,717,71.7
+TEMPFF,718,71.8
+TEMPFF,719,71.9
+TEMPFF,720,72.0
+TEMPFF,721,72.1
+TEMPFF,722,72.2
+TEMPFF,723,72.3
+TEMPFF,724,72.4
+TEMPFF,725,72.5
+TEMPFF,726,72.6
+TEMPFF,727,72.7
+TEMPFF,728,72.8
+TEMPFF,729,72.9
+TEMPFF,730,73.0
+TEMPFF,731,73.1
+TEMPFF,732,73.2
+TEMPFF,733,73.3
+TEMPFF,734,73.4
+TEMPFF,735,73.5
+TEMPFF,736,73.6
+TEMPFF,737,73.7
+TEMPFF,738,73.8
+TEMPFF,739,73.9
+TEMPFF,740,74.0
+TEMPFF,741,74.1
+TEMPFF,742,74.2
+TEMPFF,743,74.3
+TEMPFF,744,74.4
+TEMPFF,745,74.5
+TEMPFF,746,74.6
+TEMPFF,747,74.7
+TEMPFF,748,74.8
+TEMPFF,749,74.9
+TEMPFF,750,75.0
+TEMPFF,751,75.1
+TEMPFF,752,75.2
+TEMPFF,753,75.3
+TEMPFF,754,75.4
+TEMPFF,755,75.5
+TEMPFF,756,75.6
+TEMPFF,757,75.7
+TEMPFF,758,75.8
+TEMPFF,759,75.9
+TEMPFF,760,76.0
+TEMPFF,761,76.1
+TEMPFF,762,76.2
+TEMPFF,763,76.3
+TEMPFF,764,76.4
+TEMPFF,765,76.5
+TEMPFF,766,76.6
+TEMPFF,767,76.7
+TEMPFF,768,76.8
+TEMPFF,769,76.9
+TEMPFF,770,77.0
+TEMPFF,771,77.1
+TEMPFF,772,77.2
+TEMPFF,773,77.3
+TEMPFF,774,77.4
+TEMPFF,775,77.5
+TEMPFF,776,77.6
+TEMPFF,777,77.7
+TEMPFF,778,77.8
+TEMPFF,779,77.9
+TEMPFF,780,78.0
+TEMPFF,781,78.1
+TEMPFF,782,78.2
+TEMPFF,783,78.3
+TEMPFF,784,78.4
+TEMPFF,785,78.5
+TEMPFF,786,78.6
+TEMPFF,787,78.7
+TEMPFF,788,78.8
+TEMPFF,789,78.9
+TEMPFF,790,79.0
+TEMPFF,791,79.1
+TEMPFF,792,79.2
+TEMPFF,793,79.3
+TEMPFF,794,79.4
+TEMPFF,795,79.5
+TEMPFF,796,79.6
+TEMPFF,797,79.7
+TEMPFF,798,79.8
+TEMPFF,799,79.9
+TEMPFF,800,80.0
+TEMPFF,801,80.1
+TEMPFF,802,80.2
+TEMPFF,803,80.3
+TEMPFF,804,80.4
+TEMPFF,805,80.5
+TEMPFF,806,80.6
+TEMPFF,807,80.7
+TEMPFF,808,80.8
+TEMPFF,809,80.9
+TEMPFF,810,81.0
+TEMPFF,811,81.1
+TEMPFF,812,81.2
+TEMPFF,813,81.3
+TEMPFF,814,81.4
+TEMPFF,815,81.5
+TEMPFF,816,81.6
+TEMPFF,817,81.7
+TEMPFF,818,81.8
+TEMPFF,819,81.9
+TEMPFF,820,82.0
+TEMPFF,821,82.1
+TEMPFF,822,82.2
+TEMPFF,823,82.3
+TEMPFF,824,82.4
+TEMPFF,825,82.5
+TEMPFF,826,82.6
+TEMPFF,827,82.7
+TEMPFF,828,82.8
+TEMPFF,829,82.9
+TEMPFF,830,83.0
+TEMPFF,831,83.1
+TEMPFF,832,83.2
+TEMPFF,833,83.3
+TEMPFF,834,83.4
+TEMPFF,835,83.5
+TEMPFF,836,83.6
+TEMPFF,837,83.7
+TEMPFF,838,83.8
+TEMPFF,839,83.9
+TEMPFF,840,84.0
+TEMPFF,841,84.1
+TEMPFF,842,84.2
+TEMPFF,843,84.3
+TEMPFF,844,84.4
+TEMPFF,845,84.5
+TEMPFF,846,84.6
+TEMPFF,847,84.7
+TEMPFF,848,84.8
+TEMPFF,849,84.9
+TEMPFF,850,85.0
+TEMPFF,851,85.1
+TEMPFF,852,85.2
+TEMPFF,853,85.3
+TEMPFF,854,85.4
+TEMPFF,855,85.5
+TEMPFF,856,85.6
+TEMPFF,857,85.7
+TEMPFF,858,85.8
+TEMPFF,859,85.9
+TEMPFF,860,86.0
+TEMPFF,861,86.1
+TEMPFF,862,86.2
+TEMPFF,863,86.3
+TEMPFF,864,86.4
+TEMPFF,865,86.5
+TEMPFF,866,86.6
+TEMPFF,867,86.7
+TEMPFF,868,86.8
+TEMPFF,869,86.9
+TEMPFF,870,87.0
+TEMPFF,871,87.1
+TEMPFF,872,87.2
+TEMPFF,873,87.3
+TEMPFF,874,87.4
+TEMPFF,875,87.5
+TEMPFF,876,87.6
+TEMPFF,877,87.7
+TEMPFF,878,87.8
+TEMPFF,879,87.9
+TEMPFF,880,88.0
+TEMPFF,881,88.1
+TEMPFF,882,88.2
+TEMPFF,883,88.3
+TEMPFF,884,88.4
+TEMPFF,885,88.5
+TEMPFF,886,88.6
+TEMPFF,887,88.7
+TEMPFF,888,88.8
+TEMPFF,889,88.9
+TEMPFF,890,89.0
+TEMPFF,891,89.1
+TEMPFF,892,89.2
+TEMPFF,893,89.3
+TEMPFF,894,89.4
+TEMPFF,895,89.5
+TEMPFF,896,89.6
+TEMPFF,897,89.7
+TEMPFF,898,89.8
+TEMPFF,899,89.9
+TEMPFF,900,90.0
+TEMPFF,901,90.1
+TEMPFF,902,90.2
+TEMPFF,903,90.3
+TEMPFF,904,90.4
+TEMPFF,905,90.5
+TEMPFF,906,90.6
+TEMPFF,907,90.7
+TEMPFF,908,90.8
+TEMPFF,909,90.9
+TEMPFF,910,91.0
+TEMPFF,911,91.1
+TEMPFF,912,91.2
+TEMPFF,913,91.3
+TEMPFF,914,91.4
+TEMPFF,915,91.5
+TEMPFF,916,91.6
+TEMPFF,917,91.7
+TEMPFF,918,91.8
+TEMPFF,919,91.9
+TEMPFF,920,92.0
+TEMPFF,921,92.1
+TEMPFF,922,92.2
+TEMPFF,923,92.3
+TEMPFF,924,92.4
+TEMPFF,925,92.5
+TEMPFF,926,92.6
+TEMPFF,927,92.7
+TEMPFF,928,92.8
+TEMPFF,929,92.9
+TEMPFF,930,93.0
+TEMPFF,931,93.1
+TEMPFF,932,93.2
+TEMPFF,933,93.3
+TEMPFF,934,93.4
+TEMPFF,935,93.5
+TEMPFF,936,93.6
+TEMPFF,937,93.7
+TEMPFF,938,93.8
+TEMPFF,939,93.9
+TEMPFF,940,94.0
+TEMPFF,941,94.1
+TEMPFF,942,94.2
+TEMPFF,943,94.3
+TEMPFF,944,94.4
+TEMPFF,945,94.5
+TEMPFF,946,94.6
+TEMPFF,947,94.7
+TEMPFF,948,94.8
+TEMPFF,949,94.9
+TEMPFF,950,95.0
+TEMPFF,951,95.1
+TEMPFF,952,95.2
+TEMPFF,953,95.3
+TEMPFF,954,95.4
+TEMPFF,955,95.5
+TEMPFF,956,95.6
+TEMPFF,957,95.7
+TEMPFF,958,95.8
+TEMPFF,959,95.9
+TEMPFF,960,96.0
+TEMPFF,961,96.1
+TEMPFF,962,96.2
+TEMPFF,963,96.3
+TEMPFF,964,96.4
+TEMPFF,965,96.5
+TEMPFF,966,96.6
+TEMPFF,967,96.7
+TEMPFF,968,96.8
+TEMPFF,969,96.9
+TEMPFF,970,97.0
+TEMPFF,971,97.1
+TEMPFF,972,97.2
+TEMPFF,973,97.3
+TEMPFF,974,97.4
+TEMPFF,975,97.5
+TEMPFF,976,97.6
+TEMPFF,977,97.7
+TEMPFF,978,97.8
+TEMPFF,979,97.9
+TEMPFF,980,98.0
+TEMPFF,981,98.1
+TEMPFF,982,98.2
+TEMPFF,983,98.3
+TEMPFF,984,98.4
+TEMPFF,985,98.5
+TEMPFF,986,98.6
+TEMPFF,987,98.7
+TEMPFF,988,98.8
+TEMPFF,989,98.9
+TEMPFF,990,99.0
+TEMPFF,991,99.1
+TEMPFF,992,99.2
+TEMPFF,993,99.3
+TEMPFF,994,99.4
+TEMPFF,995,99.5
+TEMPFF,996,99.6
+TEMPFF,997,99.7
+TEMPFF,998,99.8
+TEMPFF,999,99.9
+TEMPFF,1000,100.0
+TEMPFF,1001,100.1
+TEMPFF,1002,100.2
+TEMPFF,1003,100.3
+TEMPFF,1004,100.4
+TEMPFF,1005,100.5
+TEMPFF,1006,100.6
+TEMPFF,1007,100.7
+TEMPFF,1008,100.8
+TEMPFF,1009,100.9
+TEMPFF,1010,100.0
+TEMPFF,1011,101.1
+TEMPFF,1012,101.2
+TEMPFF,1013,101.3
+TEMPFF,1014,101.4
+TEMPFF,1015,101.5
+TEMPFF,1016,101.6
+TEMPFF,1017,101.7
+TEMPFF,1018,101.8
+TEMPFF,1019,101.9
+TEMPFF,1020,102.0
+TEMPFF,1021,102.1
+TEMPFF,1022,102.2
+TEMPFF,1023,102.3
+TEMPFF,1024,102.4
+TEMPFF,1025,102.5
+TEMPFF,1026,102.6
+TEMPFF,1027,102.7
+TEMPFF,1028,102.8
+TEMPFF,1029,102.9
+TEMPFF,1030,103.0
+TEMPFF,1031,103.1
+TEMPFF,1032,103.2
+TEMPFF,1033,103.3
+TEMPFF,1034,103.4
+TEMPFF,1035,103.5
+TEMPFF,1036,103.6
+TEMPFF,1037,103.7
+TEMPFF,1038,103.8
+TEMPFF,1039,103.9
+TEMPFF,1040,104.0
+TEMPFF,1041,104.1
+TEMPFF,1042,104.2
+TEMPFF,1043,104.3
+TEMPFF,1044,104.4
+TEMPFF,1045,104.5
+TEMPFF,1046,104.6
+TEMPFF,1047,104.7
+TEMPFF,1048,104.8
+TEMPFF,1049,104.9
+TEMPFF,1050,105.0
+TEMPFF,1051,105.1
+TEMPFF,1052,105.2
+TEMPFF,1053,105.3
+TEMPFF,1054,105.4
+TEMPFF,1055,105.5
+TEMPFF,1056,105.6
+TEMPFF,1057,105.7
+TEMPFF,1058,105.8
+TEMPFF,1059,105.9
+TEMPFF,1060,106.0
+TEMPFF,1061,106.1
+TEMPFF,1062,106.2
+TEMPFF,1063,106.3
+TEMPFF,1064,106.4
+TEMPFF,1065,106.5
+TEMPFF,1066,106.6
+TEMPFF,1067,106.7
+TEMPFF,1068,106.8
+TEMPFF,1069,106.9
+TEMPFF,1070,107.0
+TEMPFF,1071,107.1
+TEMPFF,1072,107.2
+TEMPFF,1073,107.3
+TEMPFF,1074,107.4
+TEMPFF,1075,107.5
+TEMPFF,1076,107.6
+TEMPFF,1077,107.7
+TEMPFF,1078,107.8
+TEMPFF,1079,107.9
+TEMPFF,1080,108.0
+TEMPFF,1081,108.1
+TEMPFF,1082,108.2
+TEMPFF,1083,108.3
+TEMPFF,1084,108.4
+TEMPFF,1085,108.5
+TEMPFF,1086,108.6
+TEMPFF,1087,108.7
+TEMPFF,1088,108.8
+TEMPFF,1089,108.9
+TEMPFF,1090,109.0
+TEMPFF,1091,109.1
+TEMPFF,1092,109.2
+TEMPFF,1093,109.3
+TEMPFF,1094,109.4
+TEMPFF,1095,109.5
+TEMPFF,1096,109.6
+TEMPFF,1097,109.7
+TEMPFF,1098,109.8
+TEMPFF,1099,109.9
+TEMPFF,1100,110.0
+TEMPFF,1101,110.1
+TEMPFF,1102,110.2
+TEMPFF,1103,110.3
+TEMPFF,1104,110.4
+TEMPFF,1105,110.5
+TEMPFF,1106,110.6
+TEMPFF,1107,110.7
+TEMPFF,1108,110.8
+TEMPFF,1109,110.9
+TEMPFF,1110,111.0
+TEMPFF,1111,111.1
+TEMPFF,1112,111.2
+SURGDAYF,-9,Blank
+SURGDAYF,-8,Unknown
+STAY24F,1,Patient was discharged from ED in more than 24 hours
+STAY24F,2,Patient was discharged from ED in 24 hours or less
+STAY24F,3,Missing data for ED discharge date and/or time
+SEXF,1,Female
+SEXF,2,Male
+SETTYPF,1,NAMCS
+SETTYPF,2,NHAMCS - OPD
+SETTYPF,3,NHAMCS - ED
+RFVF,10050,Chills
+RFVF,10100,Fever
+RFVF,10120,Other symptoms of body temperature
+RFVF,10121,Feeling cold
+RFVF,10122,Feeling hot
+RFVF,10123,Feeling hot and cold
+RFVF,10150,"Tiredness, exhaustion"
+RFVF,10200,General weakness
+RFVF,10250,General ill feeling
+RFVF,10300,Fainting (syncope)
+RFVF,10350,Symptoms of fluid abnormalities
+RFVF,10351,Edema
+RFVF,10352,"Excessive sweating, perspiration"
+RFVF,10353,Excessive thirst
+RFVF,10400,Weight gain
+RFVF,10450,Weight loss
+RFVF,10451,Recent weight loss
+RFVF,10452,Underweight
+RFVF,10460,"Symptoms of face, not elsewhere class..."
+RFVF,10500,Chest pain and related symptoms
+RFVF,10501,Chest pain
+RFVF,10502,"Chest discomfort, pressure, tightness"
+RFVF,10503,Burning sensation in the chest
+RFVF,10550,"Pain, specified site not referable to..."
+RFVF,10551,Rib pain
+RFVF,10552,"Side pain, flank pain"
+RFVF,10553,Groin pain
+RFVF,10554,Facial pain
+RFVF,10600,"Pain and related symptoms, generalize..."
+RFVF,10601,"Pain, unspecified"
+RFVF,10602,"Cramps, spasms, site unspecified"
+RFVF,10603,"Stiffness, site unspecified"
+RFVF,10650,"Tumor or mass, site unspecified"
+RFVF,10651,"Internal mass, NOS"
+RFVF,10660,"Lesion, Internal, NOS (excludes brain and skin)"
+RFVF,10700,"Bleeding, multiple or unspecified sites"
+RFVF,10750,Symptoms of growth and developmental ...
+RFVF,10751,Lack of growth
+RFVF,10752,Excessive growth
+RFVF,10800,"General symptoms of infants, NEC"
+RFVF,10801,"Infant crying too much, fussy, fidget..."
+RFVF,10802,"Infant regurgitation, spitting up"
+RFVF,10803,Infant feeding problem
+RFVF,10850,General or unspecified nonviral infec...
+RFVF,10900,"Allergy, NOS"
+RFVF,10950,Disorders of motor functions
+RFVF,10960,"Dyslexia, NOS"
+RFVF,11000,Anxiety and nervousness
+RFVF,11050,Fears and phobias
+RFVF,11100,Depression
+RFVF,11150,Anger
+RFVF,11200,Problems with identity and self-esteem
+RFVF,11230,Transgender
+RFVF,11250,Restlessness
+RFVF,11300,Behavioral disturbances
+RFVF,11301,Antisocial behavior
+RFVF,11302,Hostile behavior
+RFVF,11303,Hysterical behavior
+RFVF,11304,Temper problems
+RFVF,11305,Obsessions and compulsions
+RFVF,11350,Disturbances of sleep
+RFVF,11351,Insomnia
+RFVF,11352,Sleepiness (hypersomnia)
+RFVF,11353,Nightmares
+RFVF,11354,Sleepwalking
+RFVF,11355,Sleep apnea
+RFVF,11400,Smoking problems
+RFVF,11450,Alcohol-related problems
+RFVF,11500,Abnormal drug usage
+RFVF,11501,"Substance abuse, NOS"
+RFVF,11550,Delusions or hallucinations
+RFVF,11600,Psychosexual disorders
+RFVF,11601,"Frigidity, loss of sex drive, lack of..."
+RFVF,11602,"Homosexuality, concerns with"
+RFVF,11603,Impotence
+RFVF,11604,Premature ejaculation
+RFVF,11605,"Masturbation excessive, concerns about"
+RFVF,11606,"Orgasm, problem with"
+RFVF,11607,Preoccupation with sex
+RFVF,11650,Oth symptoms/problems relat to psycho...
+RFVF,11651,Nailbiting
+RFVF,11652,Thumbsucking
+RFVF,12000,Abnormal involuntary movements
+RFVF,12050,Convulsions
+RFVF,12070,"Symptoms of head, NEC"
+RFVF,12100,"Headache, pain in head"
+RFVF,12101,Tension headache
+RFVF,12150,"Memory, disturbances of"
+RFVF,12200,Disturbances of sensation
+RFVF,12201,Loss of feeling (anesthesia)
+RFVF,12202,Increased sensation (hyperesthesia)
+RFVF,12203,Abnormal sensation (paresthesia)
+RFVF,12204,"Other disturbances of sense, includin..."
+RFVF,12250,Vertigo - dizziness
+RFVF,12300,Weakness (neurologic)
+RFVF,12350,"Disorders of speech, speech disturbance"
+RFVF,12351,"Stuttering, stammering"
+RFVF,12352,Slurring
+RFVF,12400,Other symptoms referable to the nervo...
+RFVF,12600,Abnormal pulsations and palpitations
+RFVF,12601,Increased heartbeat
+RFVF,12602,Decreased heartbeat
+RFVF,12603,Irregular heartbeat
+RFVF,12650,Heart pain
+RFVF,12700,Other symptoms of the heart
+RFVF,12750,Symptoms of lymph glands (or nodes)
+RFVF,12751,Swollen or enlarged glands
+RFVF,12752,Sore glands
+RFVF,12800,Other symptoms ref to the cardiovas/l...
+RFVF,12801,Poor circulation
+RFVF,12802,"Pallor, paleness"
+RFVF,12803,"Flushed, blushing"
+RFVF,13050,Vision dysfunctions
+RFVF,13051,Blindness and half vision
+RFVF,13052,Diminished vision
+RFVF,13053,Extraneous vision
+RFVF,13054,Double vision (diplopia)
+RFVF,13100,Discharge from eye
+RFVF,13101,Discharge from eye--bleeding
+RFVF,13102,"Discharge from eye--tearing, watering..."
+RFVF,13103,"Discharge from eye--pus, matter, whit..."
+RFVF,13150,Eye infection and inflammation
+RFVF,13151,Pinkeye
+RFVF,13200,Abnormal sensations of the eye
+RFVF,13201,Eye pain
+RFVF,13202,Eye itching
+RFVF,13203,Eye burning
+RFVF,13204,Eye strain
+RFVF,13250,Abnormal eye movements
+RFVF,13251,Abnormal retraction of eye
+RFVF,13252,Cross-eyed
+RFVF,13253,Pupils unequal
+RFVF,13254,Deviation of eyes
+RFVF,13300,Abnormal appearance of eyes
+RFVF,13301,Abnormal color of eyes
+RFVF,13302,Protrusion (exophthalmos) of eyes
+RFVF,13303,"Cloudy, dull, hazy appearance of eyes"
+RFVF,13350,Other and unspecified symptoms refera...
+RFVF,13351,Contact lens problems
+RFVF,13352,Allergy problems referable to eye
+RFVF,13353,Swelling of eyes
+RFVF,13400,Symptoms of eyelids
+RFVF,13401,"Infection, inflammation, swelling of ..."
+RFVF,13402,Itching of eyelids
+RFVF,13403,Mass or growth of eyelids
+RFVF,13404,Abnormal movement of eyelids
+RFVF,13450,Hearing dysfunctions
+RFVF,13451,Diminished hearing
+RFVF,13452,Heightened or acute hearing
+RFVF,13453,Extraneous hearing
+RFVF,13500,Discharge from ear
+RFVF,13501,Bleeding of ear
+RFVF,13502,Pus (purulent drainage) from ear
+RFVF,13503,Swimmer's ear
+RFVF,13550,"Earache, or ear infection"
+RFVF,13551,"Earache, pain"
+RFVF,13552,Ear infection
+RFVF,13600,Plugged feeling in ear
+RFVF,13650,Other and unspecified symptoms refera...
+RFVF,13651,Itching of ears
+RFVF,13652,Growths or mass of ears
+RFVF,13653,"Pulling at ears, picking at ears"
+RFVF,13654,"Abnormal size or shape of ears, ears..."
+RFVF,14000,Nasal congestion
+RFVF,14050,Other symptoms of nose
+RFVF,14051,Nosebleed (epistaxis)
+RFVF,14052,Sore in nose
+RFVF,14053,Inflammation and swelling of nose
+RFVF,14054,Problem with appearance of nose
+RFVF,14100,Sinus problems
+RFVF,14101,Sinus pain and pressure
+RFVF,14102,"Sinus inflammation, infection"
+RFVF,14103,Sinus congestion
+RFVF,14150,Shortness of breath
+RFVF,14200,Labored or difficult breathing (dyspnea)
+RFVF,14250,Wheezing
+RFVF,14300,"Breathing problems, NEC"
+RFVF,14301,"Disorders of respiratory sound, NEC"
+RFVF,14302,Rapid breathing (hyperventilation)
+RFVF,14350,Sneezing
+RFVF,14400,Cough
+RFVF,14450,"Head cold, upper respiratory infectio..."
+RFVF,14500,General viral infection
+RFVF,14501,Flu
+RFVF,14550,Symptoms referable to throat
+RFVF,14551,Throat soreness
+RFVF,14552,Throat pain
+RFVF,14553,Throat infection
+RFVF,14554,"Throat irritation, scratch, tickle"
+RFVF,14555,Throat swelling
+RFVF,14556,Throat lump or mass
+RFVF,14600,Symptoms referable to tonsils
+RFVF,14700,Abnormalities of sputum or phlegm
+RFVF,14701,Coughing up blood
+RFVF,14702,Pus in sputum
+RFVF,14703,Excessive sputum
+RFVF,14750,Congestion in chest
+RFVF,14800,Disorders of voice
+RFVF,14801,"Hoarseness, loss of voice"
+RFVF,14802,Hypernasality
+RFVF,14850,Other symptoms referable to the respi...
+RFVF,14851,Lung pain
+RFVF,14852,Lung infection
+RFVF,15000,Symptoms of teeth and gums
+RFVF,15001,Toothache
+RFVF,15002,Gum pain
+RFVF,15003,Bleeding gums
+RFVF,15010,"Symptoms of the jaw, NOS"
+RFVF,15011,"Symptoms of the jaw, swelling"
+RFVF,15012,"Symptoms of the jaw, lump or mass"
+RFVF,15050,Symptoms referable to lips
+RFVF,15051,"Cracked, bleeding, dry lips"
+RFVF,15052,Abnormal color of lips
+RFVF,15053,Cold sore
+RFVF,15100,Symptoms referable to mouth
+RFVF,15101,"Mouth pain, burning, soreness"
+RFVF,15102,Mouth bleeding
+RFVF,15103,Mouth dryness
+RFVF,15104,"Mouth ulcer, sore"
+RFVF,15150,Symptoms referable to tongue
+RFVF,15151,Tongue pain
+RFVF,15152,Tongue bleeding
+RFVF,15153,"Tongue inflammation, infection, swelling"
+RFVF,15154,"Abnormal color, ridges, coated tongue"
+RFVF,15200,Difficulty in swallowing (dysphagia)
+RFVF,15250,Nausea
+RFVF,15300,Vomiting
+RFVF,15350,Heartburn and indigestion (dyspepsia)
+RFVF,15400,Gastrointestinal infection
+RFVF,15450,"Stomach and abdominal pain, cramps an..."
+RFVF,15451,"Abdominal pain, cramps, spasms, NOS"
+RFVF,15452,"Lower abdominal pain, cramps, spasms,"
+RFVF,15453,"Upper abdominal pain, cramps, spasms"
+RFVF,15650,Change in abdominal size
+RFVF,15651,"Abdominal distention, fullness, NOS"
+RFVF,15652,Abdominal mass or tumor
+RFVF,15653,"Abdominal swelling, NOS"
+RFVF,15700,"Appetite, abnormal"
+RFVF,15701,Excessive appetite
+RFVF,15702,Decreased appetite
+RFVF,15750,Difficulty eating
+RFVF,15800,Gastrointestinal bleeding
+RFVF,15801,Blood in stool (melena)
+RFVF,15802,Vomiting blood (hematemesis)
+RFVF,15850,Flatulence
+RFVF,15900,Constipation
+RFVF,15950,Diarrhea
+RFVF,16000,Other symptoms or changes in bowel fu...
+RFVF,16001,Discharge in stools
+RFVF,16002,Worms
+RFVF,16003,"Changes in size, color, shape, or odo..."
+RFVF,16004,Incontinence of stool
+RFVF,16050,Symptoms referable to anus-rectum
+RFVF,16051,Anal-rectal pain
+RFVF,16052,Anal-rectal bleeding
+RFVF,16053,Anal-rectal swelling or mass
+RFVF,16054,Anal-rectal itching
+RFVF,16100,"Symptoms of liver, gallbladder, and b..."
+RFVF,16101,"Pain of liver, gallbladder, and bilia..."
+RFVF,16102,Jaundice
+RFVF,16150,Other and unspecified symptoms refera...
+RFVF,16400,Abnormalities of urine
+RFVF,16401,Blood in urine (hematuria)
+RFVF,16402,Pus in urine
+RFVF,16403,Unusual color or odor of urine
+RFVF,16450,Frequency and urgency of urination
+RFVF,16451,"Excessive urination, night (nocturia)"
+RFVF,16500,Painful urination
+RFVF,16550,Incontinence of urine (enuresis)
+RFVF,16551,"Involuntary urination, can't hold uri..."
+RFVF,16552,Bedwetting
+RFVF,16600,Other urinary dysfunctions
+RFVF,16601,Retention of urine
+RFVF,16602,Urinary hesitancy
+RFVF,16603,Large volume of urine
+RFVF,16604,Small volume of urine
+RFVF,16650,Symptoms of bladder
+RFVF,16651,Bladder pain
+RFVF,16652,Bladder infection
+RFVF,16653,Bladder mass
+RFVF,16700,Symptoms of the kidneys
+RFVF,16701,Kidney pain
+RFVF,16702,Kidney infection
+RFVF,16703,Symptoms of the kidneys -- mass
+RFVF,16750,"Urinary tract infection, NOS"
+RFVF,16800,Other symptoms referable to urinary t...
+RFVF,17000,Symptoms of penis
+RFVF,17001,"Pain, aching, soreness, tenderness, p..."
+RFVF,17002,"Infection, inflammation, swelling of ..."
+RFVF,17003,"Lumps, bumps, growths, warts of penis"
+RFVF,17050,Penile discharge
+RFVF,17100,Symptoms of prostate
+RFVF,17101,Swelling of prostate
+RFVF,17102,Infection of prostate
+RFVF,17150,Symptoms of the scrotum and testes
+RFVF,17151,"Pain, aching, tenderness of the scrot..."
+RFVF,17152,"Swelling, inflammation of the scrotum..."
+RFVF,17153,"Growths, warts, lumps, bumps of the s..."
+RFVF,17154,"Itching, jock itch of the scrotum and..."
+RFVF,17200,Other symptoms of male reproductive s...
+RFVF,17300,Absence of menstruation (amenorrhea)
+RFVF,17350,Irregularity of menstrual interval
+RFVF,17351,Frequent menstrual interval
+RFVF,17352,Infrequent menstrual interval
+RFVF,17353,Unpredictable menstrual interval
+RFVF,17400,Irregularity of menstrual flow
+RFVF,17401,Excessively heavy (menorrhagia) menst...
+RFVF,17402,Scanty flow (oligomenorrhea) menstrua...
+RFVF,17403,"Abnormal material in menstrual flow, ..."
+RFVF,17450,"Menstrual symptoms, other and unspeci..."
+RFVF,17451,Premenstrual symptoms
+RFVF,17452,Painful menstruation (dysmenorrhea)
+RFVF,17500,Menopausal symptoms
+RFVF,17501,Early or late onset of menopause
+RFVF,17502,Vasomotor symptoms-hot flashes
+RFVF,17503,"Emotional symptoms, change of life pr..."
+RFVF,17550,Uterine and vaginal bleeding
+RFVF,17551,Intermenstrual bleeding (metrorrhagia)
+RFVF,17552,Postmenopausal bleeding
+RFVF,17553,"Postcoital bleeding, female"
+RFVF,17600,Vaginal discharge
+RFVF,17650,Other vaginal symptoms
+RFVF,17651,Vaginal pain
+RFVF,17652,Vaginal infection
+RFVF,17653,"Vaginal itching, burning"
+RFVF,17654,Vaginal dryness
+RFVF,17700,Vulvar disorders
+RFVF,17701,"Vulvar itching and irritation, swelling"
+RFVF,17702,"Vulvar mass, lump"
+RFVF,17703,"Vulvar growth, wart, cyst, ulcer, sore"
+RFVF,17750,Pelvic symptoms
+RFVF,17751,Pelvic pain
+RFVF,17752,Pelvic pressure or dropping sensation
+RFVF,17753,"Pelvic infection, inflammation"
+RFVF,17900,Problems of pregnancy
+RFVF,17901,Pain during pregnancy
+RFVF,17902,"Spotting, bleeding during pregnancy"
+RFVF,17903,Symptoms of onset of labor
+RFVF,17910,Postpartum problems
+RFVF,17950,Other symptoms referable to the femal...
+RFVF,18000,Pain or soreness of breast
+RFVF,18050,Lump or mass of breast
+RFVF,18100,Other symptoms referable to breast
+RFVF,18101,Bleeding or discharge from nipple of ...
+RFVF,18102,Postpartum problems of breast
+RFVF,18103,Problems with shape or size of breast
+RFVF,18150,Symptoms of infertility
+RFVF,18200,Hormone deficiency or problem
+RFVF,18250,Symptoms of sexual dysfunction
+RFVF,18300,Acne or pimples
+RFVF,18350,Discoloration or abnormal pigmentation
+RFVF,18400,"Infections of skin, NOS"
+RFVF,18401,Infection of skin of head or neck area
+RFVF,18402,"Infection of skin of arm, hand, or fi..."
+RFVF,18403,"Infection of skin of leg, foot, or toe"
+RFVF,18450,Symptoms of skin moles
+RFVF,18451,Change in size or color of skin moles
+RFVF,18452,Bleeding mole
+RFVF,18500,"Warts, NOS"
+RFVF,18550,Other growths of skin
+RFVF,18600,Skin rash
+RFVF,18601,Diaper rash
+RFVF,18650,Skin lesion
+RFVF,18700,"Skin irritations, NEC"
+RFVF,18701,Skin pain
+RFVF,18702,Skin itching
+RFVF,18750,Swelling of skin
+RFVF,18800,Other symptoms referable to skin
+RFVF,18801,Oiliness of skin
+RFVF,18802,"Dryness, peeling, scaliness, roughnes..."
+RFVF,18803,Wrinkles of skin
+RFVF,18850,Symptoms referable to nails
+RFVF,18851,Infected nails
+RFVF,18852,Ingrown nails
+RFVF,18853,"Brittle, breaking, splitting, cracked..."
+RFVF,18900,Symptoms referable to hair and scalp
+RFVF,18901,Too little hair
+RFVF,18902,Unwanted hair
+RFVF,18903,"Dryness, flaky scalp"
+RFVF,18904,Itching of scalp
+RFVF,18950,Navel problems
+RFVF,19000,Neck symptoms
+RFVF,19001,"Neck pain, ache, soreness, discomfort"
+RFVF,19002,"Neck cramps, contractures, spasms"
+RFVF,19003,"Limitation of movement, stiffness of ..."
+RFVF,19004,Weakness of neck
+RFVF,19005,Swelling of neck
+RFVF,19006,"Lump, mass, tumor of neck"
+RFVF,19050,Back symptoms
+RFVF,19051,"Back pain, ache, soreness, discomfort"
+RFVF,19052,"Back cramps, contractures, spasms"
+RFVF,19053,"Limitation of movement, stiffness of ..."
+RFVF,19054,Weakness of back
+RFVF,19055,Swelling of back
+RFVF,19056,"Lump, mass, tumor of back"
+RFVF,19100,Low back symptoms
+RFVF,19101,"Low back pain, ache, soreness, discom..."
+RFVF,19102,"Low back cramps, contractures, spasms"
+RFVF,19103,"Limitation of movement, stiffness of ..."
+RFVF,19104,Weakness of lower back
+RFVF,19105,Swelling of lower back
+RFVF,19106,"Lump, mass, tumor of lower back"
+RFVF,19150,Hip symptoms
+RFVF,19151,"Hip pain, ache, soreness, discomfort"
+RFVF,19152,"Hip cramps, contractures, spasms"
+RFVF,19153,"Limitation of movement, stiffness of hip"
+RFVF,19154,Weakness of hip
+RFVF,19155,Swelling of hip
+RFVF,19156,"Lump, mass, tumor of hip"
+RFVF,19200,Leg symptoms
+RFVF,19201,"Leg pain, ache, soreness, discomfort"
+RFVF,19202,"Leg cramps, contractures, spasms"
+RFVF,19203,"Limitation of movement, stiffness of leg"
+RFVF,19204,Weakness of leg
+RFVF,19205,Swelling of leg
+RFVF,19206,"Lump, mass, tumor of leg"
+RFVF,19250,Knee symptoms
+RFVF,19251,"Knee pain, ache, soreness, discomfort"
+RFVF,19252,"Knee cramps, contractures, spasms"
+RFVF,19253,"Limitation of movement, stiffness of ..."
+RFVF,19254,Weakness of knee
+RFVF,19255,Swelling of knee
+RFVF,19256,"Lump, mass, tumor of knee"
+RFVF,19300,Ankle symptoms
+RFVF,19301,"Ankle pain, ache, soreness, discomfort"
+RFVF,19302,"Ankle cramps, contractures, spasms"
+RFVF,19303,"Limitation of movement, stiffness of ..."
+RFVF,19304,Weakness of ankle
+RFVF,19305,Swelling of ankle
+RFVF,19306,"Lump, mass, tumor of ankle"
+RFVF,19350,Foot and toe symptoms
+RFVF,19351,"Foot and toe pain, ache, soreness, di..."
+RFVF,19352,"Foot and toe cramps, contractures, sp..."
+RFVF,19353,"Limitation of movement, stiffness of ..."
+RFVF,19354,Weakness of foot and toe
+RFVF,19355,Swelling of foot and toe
+RFVF,19356,"Lump, mass, tumor of foot and toe"
+RFVF,19400,Shoulder symptoms
+RFVF,19401,"Shoulder pain, ache, soreness, discom..."
+RFVF,19402,"Shoulder cramps, contractures, spasms"
+RFVF,19403,"Limitation of movement, stiffness of ..."
+RFVF,19404,Weakness of shoulder
+RFVF,19405,Swelling of shoulder
+RFVF,19406,"Lump, mass, tumor of shoulder"
+RFVF,19450,Arm symptoms
+RFVF,19451,"Arm pain, ache, soreness, discomfort"
+RFVF,19452,"Arm cramps, contractures, spasms"
+RFVF,19453,"Limitation of movement, stiffness of arm"
+RFVF,19454,Weakness of arm
+RFVF,19455,Swelling of arm
+RFVF,19456,"Lump, mass, tumor of arm"
+RFVF,19500,Elbow symptoms
+RFVF,19501,"Elbow pain, ache, soreness, discomfort"
+RFVF,19502,"Elbow cramps, contractures, spasms"
+RFVF,19503,"Limitation of movement, stiffness of ..."
+RFVF,19504,Weakness of elbow
+RFVF,19505,Swelling of elbow
+RFVF,19506,"Lump, mass, tumor of elbow"
+RFVF,19550,Wrist symptoms
+RFVF,19551,"Wrist pain, ache, soreness, discomfort"
+RFVF,19552,"Wrist cramps, contractures, spasms"
+RFVF,19553,"Limitation of movement, stiffness of ..."
+RFVF,19554,Weakness of wrist
+RFVF,19555,Swelling of wrist
+RFVF,19556,"Lump, mass, tumor of wrist"
+RFVF,19600,Hand and finger symptoms
+RFVF,19601,"Hand and finger pain, ache, soreness,..."
+RFVF,19602,"Hand and finger cramps, contractures,..."
+RFVF,19603,"Limitation of movement, stiffness of ..."
+RFVF,19604,Weakness of hand and finger
+RFVF,19605,Swelling of hand and finger
+RFVF,19606,"Lump, mass, tumor of hand and finger"
+RFVF,19650,Symptoms of unspecified muscles
+RFVF,19651,"Unspecified muscle pain, ache, sorene..."
+RFVF,19652,"Unspecified muscle cramps, contractur..."
+RFVF,19653,"Limitation of movement, stiffness of ..."
+RFVF,19654,Weakness of unspecified muscles
+RFVF,19655,Swelling of unspecified muscles
+RFVF,19656,"Lump, mass, tumor of unspecified muscles"
+RFVF,19700,Symptoms of unspecified joints
+RFVF,19701,"Unspecified joint pain, ache, sorenes..."
+RFVF,19702,"Unspecified joint cramps, contracture..."
+RFVF,19703,"Limitation of movement, stiffness of ..."
+RFVF,19704,Weakness of unspecified joints
+RFVF,19705,Swelling of unspecified joints
+RFVF,19706,"Lump, mass, tumor of unspecified joints"
+RFVF,19750,Musculoskeletal deformities
+RFVF,19751,"Bowlegged, knock-kneed"
+RFVF,19752,Posture problems
+RFVF,19753,"Pigeon-toed, feet turn in"
+RFVF,19800,Other musculoskeletal symptoms
+RFVF,20050,Intestinal infectious diseases
+RFVF,20100,Streptococcal infection
+RFVF,20150,Viral diseases
+RFVF,20151,HIV with or without associated conditions
+RFVF,20160,"Coronavirus infection, unspecified"
+RFVF,20170,SARS-assoc coronavirus cause of dis class...
+RFVF,20171,Other coronavirus cause of dis class...
+RFVF,20200,Venereal diseases
+RFVF,20250,Fungus infections (mycoses)
+RFVF,20300,Parasitic diseases
+RFVF,20310,"Sepsis, septicemia"
+RFVF,20350,Other and unspecified infectious and ...
+RFVF,21000,"Cancer, gastrointestinal tract"
+RFVF,21050,"Cancer, respiratory tract"
+RFVF,21100,"Cancer, skin and subcutaneous tissues"
+RFVF,21150,"Cancer, breast"
+RFVF,21200,"Cancer, female genital tract"
+RFVF,21250,"Cancer, male genital tract"
+RFVF,21260,Cancer of urinary tract
+RFVF,21300,Other malignant neoplasms
+RFVF,21350,"Hodgkin's disease, lymphomata, leukemias"
+RFVF,21400,Fibroids and other uterine neoplasms
+RFVF,21450,Other benign neoplasms
+RFVF,21500,Neoplasm of uncertain nature
+RFVF,22000,Diseases of the thyroid gland
+RFVF,22050,Diabetes mellitus
+RFVF,22010,Diabetic skin ulcer (wound check)
+RFVF,22100,"Gout, hyperuricemia"
+RFVF,22150,"Other endocrine, nutritional, and met..."
+RFVF,22500,Anemia
+RFVF,22550,Other diseases of blood and blood-for...
+RFVF,23000,Organic psychoses
+RFVF,23050,Functional psychoses
+RFVF,23100,Neuroses
+RFVF,23150,Personality and character disorders
+RFVF,23200,Alcoholism
+RFVF,23210,Drug dependence
+RFVF,23250,Mental retardation
+RFVF,23300,Other and unspecified mental disorders
+RFVF,23301,Attention deficit disorder (ADD)
+RFVF,23500,Multiple sclerosis
+RFVF,23550,Parkinson's disease (paralysis agitans)
+RFVF,23600,Epilepsy
+RFVF,23650,Migraine headache
+RFVF,23700,Other and unspecified diseases of the...
+RFVF,24000,Inflammatory diseases of the eye
+RFVF,24050,Refractive error
+RFVF,24100,Cataract
+RFVF,24150,Glaucoma
+RFVF,24200,Other diseases of the eye
+RFVF,24500,Otitis media
+RFVF,24550,Other diseases of the ear
+RFVF,25000,Rheumatic fever and chronic rheumatic...
+RFVF,25050,Hypertension with involvement of targ...
+RFVF,25100,Hypertension
+RFVF,25150,Ischemic heart disease
+RFVF,25200,Other heart disease
+RFVF,25250,Cerebrovascular disease
+RFVF,25300,Atherosclerosis
+RFVF,25350,"Phlebitis, thrombophlebitis"
+RFVF,25400,Varicose veins
+RFVF,25450,Hemorrhoids
+RFVF,25500,Other disease of circulatory system
+RFVF,26000,Upper respiratory infections except t...
+RFVF,26050,Tonsillitis
+RFVF,26100,Bronchitis
+RFVF,26200,Emphysema
+RFVF,26250,Asthma
+RFVF,26300,Pneumonia
+RFVF,26301,Pneumonia due to SARS-associated coronavirus
+RFVF,26310,COVID-19
+RFVF,26320,"COVID-19, virus not identified"
+RFVF,26330,Vaping-related disorder
+RFVF,26350,Hay fever
+RFVF,26360,Personal history of COVID-19
+RFVF,26370,"Post COVID-10 condition, unspecified"
+RFVF,26400,Other respiratory diseases
+RFVF,26500,"Diseases of the esophagus, stomach, a..."
+RFVF,26550,"Appendicitis, all types"
+RFVF,26600,Hernia of abdominal cavity
+RFVF,26650,Diseases of the intestine and peritoneum
+RFVF,26700,"Diseases of the liver, gallbladder, a..."
+RFVF,26751,Dental abscess
+RFVF,26752,Dental cavities
+RFVF,26750,Other diseases of digestive system
+RFVF,26753,Canker sore
+RFVF,26755,Temperomandibular joint (TMJ) pain
+RFVF,27000,Cystitis
+RFVF,27050,Urinary tract disease except cystitis
+RFVF,27100,Diseases of the male genital organs
+RFVF,27150,Fibrocystic and other diseases of breast
+RFVF,27200,Pelvic inflammatory disease (PID)
+RFVF,27250,"Cervicitis, vaginitis"
+RFVF,27300,Other diseases of female reproductive...
+RFVF,27350,Diagnosed complications of pregnancy ...
+RFVF,27360,"Other diseases genitourinary system, NEC"
+RFVF,28000,"Carbuncle, furuncle, boil, cellulitis..."
+RFVF,28050,Impetigo
+RFVF,28100,Seborrheic dermatitis
+RFVF,28150,"Eczema and dermatitis, NOS"
+RFVF,28200,Psoriasis
+RFVF,28250,Other diseases of the skin
+RFVF,29000,Arthritis
+RFVF,29050,Nonarticular rheumatism
+RFVF,29100,Other musculoskeletal or connective t...
+RFVF,29500,Congenital anomalies of heart and cir...
+RFVF,29550,Undescended testicles
+RFVF,29600,Other and unspecified congenital anom...
+RFVF,29800,Prematurity
+RFVF,29900,All other perinatal conditions
+RFVF,31000,General medical examination
+RFVF,31030,Encounter for screening for COVID-19
+RFVF,31050,Well baby examination
+RFVF,31300,General psychiatric or psychological ...
+RFVF,32000,"Pregnancy, unconfirmed"
+RFVF,32050,"Prenatal examination, routine"
+RFVF,32150,"Postpartum examination, routine"
+RFVF,32200,Breast examination
+RFVF,32250,Gynecological examination
+RFVF,32300,Eye examination
+RFVF,32350,Heart examination
+RFVF,32400,Other special examination
+RFVF,33000,Sensitization test
+RFVF,33050,Skin immunity test
+RFVF,33100,Glucose level determination
+RFVF,33110,SARS-CoV-2 (Coronavirus disease [COVID-19]) test
+RFVF,33111,SARS-CoV-2 (Coronavirus disease [COVID-19]) antibody test
+RFVF,33140,Human immunodeficiency virus (HIV) test
+RFVF,33150,Other blood test
+RFVF,33151,Blood test for venereal disease
+RFVF,33200,Blood pressure test
+RFVF,33250,Urine test
+RFVF,33300,Diagnostic endoscopies
+RFVF,33350,Biopsies
+RFVF,33400,"Mammography, xerography, breast therm..."
+RFVF,33450,Diagnostic radiology
+RFVF,33500,"EKG, ECG, electrocardiogram, treadmil..."
+RFVF,33550,"EEG, electroencephalogram"
+RFVF,33600,Hearing test
+RFVF,33650,Pap smear
+RFVF,33700,Other and unspecified diagnostic tests
+RFVF,33701,Glaucoma test
+RFVF,33702,Throat culture
+RFVF,33703,Heart catheterization
+RFVF,33704,Other cultures
+RFVF,34000,Prophylactic inoculations
+RFVF,34001,COVID-19 immunization
+RFVF,34050,Exposure to venereal disease
+RFVF,34080,Possible HIV
+RFVF,34090,Exposure to human immunodeficiency vi...
+RFVF,34100,Exposure to other infectious diseases
+RFVF,34150,Exposure to bodily fluids of another ...
+RFVF,35000,"Family planning, NOS"
+RFVF,35050,Contraceptive medication
+RFVF,35100,Contraceptive device
+RFVF,35150,Counseling and examinations for pregn...
+RFVF,35200,Abortion to be performed (at this visit)
+RFVF,35250,Sterilization to be performed (at thi...
+RFVF,35300,Artificial insemination
+RFVF,35350,Preconception Counseling and Education
+RFVF,41000,Allergy medication
+RFVF,41100,Injections
+RFVF,41110,Noncompliance with medication therapy
+RFVF,41150,"Medication, other and unspecified kinds"
+RFVF,42000,Preoperative visit for specified/unsp...
+RFVF,42050,Postoperative visit
+RFVF,44000,Physical medicine and rehabilitation
+RFVF,44010,Cardiopulmonary resuscitation
+RFVF,44050,Respiratory therapy
+RFVF,44100,Psychotherapy
+RFVF,44101,Group counseling
+RFVF,44150,Radiation therapy
+RFVF,44200,Acupuncture
+RFVF,44250,Chemotherapy
+RFVF,45000,Tube insertion
+RFVF,45050,"Cauterization, all sites"
+RFVF,45070,"IV therapy, infusion"
+RFVF,45100,Urinary tract instrumentation and cat...
+RFVF,45150,Fitting glasses and contact lenses
+RFVF,45180,Detoxification
+RFVF,45181,Alcohol detoxification
+RFVF,45182,Drug detoxification
+RFVF,45200,Minor surgery
+RFVF,45201,Wart removed
+RFVF,45210,Major surgery
+RFVF,45290,Internal prosthetic device
+RFVF,45250,Kidney dialysis
+RFVF,45300,"External prosthetic devices, artifici..."
+RFVF,45350,Corrective appliances
+RFVF,45400,"Cast, splint - application, removal"
+RFVF,45450,"Dressing, bandage - application, change"
+RFVF,45500,"Irrigation, lavage"
+RFVF,45550,"Suture - insertion, removal"
+RFVF,45560,"Cosmetic injection, NOS"
+RFVF,45561,Botox injection
+RFVF,45600,Other specific therapeutic procedures...
+RFVF,45650,"Transplant, NOS"
+RFVF,45651,"Transplant, failure"
+RFVF,45652,"Transplant, rejection"
+RFVF,46000,Diet and nutritional counseling
+RFVF,46040,Human immunodeficiency virus (HIV) co...
+RFVF,46050,"Medical counseling, NOS"
+RFVF,46051,Family history of cardiovascular disease
+RFVF,46052,Family history of cancer
+RFVF,46053,Family history of diabetes
+RFVF,46054,Family history of other disease or co...
+RFVF,47000,Economic problem
+RFVF,47020,Problem with access to medical care
+RFVF,47050,Marital problems
+RFVF,47100,Parent-child problems
+RFVF,47150,Other problems of family relationship
+RFVF,47200,Educational problems
+RFVF,47250,Occupational problems
+RFVF,47300,Social adjustment problems
+RFVF,47350,Legal problems
+RFVF,47351,Police involvement in outpatient visi...
+RFVF,47400,Other social problems
+RFVF,48000,"Progress visit, NOS"
+RFVF,50050,Fracture/dislocation of head and face
+RFVF,50100,Fracture/dislocation of spinal column
+RFVF,50150,"Fracture/dislocation of trunk area, e..."
+RFVF,50200,Fracture/dislocation of leg
+RFVF,50250,Fracture/dislocation of ankle
+RFVF,50300,Fracture/dislocation of foot and toes
+RFVF,50350,Fracture/dislocation of arm
+RFVF,50400,Fracture/dislocation of wrist
+RFVF,50450,Fracture/dislocation of hand and fingers
+RFVF,50500,"Fracture, other and unspecified"
+RFVF,51050,"Sprain and strain of cervical spine, ..."
+RFVF,51100,Sprain and strain of back
+RFVF,51150,Sprain and strain of knee
+RFVF,51200,Sprain and strain of ankle
+RFVF,51250,Sprain and strain of wrist
+RFVF,51300,"Sprain or strain, other and unspecified"
+RFVF,52050,Laceration/cut of head and neck area
+RFVF,52100,Laceration/cut of facial area
+RFVF,52150,Laceration/cut of trunk area
+RFVF,52200,Laceration/cut of lower extremity
+RFVF,52250,Laceration/cut of upper extremity
+RFVF,52300,"Laceration/cut, site unspecified"
+RFVF,53050,"Puncture wound of head, neck and faci..."
+RFVF,53100,Puncture wound of trunk area
+RFVF,53150,Puncture wound of lower extremity
+RFVF,53200,Puncture wound of upper extremity
+RFVF,53250,"Puncture wound, site unspecified"
+RFVF,54050,"Contusions/abrasions/bruises of head,..."
+RFVF,54100,Contusions/abrasions/bruises of eye
+RFVF,54150,Contusions/abrasions/bruises of trunk...
+RFVF,54200,Contusions/abrasions/bruises of lower...
+RFVF,54250,Contusions/abrasions/bruises of upper...
+RFVF,54300,"Contusion/abrasion/bruise, site unspe..."
+RFVF,55050,"Injury, other and unspecified of head..."
+RFVF,55100,"Injury, other and unspecified, of eye"
+RFVF,55150,"Injury, other and unspecified, of back"
+RFVF,55200,"Injury, other and unspecified, of che..."
+RFVF,55250,"Injury, other and unspecified, of hip"
+RFVF,55300,"Injury, other and unspecified, of leg"
+RFVF,55350,"Injury, other and unspecified, of knee"
+RFVF,55400,"Injury, other and unspecified, of ankle"
+RFVF,55450,"Injury, other and unspecified, of foo..."
+RFVF,55500,"Injury, other and unspecified, of sho..."
+RFVF,55550,"Injury, other and unspecified, of arm"
+RFVF,55600,"Injury, other and unspecified, of elbow"
+RFVF,55650,"Injury, other and unspecified, of wrist"
+RFVF,55700,"Injury, other and unspecified, of han..."
+RFVF,55750,"Injury, multiple or unspecified"
+RFVF,56000,Foreign body in eye
+RFVF,56050,Foreign body in nose
+RFVF,56100,Foreign body in skin
+RFVF,56150,Foreign body in digestive tract
+RFVF,56160,Foreign body in respiratory tract
+RFVF,56200,Foreign body in other and unspecified...
+RFVF,57050,"Burn, all degrees, to head, neck, and..."
+RFVF,57100,"Burn, all degrees, to trunk area"
+RFVF,57150,"Burn, all degrees, to extremities"
+RFVF,57200,"Burn, all degrees, to site unspecified"
+RFVF,57500,"Sunburn, windburn"
+RFVF,57550,Insect bite
+RFVF,57600,"Animal, human bite"
+RFVF,58000,Late effects of an old injury
+RFVF,58050,"Motor vehicle accident, type of injur..."
+RFVF,58100,"Accident, NOS"
+RFVF,58150,"Violence, NOS"
+RFVF,58151,Child abuse or neglect
+RFVF,58152,Battered spouse
+RFVF,58153,Elder abuse
+RFVF,58154,Gunshot wound
+RFVF,58180,Intentional self-mutilation
+RFVF,58200,Suicide attempt
+RFVF,58201,"Overdose, intentional"
+RFVF,58300,Rape
+RFVF,58301,Sexual abuse
+RFVF,58350,Dead on arrival (DOA)
+RFVF,58360,Respiratory arrest
+RFVF,58370,Cardiac arrest
+RFVF,58380,Drowning
+RFVF,58390,Cardiopulmonary arrest
+RFVF,58400,Unconscious on arrival
+RFVF,58410,State of consciousness not specified
+RFVF,58420,Altered level of consciousness
+RFVF,59000,Accidental poisoning
+RFVF,59001,Food poisoning
+RFVF,59002,"Ingestion, inhalation, or exposure to..."
+RFVF,59050,Adverse effect of medication
+RFVF,59100,Adverse effect of drug abuse
+RFVF,59150,Adverse effect of alcohol
+RFVF,59160,Alcohol poisoning
+RFVF,59200,Adverse effects of environment
+RFVF,59210,Adverse effects of secondhand smoke
+RFVF,59220,Adverse effects of terrorism and biot...
+RFVF,59250,"Adverse effects, other and unspecified"
+RFVF,59300,Surgical Complications due to any imp...
+RFVF,59301,"Due to presence of any implant, inter..."
+RFVF,59302,Post-operative Medical Complications
+RFVF,59350,"Systemic inflammatory response syndrome (SIRS), unspecified"
+RFVF,59352,Severe sepsis
+RFVF,59354,Systemic inflammatory response syndrome due to noninfect process...
+RFVF,61000,For results of blood glucose tests
+RFVF,61050,For results of cholesterol and trigly...
+RFVF,61060,For results of test for human immunod...
+RFVF,61100,For other findings of blood tests
+RFVF,62000,For results of urine tests
+RFVF,63000,For cytology findings
+RFVF,64000,For radiological findings
+RFVF,65000,For results of EKG
+RFVF,66000,For results of skin tests
+RFVF,67000,For other and unspecified test results
+RFVF,71000,Physical examination required for sch...
+RFVF,71001,Physical examination required for emp...
+RFVF,71002,Executive physical examination
+RFVF,71003,Physical examination required for school
+RFVF,71004,Physical examination for extracurricu...
+RFVF,71200,Driver's license examination
+RFVF,71250,Insurance examination
+RFVF,71300,Disability examination
+RFVF,71310,Worker's Compensation examination
+RFVF,71350,Premarital examination
+RFVF,71351,Premarital blood test
+RFVF,71370,Direct admission to hospital
+RFVF,71400,Other reason for visit required by party
+RFVF,89900,"Problems, complaints, NEC"
+RFVF,89910,Patient unable to speak English
+RFVF,89930,Patient (or spokesperson) refused care
+RFVF,89970,Entry of 'none' or 'no complaint'
+RFVF,89980,Inadequate data base
+RFVF,89990,Illegible entry
+RFVF,-9,Blank
+RFV3DF,0,Blank
+RFV3DF,1005,Chills
+RFV3DF,1010,Fever
+RFV3DF,1012,Other symptoms of body temperature
+RFV3DF,1015,"Tiredness, exhaustion"
+RFV3DF,1020,General weakness
+RFV3DF,1025,General ill feeling
+RFV3DF,1030,Fainting (syncope)
+RFV3DF,1035,Symptoms of fluid abnormalities
+RFV3DF,1040,Weight gain
+RFV3DF,1045,Weight loss
+RFV3DF,1046,"Symptoms of face, not elsewhere class..."
+RFV3DF,1050,Chest pain and related symptoms (not ...
+RFV3DF,1055,"Pain, site not referable to a specifi..."
+RFV3DF,1060,"Pain and related symptoms, general, s..."
+RFV3DF,1065,"Tumor or mass, site unspecified"
+RFV3DF,1066,"Lesion, internal, NOS (excludes brain and"
+RFV3DF,1070,"Bleeding, site unspecified"
+RFV3DF,1075,Symptoms of growth and developmental ...
+RFV3DF,1080,"General symptoms of infants, NEC"
+RFV3DF,1085,General or unspecified nonviral infec...
+RFV3DF,1090,"Allergy, NOS"
+RFV3DF,1095,Disorders of motor functions
+RFV3DF,1096,"Dyslexia, NOS"
+RFV3DF,1100,Anxiety and nervousness
+RFV3DF,1105,Fears and phobias
+RFV3DF,1110,Depression
+RFV3DF,1115,Anger
+RFV3DF,1120,Problems with identity and self-esteem
+RFV3DF,1123,Transgender
+RFV3DF,1125,Restlessness
+RFV3DF,1130,Behavioral disturbances
+RFV3DF,1135,Disturbances of sleep
+RFV3DF,1140,Smoking problems
+RFV3DF,1145,Alcohol-related problems
+RFV3DF,1150,Abnormal drug usage
+RFV3DF,1155,Delusions or hallucinations
+RFV3DF,1160,Psychosexual disorders
+RFV3DF,1165,Oth sympt/prob relat psychological an...
+RFV3DF,1200,Abnormal involuntary movements
+RFV3DF,1205,Convulsions
+RFV3DF,1207,"Symptoms of head, NEC"
+RFV3DF,1210,"Headache, pain in head"
+RFV3DF,1215,"Memory, disturbances of"
+RFV3DF,1220,Disturbances of sensation
+RFV3DF,1225,Vertigo - dizziness
+RFV3DF,1230,Weakness (neurologic)
+RFV3DF,1235,"Disorders of speech, speech disturbance"
+RFV3DF,1240,Other symptoms referable to the nervo...
+RFV3DF,1260,Abnormal pulsations and palpitations
+RFV3DF,1265,Heart pain
+RFV3DF,1270,Other symptoms of the heart
+RFV3DF,1275,Symptoms of lymph glands (or nodes)
+RFV3DF,1280,Oth sympt referable to the cardiovasc...
+RFV3DF,1305,Vision dysfunctions
+RFV3DF,1310,Discharge from eye
+RFV3DF,1315,Eye infection and inflammation
+RFV3DF,1320,Abnormal sensations of the eye
+RFV3DF,1325,Abnormal eye movements
+RFV3DF,1330,Abnormal appearance of eyes
+RFV3DF,1335,"Other symptoms referable to eye, NEC"
+RFV3DF,1340,Symptoms of eyelids
+RFV3DF,1345,Hearing dysfunctions
+RFV3DF,1350,Discharge from ear
+RFV3DF,1355,"Earache, or ear infection"
+RFV3DF,1360,Plugged feeling in ear
+RFV3DF,1365,"Other symptoms referable to the ears,..."
+RFV3DF,1400,Nasal congestion
+RFV3DF,1405,Other symptoms of nose
+RFV3DF,1410,Sinus problems
+RFV3DF,1415,Shortness of breath
+RFV3DF,1420,Labored or difficult breathing
+RFV3DF,1425,Wheezing
+RFV3DF,1430,"Breathing problems, NEC"
+RFV3DF,1435,Sneezing
+RFV3DF,1440,Cough
+RFV3DF,1445,"Head cold, upper respiratory infectio..."
+RFV3DF,1450,General viral infection
+RFV3DF,1455,Symptoms referable to throat
+RFV3DF,1460,Symptoms referable to tonsils
+RFV3DF,1470,Abnormalities of sputum or phlegm
+RFV3DF,1475,Congestion in chest
+RFV3DF,1480,Disorders of voice
+RFV3DF,1485,Other symptoms referable to the respi...
+RFV3DF,1500,Symptoms of teeth and gums
+RFV3DF,1501,"Symptoms of the jaw, NOS"
+RFV3DF,1505,Symptoms referable to lips
+RFV3DF,1510,Symptoms referable to mouth
+RFV3DF,1515,Symptoms referable to tongue
+RFV3DF,1520,Difficulty in swallowing (dysphagia)
+RFV3DF,1525,Nausea
+RFV3DF,1530,Vomiting
+RFV3DF,1535,Heartburn and indigestion (dyspepsia)
+RFV3DF,1540,Gastrointestinal infection
+RFV3DF,1545,"Stomach and abdominal pain, cramps an..."
+RFV3DF,1565,Change in abdominal size
+RFV3DF,1570,"Appetite, abnormal"
+RFV3DF,1575,Difficulty eating
+RFV3DF,1580,Gastrointestinal bleeding
+RFV3DF,1585,Flatulence
+RFV3DF,1590,Constipation
+RFV3DF,1595,Diarrhea
+RFV3DF,1600,Other symptoms or changes in bowel fu...
+RFV3DF,1605,Symptoms referable to anus-rectum
+RFV3DF,1610,"Symptoms of liver, gallbladder, and b..."
+RFV3DF,1615,Other symptoms referable to digestive...
+RFV3DF,1640,Abnormalities of urine
+RFV3DF,1645,Frequency and urgency of urination
+RFV3DF,1650,Painful urination
+RFV3DF,1655,Incontinence of urine (enuresis)
+RFV3DF,1660,Other urinary dysfunctions
+RFV3DF,1665,Symptoms of bladder
+RFV3DF,1670,Symptoms of the kidneys
+RFV3DF,1675,"Urinary tract infection, NOS"
+RFV3DF,1680,Other symptoms referable to urinary t...
+RFV3DF,1700,Symptoms of penis
+RFV3DF,1705,Penile discharge
+RFV3DF,1710,Symptoms of prostate
+RFV3DF,1715,Symptoms of the scrotum and testes
+RFV3DF,1720,Other symptoms of male reproductive s...
+RFV3DF,1730,Absence of menstruation (amenorrhea)
+RFV3DF,1735,Irregularity of menstrual interval
+RFV3DF,1740,Irregularity of menstrual flow
+RFV3DF,1745,"Menstrual symptoms, other and unspeci..."
+RFV3DF,1750,Menopausal symptoms
+RFV3DF,1755,Uterine and vaginal bleeding
+RFV3DF,1760,Vaginal discharge
+RFV3DF,1765,Other vaginal symptoms
+RFV3DF,1770,Vulvar disorders
+RFV3DF,1775,Pelvic symptoms
+RFV3DF,1790,Problems of pregnancy
+RFV3DF,1791,Postpartum problems
+RFV3DF,1795,Other symptoms referable to the femal...
+RFV3DF,1800,Pain or soreness of breast
+RFV3DF,1805,Lump or mass of breast
+RFV3DF,1810,Other symptoms referable to breast
+RFV3DF,1815,Symptoms of infertility
+RFV3DF,1820,Hormone deficiency or problem
+RFV3DF,1825,Symptoms of sexual dysfunction
+RFV3DF,1830,Acne or pimples
+RFV3DF,1835,Discoloration or pigmentation
+RFV3DF,1840,"Infections of skin, NOS"
+RFV3DF,1845,Symptoms of skin moles
+RFV3DF,1850,"Warts, NOS"
+RFV3DF,1855,Other growths of skin
+RFV3DF,1860,Skin rash
+RFV3DF,1865,Skin lesion
+RFV3DF,1870,"Skin irritations, NEC"
+RFV3DF,1875,Swelling of skin
+RFV3DF,1880,Other symptoms referable to skin
+RFV3DF,1885,Symptoms referable to nails
+RFV3DF,1890,Symptoms referable to hair and scalp
+RFV3DF,1895,Other symptoms of nails and hair
+RFV3DF,1900,Neck symptoms
+RFV3DF,1905,Back symptoms
+RFV3DF,1910,Low back symptoms
+RFV3DF,1915,Hip symptoms
+RFV3DF,1920,Leg symptoms
+RFV3DF,1925,Knee symptoms
+RFV3DF,1930,Ankle symptoms
+RFV3DF,1935,Foot and toe symptoms
+RFV3DF,1940,Shoulder symptoms
+RFV3DF,1945,Arm symptoms
+RFV3DF,1950,Elbow symptoms
+RFV3DF,1955,Wrist symptoms
+RFV3DF,1960,Hand and finger symptoms
+RFV3DF,1965,Symptoms of unspecified muscles
+RFV3DF,1970,Symptoms of unspecified joints
+RFV3DF,1975,Musculoskeletal deformities
+RFV3DF,1980,Other musculoskeletal symptoms; inclu...
+RFV3DF,2005,Intestinal infectious diseases
+RFV3DF,2010,Streptococcal infection
+RFV3DF,2015,Viral diseases
+RFV3DF,2016,"Coronavirus infection, unspecified"
+RFV3DF,2017,SARS-assoc coronavirus cause of dis class...
+RFV3DF,2020,Venereal diseases
+RFV3DF,2025,Fungus infections (mycoses)
+RFV3DF,2030,Parasitic diseases
+RFV3DF,2031,"Sepsis, septicemia"
+RFV3DF,2035,Other and unspecified infectious and ...
+RFV3DF,2100,"Cancer, gastrointestinal tract"
+RFV3DF,2105,"Cancer, respiratory tract"
+RFV3DF,2110,"Cancer, skin and subcutaneous tissues"
+RFV3DF,2115,"Cancer, breast"
+RFV3DF,2120,"Cancer, female genital tract"
+RFV3DF,2125,"Cancer, male genital tract"
+RFV3DF,2126,Cancer of urinary tract
+RFV3DF,2130,Other malignant and unspecified neopl...
+RFV3DF,2135,"Hodgkin's disease, lymphomata, leukemias"
+RFV3DF,2140,Fibroids and other uterine neoplasms
+RFV3DF,2145,Other benign neoplasms
+RFV3DF,2150,Neoplasm of uncertain nature
+RFV3DF,2200,Diseases of the thyroid gland
+RFV3DF,2201,Diabetic skin ulcer (wound check)
+RFV3DF,2205,Diabetes mellitus
+RFV3DF,2210,"Gout, hyperuricemia"
+RFV3DF,2215,"Other endocrine, nutritional, and met..."
+RFV3DF,2250,Anemia
+RFV3DF,2255,Other diseases of blood and blood-for...
+RFV3DF,2300,Organic psychoses
+RFV3DF,2305,Functional psychoses
+RFV3DF,2310,Neuroses
+RFV3DF,2315,Personality and character disorders
+RFV3DF,2320,Alcoholism
+RFV3DF,2321,Drug dependence
+RFV3DF,2325,Mental retardation
+RFV3DF,2330,Other mental disease
+RFV3DF,2350,Multiple sclerosis
+RFV3DF,2355,Parkinson's disease (paralysis agitans)
+RFV3DF,2360,Epilepsy
+RFV3DF,2365,Migraine headache
+RFV3DF,2370,Other diseases of central nervous system
+RFV3DF,2400,Inflammatory diseases of the eye
+RFV3DF,2405,Refractive error
+RFV3DF,2410,Cataract
+RFV3DF,2415,Glaucoma
+RFV3DF,2420,Other diseases of the eye
+RFV3DF,2450,Otitis media
+RFV3DF,2455,Other diseases of the ear
+RFV3DF,2500,Rheumatic fever and chronic rheumatic...
+RFV3DF,2505,Hypertension with involvement of targ...
+RFV3DF,2510,Hypertension
+RFV3DF,2515,Ischemic heart disease
+RFV3DF,2520,Other heart disease
+RFV3DF,2525,Cerebrovascular disease
+RFV3DF,2530,Atherosclerosis
+RFV3DF,2535,"Phlebitis, thrombophlebitis"
+RFV3DF,2540,Varicose veins
+RFV3DF,2545,Hemorrhoids
+RFV3DF,2550,Other disease of circulatory system
+RFV3DF,2600,Upper respiratory infections except t...
+RFV3DF,2605,Tonsillitis
+RFV3DF,2610,Bronchitis
+RFV3DF,2620,Emphysema
+RFV3DF,2625,Asthma
+RFV3DF,2630,Pneumonia
+RFV3DF,2631,COVID-19
+RFV3DF,2632,"COVID-19, virus not identified"
+RFV3DF,2633,Vaping-related disorder
+RFV3DF,2635,Hay fever
+RFV3DF,2636,Personal history of COVID-19
+RFV3DF,2637,"Post COVID-10 condition, unspecified"
+RFV3DF,2640,Other respiratory diseases
+RFV3DF,2650,"Diseases of the esophagus, stomach, a..."
+RFV3DF,2655,"Appendicitis, all types"
+RFV3DF,2660,Hernia of abdominal cavity
+RFV3DF,2665,Diseases of the intestine and peritoneum
+RFV3DF,2670,"Diseases of the liver, gallbladder, p..."
+RFV3DF,2675,Other diseases of digestive system
+RFV3DF,2700,Cystitis
+RFV3DF,2705,Urinary tract disease except cystitis
+RFV3DF,2710,Diseases of the male genital organs
+RFV3DF,2715,Fibrocystic and other diseases of breast
+RFV3DF,2720,Pelvic inflammatory disease (PID)
+RFV3DF,2725,"Cervicitis, vaginitis"
+RFV3DF,2730,Other diseases of female reproductive...
+RFV3DF,2735,Diagnosed complications of pregnancy ...
+RFV3DF,2736,"Other diseases genitourinary system, NEC"
+RFV3DF,2800,"Carbuncle, furuncle, boil, cellulitis..."
+RFV3DF,2805,Impetigo
+RFV3DF,2810,Seborrheic dermatitis
+RFV3DF,2815,"Eczema and dermatitis, NOS"
+RFV3DF,2820,Psoriasis
+RFV3DF,2825,Other diseases of the skin
+RFV3DF,2900,Arthritis
+RFV3DF,2905,Nonarticular rheumatism
+RFV3DF,2910,Other musculoskeletal or connective t...
+RFV3DF,2950,Congenital anomalies of heart and cir...
+RFV3DF,2955,Undescended testicles
+RFV3DF,2960,Other congenital anomalies
+RFV3DF,2980,Prematurity
+RFV3DF,2990,All perinatal conditions
+RFV3DF,3100,General medical examination
+RFV3DF,3103,Encounter for screening for COVID-19
+RFV3DF,3105,Well baby examination
+RFV3DF,3130,General psychiatric or psychological ...
+RFV3DF,3200,"Pregnancy, unconfirmed"
+RFV3DF,3205,"Prenatal examination, routine"
+RFV3DF,3215,"Postpartum examination, routine"
+RFV3DF,3220,Breast examination
+RFV3DF,3225,Gynecological examination
+RFV3DF,3230,Eye examination
+RFV3DF,3235,Heart examination
+RFV3DF,3240,Other special examination
+RFV3DF,3300,Sensitization test
+RFV3DF,3305,Skin immunity test
+RFV3DF,3310,Glucose level determination
+RFV3DF,3311,SARS-CoV-2 (Coronavirus disease [COVID-19] test
+RFV3DF,3314,Human immunodeficiency virus (HIV) test
+RFV3DF,3315,Other blood test
+RFV3DF,3320,Blood pressure test
+RFV3DF,3325,Urine test
+RFV3DF,3330,Diagnostic endoscopies
+RFV3DF,3335,Biopsies
+RFV3DF,3340,"Mammography, xerography, breast therm..."
+RFV3DF,3345,Diagnostic radiology
+RFV3DF,3350,"EKG, ECG, electrocardiogram, treadmil..."
+RFV3DF,3355,"EEG, electroencephalogram"
+RFV3DF,3360,Hearing test
+RFV3DF,3365,Pap smear
+RFV3DF,3370,Other and unspecified diagnostic tests
+RFV3DF,3400,Prophylactic inoculations
+RFV3DF,3405,Exposure to venereal disease
+RFV3DF,3408,Possible HIV
+RFV3DF,3409,Exposure to human immunodeficiency vi...
+RFV3DF,3410,Exposure to other infectious diseases
+RFV3DF,3415,Exposure to bodily fluids of another person
+RFV3DF,3500,"Family planning, NOS"
+RFV3DF,3505,Contraceptive medication
+RFV3DF,3510,Contraceptive device
+RFV3DF,3515,Counseling and examinations for pregn...
+RFV3DF,3520,Abortion to be performed (at this visit)
+RFV3DF,3525,Sterilization to be performed (at thi...
+RFV3DF,3530,Artificial insemination
+RFV3DF,3535,Preconception Counseling and Education
+RFV3DF,4100,Allergy medication
+RFV3DF,4110,Injections
+RFV3DF,4111,Noncompliance with medication therapy
+RFV3DF,4115,"Medication, other and unspecified kinds"
+RFV3DF,4200,Preoperative visit for spec/unspec ty...
+RFV3DF,4205,Postoperative visit
+RFV3DF,4400,Physical medicine and rehabilitation
+RFV3DF,4401,Cardiopulmonary resuscitation
+RFV3DF,4405,Respiratory therapy
+RFV3DF,4410,Psychotherapy
+RFV3DF,4415,Radiation therapy
+RFV3DF,4420,Acupuncture
+RFV3DF,4425,Chemotherapy
+RFV3DF,4500,Tube insertion
+RFV3DF,4505,"Cauterization, all sites"
+RFV3DF,4507,"IV therapy, infusion"
+RFV3DF,4510,Urinary tract instrumentation and cat...
+RFV3DF,4515,Fitting glasses and contact lenses
+RFV3DF,4518,Detoxification
+RFV3DF,4520,Minor surgery
+RFV3DF,4521,Major surgery
+RFV3DF,4525,Kidney dialysis
+RFV3DF,4529,Internal prosthetic device
+RFV3DF,4530,"Extern prosthet dev, art body parts (..."
+RFV3DF,4535,Corrective appliances
+RFV3DF,4540,"Cast, splint - application, removal"
+RFV3DF,4545,"Dressing, bandage - application, change"
+RFV3DF,4550,"Irrigation, lavage"
+RFV3DF,4555,"Suture - insertion, removal"
+RFV3DF,4556,"Cosmetic injection, NOS"
+RFV3DF,4565,Transplants
+RFV3DF,4560,Other specific therapeutic procedures...
+RFV3DF,4600,Diet and nutritional counseling
+RFV3DF,4604,Human immunodeficiency virus (HIV) co...
+RFV3DF,4605,"Counseling, NOS"
+RFV3DF,4700,Economic problem
+RFV3DF,4702,Problem with access to medical care
+RFV3DF,4705,Marital problems
+RFV3DF,4710,Parent-child problems
+RFV3DF,4715,Other problems of family relationship
+RFV3DF,4720,Educational problems
+RFV3DF,4725,Occupational problems
+RFV3DF,4730,Social adjustment problems
+RFV3DF,4735,Legal problems
+RFV3DF,4740,Other social problems
+RFV3DF,4800,"Progress visit, NOS"
+RFV3DF,5005,Head and face fractures and dislocations
+RFV3DF,5010,Spinal column fractures and dislocations
+RFV3DF,5015,"Trunk area, except spinal column, fra..."
+RFV3DF,5020,Leg fractures and dislocations
+RFV3DF,5025,Ankle fractures and dislocations
+RFV3DF,5030,Foot and toe(s) fractures and disloca...
+RFV3DF,5035,Arm fractures and dislocations
+RFV3DF,5040,Wrist fractures and dislocations
+RFV3DF,5045,Hand and finger(s) fractures and disl...
+RFV3DF,5050,"Fractures and dislocations, other and..."
+RFV3DF,5105,"Cervical spine, neck strains and sprains"
+RFV3DF,5110,Back strains and sprains
+RFV3DF,5115,Knee strains and sprains
+RFV3DF,5120,Ankle strains and sprains
+RFV3DF,5125,Wrist strains and sprains
+RFV3DF,5130,"Sprain or strain, other and unspecified"
+RFV3DF,5205,Head and neck area lacerations and cuts
+RFV3DF,5210,Facial area lacerations and cuts
+RFV3DF,5215,Trunk area lacerations and cuts
+RFV3DF,5220,Lower extremity lacerations and cuts
+RFV3DF,5225,Upper extremity lacerations and cuts
+RFV3DF,5230,"Laceration and cuts, site unspecified"
+RFV3DF,5305,"Head, neck and facial area puncture w..."
+RFV3DF,5310,Trunk area puncture wounds
+RFV3DF,5315,Lower extremity puncture wounds
+RFV3DF,5320,Upper extremity puncture wounds
+RFV3DF,5325,"Puncture wound, site unspecified"
+RFV3DF,5405,"Head, neck, and face contusion, abras..."
+RFV3DF,5410,"Eye contusion, abrasion, bruise"
+RFV3DF,5415,"Trunk area contusion, abrasion, bruise"
+RFV3DF,5420,"Lower extremity contusion, abrasion, ..."
+RFV3DF,5425,"Upper extremity contusion, abrasion, ..."
+RFV3DF,5430,"Contusion, abrasion, bruise, site uns..."
+RFV3DF,5505,"Head, neck, and face injury, type uns..."
+RFV3DF,5510,"Eye injury, type unpsecified"
+RFV3DF,5515,"Back injury, type unspecified"
+RFV3DF,5520,"Chest and abdomen injury, type unspec..."
+RFV3DF,5525,"Hip injury, type unspecified"
+RFV3DF,5530,"Leg injury, type unspecified"
+RFV3DF,5535,"Knee injury, type unspecified"
+RFV3DF,5540,"Ankle injury, type unspecified"
+RFV3DF,5545,"Foot and toe(s) injury, type unspecified"
+RFV3DF,5550,"Shoulder injury, type unspecified"
+RFV3DF,5555,"Arm injury, type unspecified"
+RFV3DF,5560,"Elbow injury, type unspecified"
+RFV3DF,5565,"Wrist injury, type unspecified"
+RFV3DF,5570,"Hand and finger(s) injury, type unspe..."
+RFV3DF,5575,"Injury, multiple or unspecified"
+RFV3DF,5600,"Eye, foreign body"
+RFV3DF,5605,"Nose, foreign body"
+RFV3DF,5610,"Skin, foreign body"
+RFV3DF,5615,"Digestive tract, foreign body"
+RFV3DF,5616,"Respiratory tract, foreign body"
+RFV3DF,5620,"Other and unspecified sites, foreign ..."
+RFV3DF,5705,"Head, neck, and face burns, all degrees"
+RFV3DF,5710,Trunk area burns
+RFV3DF,5715,Extremities burns
+RFV3DF,5720,"Burn, site unspecified"
+RFV3DF,5750,"Sunburn, windburn"
+RFV3DF,5755,Insect bites
+RFV3DF,5760,"Animal, human bite"
+RFV3DF,5800,Late effects of an old injury
+RFV3DF,5805,"Motor vehicle accident, type of injur..."
+RFV3DF,5810,"Accident, NOS"
+RFV3DF,5815,"Violence, NOS"
+RFV3DF,5818,Intentional self-mutilation
+RFV3DF,5820,Suicide attempt
+RFV3DF,5830,Rape
+RFV3DF,5835,Dead on arrival (DOA)
+RFV3DF,5836,Respiratory arrest
+RFV3DF,5837,Cardiac arrest
+RFV3DF,5838,Drowning
+RFV3DF,5839,Cardiopulmonary arrest
+RFV3DF,5840,Unconscious on arrival
+RFV3DF,5841,State of consciousness not specified
+RFV3DF,5842,Altered level of consciousness
+RFV3DF,5900,Accidental poisoning
+RFV3DF,5905,Adverse effect of medication
+RFV3DF,5910,Adverse effect of drug abuse
+RFV3DF,5915,Adverse effect of alcohol
+RFV3DF,5916,Alcohol poisoning
+RFV3DF,5920,Adverse effects of environment
+RFV3DF,5921,Adverse effects of secondhand smoke
+RFV3DF,5922,Adverse effects of terrorism and bio..
+RFV3DF,5925,"Adverse effects, other and unspecified"
+RFV3DF,5930,Surgical complications due to any imp...
+RFV3DF,5935,Systemic inflammatory response syndrome (SIRS)
+RFV3DF,6100,For results of blood glucose tests
+RFV3DF,6105,For results of cholesterol and trigly...
+RFV3DF,6106,For results of test for human immunod...
+RFV3DF,6110,For other findings of blood tests
+RFV3DF,6200,For results of urine tests
+RFV3DF,6300,For cytology findings
+RFV3DF,6400,For radiological findings
+RFV3DF,6500,For results of EKG
+RFV3DF,6600,For results of skin tests
+RFV3DF,6700,For other and unspecified test results
+RFV3DF,7100,Physical examination required for sch...
+RFV3DF,7120,Driver's license examination
+RFV3DF,7125,Insurance examination
+RFV3DF,7130,Disability examination
+RFV3DF,7131,Worker's Compensation examination
+RFV3DF,7135,Premarital examination
+RFV3DF,7137,Direct admission to hospital
+RFV3DF,7140,Oth reas for visit requir by party ot...
+RFV3DF,8990,"Problems, complaints, NEC"
+RFV3DF,8991,Patient unable to speak English
+RFV3DF,8993,Patient (or spokesperson) refused care
+RFV3DF,8997,Entry of 'none' or 'no complaint'
+RFV3DF,8998,Inadequate data base
+RFV3DF,8999,Illegible entry
+RFV3DF,-9,Blank
+RESPRF,-9,Blank
+RESIDF,-9,Blank
+RESIDF,-8,Unknown
+RESIDF,1,Private residence
+RESIDF,2,Nursing home
+RESIDF,3,Homeless/homeless shelter
+RESIDF,4,Other
+REGIONF,1,Northeast
+REGIONF,2,Midwest
+REGIONF,3,South
+REGIONF,4,West
+REGDIVF,-9,Blank
+REGDIVF,-8,Unknown
+REGDIVF,-7,Not applicable
+REGDIVF,1,Yes
+REGDIVF,2,No
+RACEUNF,-9,Blank
+RACEUNF,1,White Only
+RACEUNF,2,Black/African American Only
+RACEUNF,3,Asian Only
+RACEUNF,4,Native Hawaiian/Oth Pac Isl Only
+RACEUNF,5,American Indian/Alaska Native Only
+RACEUNF,6,More than one race reported
+RACERF,1,White
+RACERF,2,Black
+RACERF,3,Other
+RACERETHF,1,Non-Hispanic White
+RACERETHF,2,Non-Hispanic Black
+RACERETHF,3,Hispanic
+RACERETHF,4,Non-Hispanic Other
+PULSEF,-9,Blank
+PULSEF,998,DOPP or DOPPLER
+PROCF,0,No
+PROCF,1,Yes
+PROCF,2,"Entire item blank, including 'None' box"
+PRESCRF,1,Prescription drug
+PRESCRF,2,Nonprescription drug
+PRESCRF,3,Undetermined
+PRESCRF,4,Illicit
+PRESCRF,5,Prescription or Nonprescription drug
+PRDIAGF,0,No
+PRDIAGF,1,Yes
+PRDIAGF,-7,Not applicable
+POPCTF,-9,Blank
+PAYTYPERF,-9,All sources of payment are blank
+PAYTYPERF,-8,Unknown
+PAYTYPERF,1,Private insurance
+PAYTYPERF,2,Medicare
+PAYTYPERF,3,Medicaid or CHIP or other state-based program
+PAYTYPERF,4,Worker's compensation
+PAYTYPERF,5,Self-pay
+PAYTYPERF,6,No charge/Charity
+PAYTYPERF,7,Other
+PAINSCALEF,-9,Blank
+PAINSCALEF,-8,Unknown
+OBSSEPF,-9,Blank
+OBSSEPF,-8,Unknown
+OBSSEPF,-7,Not applicable
+OBSSEPF,1,Yes
+OBSSEPF,2,No
+OBSPHYSEDF,-7,Not applicable
+OBSPHYSEDF,0,Box is not marked
+OBSPHYSEDF,1,Box is marked
+NUMGIVF,0,None listed/listed drug Rx at discharge only or unknown
+NUMDISF,0,None listed/listed drug given at ED only or unknown
+NOYESF,0,No
+NOYESF,1,Yes
+NOPAYF,0,At least one source of payment is recorded
+NOPAYF,1,All sources of payment are blank
+NODISPF,0,One or more answers to the disposition item
+NODISPF,1,No answer to the disposition item
+MSAF,1,MSA (Metropolitan Statistical Area)
+MSAF,2,Non-MSA
+MEDF,0,No
+MEDF,1,Yes
+MEDF,2,"Entire item blank, including 'None' box"
+MEDCODF,-9,NO ENTRY MADE
+MEDCODF,2,TAMIFLU
+MEDCODF,4,LIDODERM PATCH
+MEDCODF,9,BICILLIN L-A
+MEDCODF,13,MYCOPHENOLATE MOFETIL
+MEDCODF,32,EXCEDRIN MIGRAINE
+MEDCODF,36,MAALOX PLUS
+MEDCODF,42,PROTONIX
+MEDCODF,43,D-50-W
+MEDCODF,48,MOBIC
+MEDCODF,52,SILDENAFIL CITRATE
+MEDCODF,53,TAMSULOSIN HYDROCHLORIDE
+MEDCODF,59,RHO IMMUNE GLOBULIN
+MEDCODF,71,CERTAVITE
+MEDCODF,76,TRILEPTAL
+MEDCODF,80,CARBIDOPA-LEVODOPA
+MEDCODF,81,EXELON
+MEDCODF,84,PREGABALIN
+MEDCODF,101,ISOSORBIDE DINITRATE
+MEDCODF,102,ISOSORBIDE MONONITRATE
+MEDCODF,109,URSODIOL
+MEDCODF,117,CRANBERRY
+MEDCODF,122,GATORADE
+MEDCODF,123,NICOTINE
+MEDCODF,133,CANDESARTAN
+MEDCODF,150,NICODERM CQ PATCH
+MEDCODF,159,KALETRA
+MEDCODF,161,BISOPROLOL
+MEDCODF,164,FIBRINOGEN (HUMAN)
+MEDCODF,167,NOVOLIN N
+MEDCODF,169,KETOROLAC TROMETHAMINE
+MEDCODF,176,PREDNISOLONE ACETATE
+MEDCODF,184,KEPPRA
+MEDCODF,195,TEMOZOLOMIDE
+MEDCODF,198,ENOXAPARIN SODIUM
+MEDCODF,200,MEPERIDINE HCL
+MEDCODF,208,CELECOXIB
+MEDCODF,213,PANTOPRAZOLE SODIUM
+MEDCODF,218,CARBAMIDE PEROXIDE
+MEDCODF,224,MILK AND MOLASSES ENEMA
+MEDCODF,233,CONCERTA
+MEDCODF,239,FEMHRT
+MEDCODF,240,ACEPHEN
+MEDCODF,253,LISPRO
+MEDCODF,254,CARTIA XT
+MEDCODF,259,FML
+MEDCODF,260,ACETAMINOPHEN
+MEDCODF,268,MOMETASONE FUROATE
+MEDCODF,269,SUCCINYLCHOLINE CHLORIDE
+MEDCODF,274,QVAR
+MEDCODF,280,ACETAMINOPHEN W/CODEINE
+MEDCODF,283,ACETAMINOPHEN W/OXYCODONE
+MEDCODF,295,ACETAZOLAMIDE
+MEDCODF,305,ACETIC ACID
+MEDCODF,316,LEFLUNOMIDE
+MEDCODF,320,ACETONE
+MEDCODF,338,ACETYLCYSTEINE
+MEDCODF,341,TDAP
+MEDCODF,358,FLORINEF
+MEDCODF,361,FLOVENT HFA
+MEDCODF,414,DOXAPRAM
+MEDCODF,486,ACTIVASE
+MEDCODF,535,ADENOSINE
+MEDCODF,560,ADRENALIN
+MEDCODF,597,ADVIL
+MEDCODF,645,AFRIN
+MEDCODF,785,ALCAINE
+MEDCODF,790,ALCOHOL
+MEDCODF,800,ALCOHOL ISOPROPYL
+MEDCODF,805,ALCOHOL RUBBING
+MEDCODF,830,ALDACTONE
+MEDCODF,880,ALKA-SELTZER
+MEDCODF,1002,NEXIUM
+MEDCODF,1003,ANAPROX DS
+MEDCODF,1012,BUDESONIDE
+MEDCODF,1017,BACTRIM DS
+MEDCODF,1020,OPTIVAR
+MEDCODF,1021,BUTORPHANOL TARTRATE
+MEDCODF,1022,METOPROLOL TARTRATE
+MEDCODF,1024,RABAVERT
+MEDCODF,1029,EFFEXOR XR
+MEDCODF,1030,ALLOPURINOL
+MEDCODF,1034,ADVAIR DISKUS
+MEDCODF,1036,GEODON
+MEDCODF,1038,HALDOL DECANOATE
+MEDCODF,1043,ZIPRASIDONE HCL
+MEDCODF,1044,Z-PAK
+MEDCODF,1050,TOLTERODINE TARTRATE
+MEDCODF,1053,AMPICILLIN AND SULBACTAM
+MEDCODF,1055,ORAPRED
+MEDCODF,1057,DETROL LA
+MEDCODF,1064,WELLBUTRIN SR
+MEDCODF,1084,LUMIGAN
+MEDCODF,1087,PROTOPIC
+MEDCODF,1094,CARDIZEM CD
+MEDCODF,1106,LUTEIN
+MEDCODF,1111,TRAVATAN
+MEDCODF,1116,ZYVOX
+MEDCODF,1119,INDERAL LA
+MEDCODF,1124,ULTRACET
+MEDCODF,1160,D5NS
+MEDCODF,1178,PODOFILOX
+MEDCODF,1193,HALOPERIDOL DECONATE
+MEDCODF,1196,MOXIFLOXACIN
+MEDCODF,1197,AMBISOME
+MEDCODF,1206,COENZYME Q10
+MEDCODF,1207,LITHIUM CARBONATE
+MEDCODF,1214,LANTUS
+MEDCODF,1216,OXCARBAZEPINE
+MEDCODF,1222,NORDITROPIN
+MEDCODF,1223,ALUMINUM CHLORIDE
+MEDCODF,1225,ALUMINUM HYDROXIDE
+MEDCODF,1228,BECLOMETHASONE DIPROPIONATE
+MEDCODF,1242,CEFAZOLIN SODIUM
+MEDCODF,1246,RIZATRIPTAN BENZOATE
+MEDCODF,1248,METERED DOSE INHALER
+MEDCODF,1259,MILK THISTLE
+MEDCODF,1264,DEPACON
+MEDCODF,1266,INSULIN GLARGINE
+MEDCODF,1275,ZONISAMIDE
+MEDCODF,1281,ADDERALL XR
+MEDCODF,1282,LATANOPROST
+MEDCODF,1290,AMANTADINE
+MEDCODF,1292,CALCIUM POLYCARBOPHIL
+MEDCODF,1297,NICOTINE GUM
+MEDCODF,1307,DORZOLAMIDE AND TIMOLOL
+MEDCODF,1312,CETYLPYRIDINIUM CHLORIDE
+MEDCODF,1378,AMIDATE
+MEDCODF,1530,AMITRIPTYLINE
+MEDCODF,1563,AMMONIA INHALANTS
+MEDCODF,1570,AMMONIUM CHLORIDE
+MEDCODF,1630,AMOXICILLIN
+MEDCODF,1640,AMOXIL
+MEDCODF,1660,AMPHETAMINE
+MEDCODF,1685,AMPICILLIN
+MEDCODF,1775,ANALGESIC
+MEDCODF,1838,ANAPROX
+MEDCODF,1865,ANCEF
+MEDCODF,1975,ANECTINE
+MEDCODF,1983,ANESTHETIC
+MEDCODF,2016,CLARINEX
+MEDCODF,2018,FOCALIN
+MEDCODF,2026,YASMIN
+MEDCODF,2027,GLUCAGEN
+MEDCODF,2036,EXTRA STRENGTH TYLENOL
+MEDCODF,2037,LEVETIRACETAM
+MEDCODF,2042,DUONEB
+MEDCODF,2054,TRIMETHOPRIM SULFATE/POLYMYXIN B SULFAT
+MEDCODF,2061,GUAIFENESIN/PSEUDOEPHEDRINE
+MEDCODF,2077,MEROPENEM
+MEDCODF,2079,NITROGLYCERIN SUBLINGUAL
+MEDCODF,2083,UNITHROID
+MEDCODF,2099,DEPAKOTE ER
+MEDCODF,2104,MAGNESIUM HYDROXIDE
+MEDCODF,2119,LEXAPRO
+MEDCODF,2127,BANANA BAG
+MEDCODF,2128,BENZONATATE
+MEDCODF,2131,ESOMEPRAZOLE MAGNESIUM
+MEDCODF,2137,ZYPREXA ZYDIS
+MEDCODF,2140,THIAMINE HCL
+MEDCODF,2146,ADOXA
+MEDCODF,2158,ANTIBIOTIC AGENT
+MEDCODF,2176,ALPHA LIPOIC ACID
+MEDCODF,2186,ORTHO EVRA
+MEDCODF,2187,ALPHAGAN P
+MEDCODF,2189,GLUCOPHAGE XR
+MEDCODF,2203,ABILIFY
+MEDCODF,2204,BILBERRY EXTRACT
+MEDCODF,2209,NOVOLOG
+MEDCODF,2213,ELIDEL
+MEDCODF,2223,ZETIA
+MEDCODF,2231,ADALAT CC
+MEDCODF,2244,CALAN SR
+MEDCODF,2247,FLOXIN OTIC
+MEDCODF,2249,PEPCID AC
+MEDCODF,2250,ANTIVERT
+MEDCODF,2256,ESCITALOPRAM OXALATE
+MEDCODF,2279,PULMICORT
+MEDCODF,2311,PIOGLITAZONE HCL
+MEDCODF,2315,ANUSOL-HC
+MEDCODF,2333,ROXICODONE
+MEDCODF,2405,APRESOLINE
+MEDCODF,2465,AQUAMEPHYTON
+MEDCODF,2470,AQUAPHOR
+MEDCODF,2485,AQUASOL A
+MEDCODF,2555,ARGININE
+MEDCODF,2627,ARMOUR THYROID
+MEDCODF,2645,ARTANE
+MEDCODF,2705,ASCORBIC ACID
+MEDCODF,2805,ASPIRIN
+MEDCODF,2875,ATARAX
+MEDCODF,2900,ATIVAN
+MEDCODF,2940,ATROPINE
+MEDCODF,2982,ATROVENT
+MEDCODF,3002,AVODART
+MEDCODF,3012,DEPAKOTE SPRINKLE
+MEDCODF,3039,IMODIUM A-D
+MEDCODF,3044,RENAL CAPS
+MEDCODF,3046,NEPRO
+MEDCODF,3050,AVEENO
+MEDCODF,3055,AVEENO LOTION
+MEDCODF,3056,CITROMA
+MEDCODF,3079,CROFAB
+MEDCODF,3080,STRATTERA
+MEDCODF,3081,AMOXICILLIN AND CLAVULANATE POTASSIUM
+MEDCODF,3091,AZELASTINE HCL
+MEDCODF,3099,CILOSTAZOL
+MEDCODF,3104,METROCREAM
+MEDCODF,3115,AYR SALINE MIST
+MEDCODF,3117,AZACTAM
+MEDCODF,3123,AZATHIOPRINE
+MEDCODF,3134,RESTASIS
+MEDCODF,3142,NIFEDIPINE ER
+MEDCODF,3156,BUPROPION SR
+MEDCODF,3161,MICROGESTIN FE
+MEDCODF,3173,BIOGLO
+MEDCODF,3184,WELLBUTRIN XL
+MEDCODF,3187,CRESTOR
+MEDCODF,3188,MUCINEX
+MEDCODF,3192,VIGAMOX
+MEDCODF,3201,MEMANTINE
+MEDCODF,3211,CIALIS
+MEDCODF,3226,ENALAPRIL MALEATE
+MEDCODF,3229,RED YEAST RICE
+MEDCODF,3237,ATOMOXETINE HCL
+MEDCODF,3269,SEASONALE
+MEDCODF,3272,METOPROLOL SUCCINATE
+MEDCODF,3273,NOVOLIN R
+MEDCODF,3276,SUBOXONE
+MEDCODF,3283,CEFDINIR
+MEDCODF,3296,IVERMECTIN
+MEDCODF,3309,PROVENTIL HFA
+MEDCODF,3318,HEPARIN SODIUM
+MEDCODF,3319,TRAMADOL HCL
+MEDCODF,3321,TRIMETHOPRIM SULFATE
+MEDCODF,3327,BIMATOPROST
+MEDCODF,3329,FERRLECIT
+MEDCODF,3332,BENADRYL ALLERGY
+MEDCODF,3359,MODAFINIL
+MEDCODF,3368,LINEZOLID
+MEDCODF,3371,ALTEPLASE
+MEDCODF,3381,MELOXICAM
+MEDCODF,3392,TYLENOL ELIXIR
+MEDCODF,3410,BACITRACIN
+MEDCODF,3411,FLAX SEED
+MEDCODF,3421,DARBEPOETIN ALFA
+MEDCODF,3423,BACLOFEN
+MEDCODF,3424,BACTERIOSTATIC WATER FOR IRRIG
+MEDCODF,3430,BACTRIM
+MEDCODF,3434,HYOSCYAMINE
+MEDCODF,3438,BACTROBAN
+MEDCODF,3442,SILVASORB
+MEDCODF,3700,BECLOMETHASONE
+MEDCODF,3905,BENADRYL
+MEDCODF,4000,BENTYL
+MEDCODF,4011,NAMENDA
+MEDCODF,4014,ARIPIPRAZOLE
+MEDCODF,4041,ALBUTEROL/ATROVENT
+MEDCODF,4042,SPIRIVA
+MEDCODF,4044,CIPROFLOXACIN EYE SOLUTION
+MEDCODF,4051,CYMBALTA
+MEDCODF,4058,DIALYVITE
+MEDCODF,4059,DOCUSATE -SENNA
+MEDCODF,4070,BENZOIN
+MEDCODF,4079,GLYCOLAX
+MEDCODF,4088,BENZOYL PEROXIDE
+MEDCODF,4093,JUVEN
+MEDCODF,4114,VYTORIN
+MEDCODF,4120,BETADINE
+MEDCODF,4146,EZETIMIBE
+MEDCODF,4175,METFORMIN HYDROCHLORIDE ER
+MEDCODF,4176,SENNA-S
+MEDCODF,4204,CARMEX
+MEDCODF,4235,BICILLIN
+MEDCODF,4246,FLORASTOR
+MEDCODF,4266,GARLIC OIL
+MEDCODF,4292,SENSIPAR
+MEDCODF,4299,TURMERIC
+MEDCODF,4307,SENNOSIDES
+MEDCODF,4320,ATENOLOL/CHLORTHALIDONE
+MEDCODF,4344,HYPROMELLOSE
+MEDCODF,4345,BIOTIN
+MEDCODF,4370,BISACODYL
+MEDCODF,4393,TRUVADA
+MEDCODF,4396,POLYCARBOPHIL
+MEDCODF,4421,ERTAPENEM
+MEDCODF,4422,BABY SHAMPOO
+MEDCODF,4423,LETROZOLE
+MEDCODF,4424,TRIFLURIDINE
+MEDCODF,4440,BISMUTH SUBSALICYLATE
+MEDCODF,4448,AMMONIUM LACTATE
+MEDCODF,4473,IOPAMIDOL
+MEDCODF,4488,ELETRIPTAN HYDROBROMIDE
+MEDCODF,4491,SYMBICORT
+MEDCODF,4529,METHYLPREDNISOLONE SODIUM SUCCINATE
+MEDCODF,4535,BARIUM SULFATE
+MEDCODF,4536,ABX OINTMENT
+MEDCODF,4556,SEVELAMER HYDROCHLORIDE
+MEDCODF,4576,DULOXETINE
+MEDCODF,4589,TIOTROPIUM BROMIDE
+MEDCODF,4612,IRON SUCROSE
+MEDCODF,4617,ACCUNEB
+MEDCODF,4622,EXEMESTANE
+MEDCODF,4649,MYFORTIC
+MEDCODF,4650,BRETHINE
+MEDCODF,4664,MIRENA
+MEDCODF,4679,STATINS
+MEDCODF,4680,MAGNOX
+MEDCODF,4684,S-ADENOSYL-L-METHIONINE
+MEDCODF,4803,BROMFED
+MEDCODF,4820,BROMPHEN
+MEDCODF,5012,PRESERVISION
+MEDCODF,5024,BUMEX
+MEDCODF,5033,LUNESTA
+MEDCODF,5035,BUPIVACAINE
+MEDCODF,5051,VESICARE
+MEDCODF,5054,SUBUTEX
+MEDCODF,5081,OXYIR
+MEDCODF,5095,BUTALBITAL
+MEDCODF,5097,LYRICA
+MEDCODF,5106,GLIPIZIDE ER
+MEDCODF,5154,TECHNETIUM TC 99M MERTIATIDE INJECTION
+MEDCODF,5171,PRAMOTIC OTIC DROPS
+MEDCODF,5172,SULFUR HEXAFLUORIDE
+MEDCODF,5194,DUTASTERIDE
+MEDCODF,5197,LOSARTAN-HCTZ
+MEDCODF,5198,TEGASEROD
+MEDCODF,5207,CEFUROXIME AXETIL
+MEDCODF,5212,FROVATRIPTAN
+MEDCODF,5218,CICLOPIROX
+MEDCODF,5223,HOMATROPINE-HYDROCODONE
+MEDCODF,5224,FLUORETS
+MEDCODF,5240,ISOTRETINOIN
+MEDCODF,5244,ROZEREM
+MEDCODF,5261,SOLIFENACIN
+MEDCODF,5265,CAFFEINE
+MEDCODF,5273,ANTIZOL
+MEDCODF,5280,CAFFEINE CITRATED
+MEDCODF,5291,LIDOCAINE/PRILOCAINE
+MEDCODF,5308,MUCINEX DM
+MEDCODF,5314,CATHFLO ACTIVASE
+MEDCODF,5320,CALAMINE
+MEDCODF,5324,EPLERENONE
+MEDCODF,5327,SPRINTEC
+MEDCODF,5331,COMMIT
+MEDCODF,5335,CALAMINE LOTION
+MEDCODF,5337,LOFIBRA
+MEDCODF,5338,FLUTICASON-SALMETEROL
+MEDCODF,5341,DROSPIRENONE
+MEDCODF,5347,CALAN
+MEDCODF,5375,CALCIFEROL
+MEDCODF,5393,CALCITONIN
+MEDCODF,5395,CALCIUM ACETATE
+MEDCODF,5405,CALCIUM CARBONATE
+MEDCODF,5415,CALCIUM
+MEDCODF,5418,CALCIUM CHLORIDE
+MEDCODF,5430,CALCIUM GLUCONATE
+MEDCODF,5648,CAPOTEN
+MEDCODF,5663,CARAFATE
+MEDCODF,5680,CARBAMAZEPINE
+MEDCODF,5789,CARDIZEM
+MEDCODF,5810,CARISOPRODOL
+MEDCODF,5820,CARMOL
+MEDCODF,5895,CATAPRES
+MEDCODF,5983,CEFADROXIL
+MEDCODF,5993,CEFTIN
+MEDCODF,5995,CEFAZOLIN
+MEDCODF,6004,FOCALIN XR
+MEDCODF,6017,AMLODIPINE/BENAZEPRIL
+MEDCODF,6064,GLYBURIDE/METFORMIN
+MEDCODF,6068,ANASTROZOLE
+MEDCODF,6074,ZOLEDRONIC ACID
+MEDCODF,6091,RALLY PACK
+MEDCODF,6092,ACETADOTE
+MEDCODF,6100,CENTRUM
+MEDCODF,6115,CEPACOL ANESTHETIC TROCHE
+MEDCODF,6121,RANEXA
+MEDCODF,6122,RIFAXIMIN
+MEDCODF,6125,CEPHALEXIN
+MEDCODF,6128,CEPHALOSPORINS
+MEDCODF,6129,ADACEL
+MEDCODF,6138,BOOSTRIX
+MEDCODF,6162,CEFUROXIME
+MEDCODF,6164,LEVEMIR
+MEDCODF,6176,OLOPATADINE
+MEDCODF,6193,JANUVIA
+MEDCODF,6194,REVATIO
+MEDCODF,6202,RIVASTIGMINE
+MEDCODF,6229,DAPTOMYCIN
+MEDCODF,6242,LEVSIN/SL
+MEDCODF,6247,FLECAINIDE
+MEDCODF,6249,SALONPAS
+MEDCODF,6253,JUNEL FE
+MEDCODF,6260,CHARCOAL
+MEDCODF,6291,TELMISARTAN
+MEDCODF,6302,OLMESARTAN
+MEDCODF,6324,CLOBAZAM
+MEDCODF,6374,CHILDREN'S TYLENOL
+MEDCODF,6465,CHLORAMPHENICOL
+MEDCODF,6470,CHLORASEPTIC
+MEDCODF,6495,CHLORDIAZEPOXIDE
+MEDCODF,6580,CHLOROQUINE
+MEDCODF,6620,CHLORPROMAZINE
+MEDCODF,6645,CHLORTHALIDONE
+MEDCODF,6800,CHRONULAC SYRUP
+MEDCODF,6815,CIMETIDINE
+MEDCODF,6839,CIPRO
+MEDCODF,6905,CLEOCIN
+MEDCODF,6913,CLEOCIN T
+MEDCODF,6920,CLINDAMYCIN
+MEDCODF,6925,CLINDAMYCIN (PHOSPHATE)
+MEDCODF,6980,CLONAZEPAM
+MEDCODF,6985,CLONIDINE
+MEDCODF,7001,OSELTAMIVIR
+MEDCODF,7002,FONDAPARINUX
+MEDCODF,7003,CLOTRIMAZOLE
+MEDCODF,7005,CLOVE OIL
+MEDCODF,7018,ORENCIA
+MEDCODF,7023,PROBIOTIC ACIDAPHILES
+MEDCODF,7049,APIDRA
+MEDCODF,7067,CO-TRIMOXAZOLE
+MEDCODF,7076,INVEGA
+MEDCODF,7079,BROVANA
+MEDCODF,7090,BANOPHEN
+MEDCODF,7096,FLUTICASONE PROPIONATE
+MEDCODF,7106,CINNAMON
+MEDCODF,7144,PROAIR HFA
+MEDCODF,7150,COD LIVER OIL
+MEDCODF,7170,BENAZEPRIL-HYDROCHLOROTHIAZIDE
+MEDCODF,7180,CODEINE
+MEDCODF,7182,PATADAY
+MEDCODF,7199,SILICONE GEL
+MEDCODF,7228,THERA-M
+MEDCODF,7250,COGENTIN
+MEDCODF,7251,PERCOCET 10
+MEDCODF,7265,COLACE
+MEDCODF,7275,COLCHICINE
+MEDCODF,7332,POLYVINYL ALCOHOL
+MEDCODF,7337,RACEPINEPHRINE
+MEDCODF,7342,SENOKOTXTRA
+MEDCODF,7366,VITAMIN D3
+MEDCODF,7371,CARBOXYMETHYLCELLULOSE
+MEDCODF,7386,BARACLUDE
+MEDCODF,7388,ENDOMENTRIN
+MEDCODF,7393,CLINDAMYCIN TOPICAL
+MEDCODF,7406,VYVANSE
+MEDCODF,7412,ASA
+MEDCODF,7422,SACCHAROMYCES BOULARDII
+MEDCODF,7450,PREZISTA
+MEDCODF,7470,COMPAZINE
+MEDCODF,7481,XYZAL
+MEDCODF,7534,ETONOGESTREL
+MEDCODF,7576,ALIGN
+MEDCODF,7606,CALPHRON
+MEDCODF,7616,DERMABOND
+MEDCODF,7622,FLUARIX
+MEDCODF,7652,ETHINYL ESTRADIOL-NORETHINDRONE
+MEDCODF,7688,INSULIN ASPART
+MEDCODF,7706,MYCOPHENOLIC ACID
+MEDCODF,7755,CORTAID
+MEDCODF,7760,CORTEF
+MEDCODF,7778,CORTICOTROPIN
+MEDCODF,7780,CORTIFOAM
+MEDCODF,7920,COUGH SYRUP
+MEDCODF,7930,COUMADIN
+MEDCODF,7997,CREON
+MEDCODF,8006,TAMSULOSIN
+MEDCODF,8009,INSULIN N
+MEDCODF,8015,CROMOLYN
+MEDCODF,8032,BYSTOLIC
+MEDCODF,8047,LIALDA
+MEDCODF,8058,PRENATAL
+MEDCODF,8061,TENOFOVIR
+MEDCODF,8066,IOHEXOL
+MEDCODF,8067,BICARB
+MEDCODF,8074,PIPERACILLIN TAZOBACTAM
+MEDCODF,8077,ESOMEPRAZOLE
+MEDCODF,8084,LIDOGEL
+MEDCODF,8090,CYANOCOBALAMIN
+MEDCODF,8097,EMTRICITABINE/TENOFOVIR
+MEDCODF,8140,CYCLOGYL
+MEDCODF,8147,MICRO-K
+MEDCODF,8149,ADVAIR
+MEDCODF,8161,ROSUVASTATIN
+MEDCODF,8179,SANCTURA XR
+MEDCODF,8180,CYPROHEPTADINE
+MEDCODF,8196,ECZEMA CREAM
+MEDCODF,8202,ALBUTEROL/IPRATROPIUM
+MEDCODF,8204,TADALAFIL
+MEDCODF,8209,MUCINEX D
+MEDCODF,8212,SEROQUEL XR
+MEDCODF,8219,SUDOGEST
+MEDCODF,8222,SALINE LOCK
+MEDCODF,8224,CITRANATAL
+MEDCODF,8226,PYRIDINE
+MEDCODF,8230,CYTOMEL
+MEDCODF,8234,PRISTIQ
+MEDCODF,8286,MULTIHANCE
+MEDCODF,8293,SITAGLIPTIN
+MEDCODF,8303,BACITRACIN ZINC
+MEDCODF,8304,BROMPLEX HD
+MEDCODF,8307,ATROPINE/HYOSCYAMINE/PB/SCOPOL
+MEDCODF,8317,BACITRACIN W/NEOSPORIN
+MEDCODF,8340,D-50
+MEDCODF,8341,CALCIUM CARBONATE W/VIT D
+MEDCODF,8343,OCEAN NASAL SPRAY
+MEDCODF,8351,IRON SULFATE
+MEDCODF,8378,VARENICLINE
+MEDCODF,8413,LACTAID
+MEDCODF,8418,POLYMYXIN B SULFATE DROPS
+MEDCODF,8426,DOXYLAMINE
+MEDCODF,8429,RHOPHYLAC
+MEDCODF,8432,NOVOLOG FLEXPEN
+MEDCODF,8440,DAPSONE
+MEDCODF,8452,TUSSIONEX PENNKINETIC
+MEDCODF,8481,ADIPEX-P
+MEDCODF,8497,CENTRUM D
+MEDCODF,8513,OPHTHALMIC SOLUTION
+MEDCODF,8535,DDAVP
+MEDCODF,8547,PCV
+MEDCODF,8552,PEG 3350
+MEDCODF,8565,DEBROX
+MEDCODF,8585,DECADRON
+MEDCODF,8591,ISENTRESS
+MEDCODF,8592,NEBIVOLOL
+MEDCODF,8595,DECADRON PHOSPHATE
+MEDCODF,8611,BENZAC AC
+MEDCODF,8619,RALTEGRAVIR
+MEDCODF,8637,IODIXANOL
+MEDCODF,8667,IBANDRONATE
+MEDCODF,8670,DECONGESTANT
+MEDCODF,8678,BRINZOLAMIDE
+MEDCODF,8679,GLATIRAMER
+MEDCODF,8688,REGADENOSON
+MEDCODF,8692,MEDIHONEY
+MEDCODF,8753,DELSYM
+MEDCODF,8770,DELTASONE
+MEDCODF,8835,DEPAKENE
+MEDCODF,8836,DEPAKOTE
+MEDCODF,8865,DEPO-MEDROL
+MEDCODF,8870,DEPO-PROVERA
+MEDCODF,9000,DERMOPLAST
+MEDCODF,9002,CONTRAST
+MEDCODF,9025,DESITIN
+MEDCODF,9038,TOPICAL SKIN CREAM
+MEDCODF,9039,HYDROFERA BLUE
+MEDCODF,9075,DEXAMETHASONE
+MEDCODF,9077,GADOLINIUM
+MEDCODF,9080,DEXAMETHASONE ACETATE
+MEDCODF,9090,DEXAMETHASONE SODIUM
+MEDCODF,9095,DEXAMETHASONE SODIUM PHOSPHATE
+MEDCODF,9122,ULORIC
+MEDCODF,9149,INSULIN R
+MEDCODF,9151,STEROID
+MEDCODF,9157,CELLULOSE OXIDIDE
+MEDCODF,9174,PRECEDEX
+MEDCODF,9175,DEXTROSE
+MEDCODF,9199,LACOSAMIDE
+MEDCODF,9213,ESZOPICLONE
+MEDCODF,9224,HEMATOMA BLOCK
+MEDCODF,9229,SULFONAMIDE
+MEDCODF,9230,CEFTRIAXONE W/LIDOCAINE
+MEDCODF,9237,DEXLANSOPRAZOLE
+MEDCODF,9253,EPIPEN JR
+MEDCODF,9270,SILVER ALGINATE
+MEDCODF,9297,VALSARTAN/HYDROCHLOROTHIAZIDE
+MEDCODF,9301,ANXIOLYTIC
+MEDCODF,9305,DIAMOX
+MEDCODF,9318,MYCOLOG II
+MEDCODF,9319,DOCOSAHEXAENOIC
+MEDCODF,9326,METFORMIN ER
+MEDCODF,9327,LEXISCAN
+MEDCODF,9329,URO-JET
+MEDCODF,9334,PALIPERIDONE
+MEDCODF,9344,PACKED RED BLOOD CELLS
+MEDCODF,9361,PRENATAL AD
+MEDCODF,9364,DROSPIRENONE/ETHINYL ESTRADIOL
+MEDCODF,9365,DIATRIZOATE
+MEDCODF,9366,ANTIBACTERIAL SOAP
+MEDCODF,9370,DIAZEPAM
+MEDCODF,9377,Z-PACK
+MEDCODF,9378,MAALOX MAX
+MEDCODF,9384,DEXMETHYLPHENIDATE
+MEDCODF,9390,DIBUCAINE
+MEDCODF,9391,SAPHRIS
+MEDCODF,9392,LET GEL
+MEDCODF,9396,INTUNIV
+MEDCODF,9417,THERA-M PLUS
+MEDCODF,9453,FELODIPINE ER
+MEDCODF,9455,DICYCLOMINE
+MEDCODF,9481,MENTHOL/METHYL SALICYLATE
+MEDCODF,9495,DIETHYLPROPION
+MEDCODF,9522,TOPEX
+MEDCODF,9545,DIGOXIN
+MEDCODF,9551,POSIFLUSH
+MEDCODF,9562,DEXTROMETHORPHAN/GUAIFENSIN
+MEDCODF,9576,POTASSIUM CITRATE
+MEDCODF,9577,NYQUIL
+MEDCODF,9579,DESOGESTREL ETHINYL-ESTRADIOL
+MEDCODF,9581,ALMOTRIPTAN
+MEDCODF,9583,LANTUS SOLOSTAR
+MEDCODF,9585,DILANTIN
+MEDCODF,9587,BUPROPION XL
+MEDCODF,9589,PROPRANOLOL ER
+MEDCODF,9598,EYE LUBRICANT
+MEDCODF,9600,DILAUDID
+MEDCODF,9601,RENVELA
+MEDCODF,9603,RAMELTEON
+MEDCODF,9609,DOFETILIDE
+MEDCODF,9614,ZOLPIDEM
+MEDCODF,9621,NIFEDIPINE XL
+MEDCODF,9624,CLOBETASOL PROPIONATE
+MEDCODF,9648,RELISTOR
+MEDCODF,9655,IV FLUIDS
+MEDCODF,9657,LIDOCAINE/TETRACAINE
+MEDCODF,9667,DEXMEDETOMIDINE
+MEDCODF,9669,XYLOCAINE-MPF
+MEDCODF,9687,TESTOSTERONE CYPIONATE
+MEDCODF,9718,EXENATIDE
+MEDCODF,9721,UBIDECARENONE
+MEDCODF,9722,CHOLECALCIFEROL
+MEDCODF,9729,MALATHION
+MEDCODF,9734,ASPIRIN/ACETAMINOPHEN/CAFFEINE
+MEDCODF,9741,FEROSUL
+MEDCODF,9760,KETOTIFEN FUMARATE
+MEDCODF,9772,TOVIAZ
+MEDCODF,9783,INSULIN 70/30
+MEDCODF,9787,HYDROCORTISONE OTIC
+MEDCODF,9789,PERFLUTREN
+MEDCODF,9809,ASPIR-LOW
+MEDCODF,9827,GADOBENATE DIMEGLUMINE
+MEDCODF,9834,DITROPAN XL
+MEDCODF,9848,ACELLULAR PERTUSSIS
+MEDCODF,9849,ENALAPRILAT
+MEDCODF,9850,DIPHENHYDRAMINE
+MEDCODF,9867,POTASSIUM BICARBONATE
+MEDCODF,9876,POWERADE
+MEDCODF,9880,DIPHENOXYLATE HCL & ATROPINE SULFATE
+MEDCODF,9882,DEXTROMETHORPHAN
+MEDCODF,9888,INSULIN DETEMIR
+MEDCODF,9899,MEPILEX AG
+MEDCODF,9902,GENTEAL PF
+MEDCODF,9910,VIMPAT
+MEDCODF,9924,DRONEDARONE
+MEDCODF,9928,DASATINIB
+MEDCODF,9931,ETHINYL ESTRADIOL/LEVONORGESTREL
+MEDCODF,9944,RANOLAZINE
+MEDCODF,9954,DIVALPROEX
+MEDCODF,9958,RIVAROXABAN
+MEDCODF,9964,DIASTAT ACUDIAL
+MEDCODF,9975,DISULFIRAM
+MEDCODF,9979,SODIUM POLYSTYRENE SULFONATE
+MEDCODF,9995,DITROPAN
+MEDCODF,10003,ELDERBERRY JUICE
+MEDCODF,10025,DIURIL
+MEDCODF,10028,INVEGA SUSTENNA
+MEDCODF,10053,SE-NATAL
+MEDCODF,10055,DOBUTREX
+MEDCODF,10064,UBIQUINONE
+MEDCODF,10078,DIGITAL NERVE BLOCK
+MEDCODF,10087,DOCUSATE
+MEDCODF,10113,NERVE BLOCK
+MEDCODF,10121,DULERA
+MEDCODF,10123,VICTOZA
+MEDCODF,10126,DOLOBID
+MEDCODF,10131,OCTAGAM
+MEDCODF,10149,LIDOCAINE/EPINEPHRINE/MARCAINE
+MEDCODF,10157,MINERAL OIL ENEMA
+MEDCODF,10161,ETHANOL
+MEDCODF,10166,BUPRENORPHINE-NALOXONE
+MEDCODF,10169,MCV4
+MEDCODF,10181,LISDEXAMFETAMINE
+MEDCODF,10192,SALINE FLUSH
+MEDCODF,10210,DONNATAL
+MEDCODF,10225,DOPAMINE
+MEDCODF,10231,NEOMYCIN/POLYMYXIN B/HYDROCORTISONE
+MEDCODF,10234,USTEKINUMAB
+MEDCODF,10238,BUTALBITAL-ASA-CAFFEINE-CODEINE
+MEDCODF,10241,GADOTERIDOL
+MEDCODF,10248,FEXOFENADINE-PSEUDOEPHEDRINE
+MEDCODF,10251,TROSPIUM
+MEDCODF,10256,NICOTINE POLACRILEX
+MEDCODF,10262,HYDROCORTISONE-PRAMOXINE
+MEDCODF,10272,STELARA
+MEDCODF,10299,IMMUNOGLOBULIN
+MEDCODF,10301,VITAMIN D2
+MEDCODF,10307,NASAL IRRIGATION
+MEDCODF,10316,PCV 13
+MEDCODF,10322,HYDROCHLOROTHIAZIDE/TRIAMTERENE
+MEDCODF,10325,DOXEPIN
+MEDCODF,10328,BRIMONIDINE-TIMOLOL
+MEDCODF,10337,ADALIMUMAB
+MEDCODF,10355,DOXYCYCLINE
+MEDCODF,10356,PRADAXA
+MEDCODF,10360,DOXYLAMINE SUCCINATE & PYRIDOXINE HCL
+MEDCODF,10368,LEVOCETIRIZINE DIHYDROCHLORIDE
+MEDCODF,10389,DEXTROAMPHETAMINE/AMPHETAMINE
+MEDCODF,10393,LORATADINE-PSEUDOEPHEDRINE
+MEDCODF,10399,CIPROFLOXACIN-DEXAMETHASONE
+MEDCODF,10437,PRASUGREL
+MEDCODF,10440,DRISDOL
+MEDCODF,10464,EMU OIL
+MEDCODF,10496,PROHANCE
+MEDCODF,10500,DROPERIDOL
+MEDCODF,10518,DRYSOL
+MEDCODF,10526,INSULIN ISOPHANE AND REGULAR
+MEDCODF,10528,PRORENAL
+MEDCODF,10575,DULCOLAX
+MEDCODF,10800,DURICEF
+MEDCODF,10815,DYAZIDE
+MEDCODF,10865,DYRENIUM
+MEDCODF,10975,ECOTRIN
+MEDCODF,11065,ELAVIL
+MEDCODF,11093,RECOTHROM
+MEDCODF,11096,BESIFLOXACIN
+MEDCODF,11128,PROLIA
+MEDCODF,11130,ELECTROLYTE
+MEDCODF,11142,LATUDA
+MEDCODF,11143,VIIBRYD
+MEDCODF,11152,ELOCON
+MEDCODF,11160,CLEARLAX
+MEDCODF,11161,CEFTAROLINE
+MEDCODF,11171,DEFINITY
+MEDCODF,11172,OPTISON
+MEDCODF,11197,LURASIDONE
+MEDCODF,11224,OFIRMEV
+MEDCODF,11228,QUINAPRIL-HCTZ
+MEDCODF,11281,SUPPLEMENTAL SHAKES
+MEDCODF,11309,OCULAR LUBRICANT
+MEDCODF,11354,BUDESONIDE-FORMOTEROL
+MEDCODF,11384,ISOVUE-370
+MEDCODF,11387,VASHE
+MEDCODF,11393,XARELTO
+MEDCODF,11450,EPHEDRINE
+MEDCODF,11535,EPINEPHRICAINE
+MEDCODF,11540,EPINEPHRINE
+MEDCODF,11548,EPIPEN
+MEDCODF,11615,ERGOCALCIFEROL
+MEDCODF,11657,ERYPED
+MEDCODF,11665,ERYTHROMYCIN
+MEDCODF,11668,ERYTHROMYCIN OPHTHALMIC
+MEDCODF,11688,ESGIC
+MEDCODF,11740,ESTRACE
+MEDCODF,11745,ESTRADIOL
+MEDCODF,11800,ESTROGEN
+MEDCODF,11880,ETHINYL ESTRADIOL
+MEDCODF,11898,ETHOSUXAMIDE
+MEDCODF,11945,EUCERIN
+MEDCODF,12000,MERREM
+MEDCODF,12006,MICROGESTIN
+MEDCODF,12007,MIDAZOLAM
+MEDCODF,12008,MORPHINE ER
+MEDCODF,12009,ALENDRONATE
+MEDCODF,12011,NEXPLANON
+MEDCODF,12013,NICOTINE PATCH
+MEDCODF,12016,NORETHINDRONE
+MEDCODF,12023,ORAPRED ODT
+MEDCODF,12028,OXYCODONE
+MEDCODF,12029,OXYBUTYNIN
+MEDCODF,12031,OXYMETAZOLINE
+MEDCODF,12034,PANTOPRAZOLE
+MEDCODF,12036,PARAGARD
+MEDCODF,12042,ASPIR 81
+MEDCODF,12046,PERCOCET
+MEDCODF,12056,POLYMYXIN B-TRIMETHOPRIM
+MEDCODF,12057,TUBERCULIN PURIFIED PROTEIN DERIVATIVE
+MEDCODF,12060,BENZOCAINE/DEXTROMETHORPHAN
+MEDCODF,12062,BIRTH CONTROL PILLS
+MEDCODF,12071,CHERATUSSIN AC
+MEDCODF,12078,EYE PREPARATION
+MEDCODF,12082,PROMETHAZINE DM
+MEDCODF,12088,ROBITUSSIN DM
+MEDCODF,12090,ROMYCIN
+MEDCODF,12096,SALINE MIST
+MEDCODF,12104,SINUS RINSE
+MEDCODF,12106,SYSTANE ULTRA
+MEDCODF,12108,DILTIAZEM ER
+MEDCODF,12116,FESOTERODINE
+MEDCODF,12122,GUAIFENESIN DM
+MEDCODF,12123,ZYRTEC-D
+MEDCODF,12149,CORTISPORIN
+MEDCODF,12151,DEXTROMETHORPHAN/PROMETHAZINE
+MEDCODF,12154,ESCITALOPRAM
+MEDCODF,12157,LEVOCETIRIZINE
+MEDCODF,12158,LEUPROLIDE
+MEDCODF,12161,MOMETASONE
+MEDCODF,12171,NORGESTIMATE-ETHINYL ESTRADIOL
+MEDCODF,12176,PREPARATION H
+MEDCODF,12189,GARLIC
+MEDCODF,12191,LEVALBUTEROL
+MEDCODF,12196,SULFAMETHOXAZOLE-TRIMETHOPRIM
+MEDCODF,12199,CORTIZONE-10
+MEDCODF,12202,FORMOTEROL-MOMETASONE
+MEDCODF,12216,HEPARIN PORCINE
+MEDCODF,12227,ZIOPTAN
+MEDCODF,12236,CAMPHOR-MENTHOL
+MEDCODF,12257,ARMODAFINIL
+MEDCODF,12287,CETIRIZINE-PSEUDOEPHEDRINE
+MEDCODF,12300,FERGON
+MEDCODF,12318,MYRBETRIQ
+MEDCODF,12342,BRILINTA
+MEDCODF,12368,EFFER-K
+MEDCODF,12396,LINAGLIPTIN
+MEDCODF,12436,PHENYLEPHRINE-CHLORPHENIRAMINE-DEXTROME
+MEDCODF,12440,BENLYSTA
+MEDCODF,12476,EMTRICITABINE/RILPIVIRINE/TENOFOVIR
+MEDCODF,12477,ARFORMOTEROL
+MEDCODF,12479,CYANOACRYLATE
+MEDCODF,12480,FERROUS GLUCONATE
+MEDCODF,12482,GADAVIST
+MEDCODF,12490,FERROUS SULFATE
+MEDCODF,12521,FIBERCON
+MEDCODF,12585,FLAGYL
+MEDCODF,12620,FLEET ENEMA
+MEDCODF,12635,FLEXERIL
+MEDCODF,12715,FLUORESCEIN
+MEDCODF,12735,FLUORIDE
+MEDCODF,12780,FLUPHENAZINE
+MEDCODF,12830,FLUZONE
+MEDCODF,12865,FOLIC ACID
+MEDCODF,12880,FOLVITE
+MEDCODF,12967,FORTAZ
+MEDCODF,13009,ELIQUIS
+MEDCODF,13011,ETONOGESTREL/ETHINYL ESTRADIOL
+MEDCODF,13015,LISINOPRIL-HYDROCHLOROTHIAZIDE
+MEDCODF,13034,AFLIBERCEPT
+MEDCODF,13035,FUL-GLO
+MEDCODF,13036,ALBENZA
+MEDCODF,13063,DOLUTEGRAVIR
+MEDCODF,13094,LINACLOTIDE
+MEDCODF,13097,LINZESS
+MEDCODF,13103,L-TYROSINE
+MEDCODF,13104,LUBIPROSTONE
+MEDCODF,13105,FURADANTIN
+MEDCODF,13111,MIRABEGRON
+MEDCODF,13118,FUROSEMIDE
+MEDCODF,13121,PITAVASTATIN
+MEDCODF,13122,PROLENSA
+MEDCODF,13129,ROFLUMILAST
+MEDCODF,13130,SIMBRINZA
+MEDCODF,13146,TINIDAZOLE
+MEDCODF,13149,DIHYDROERGOTAMINE
+MEDCODF,13154,ELLA
+MEDCODF,13156,FOSFOMYCIN
+MEDCODF,13159,TENIVAC
+MEDCODF,13161,TICAGRELOR
+MEDCODF,13205,GARAMYCIN
+MEDCODF,13215,GASTROGRAFIN
+MEDCODF,13220,GAVISCON
+MEDCODF,13275,GELFOAM
+MEDCODF,13320,GENTAMICIN
+MEDCODF,13535,GLUCAGON
+MEDCODF,13550,GLUCOSE
+MEDCODF,13553,GLUCOTROL
+MEDCODF,13590,GLUTOSE
+MEDCODF,13655,GLYCOPYRROLATE
+MEDCODF,13800,GRISEOFULVIN
+MEDCODF,13835,GUAIFENESIN
+MEDCODF,13838,GUAIFENESIN W/CODEINE
+MEDCODF,13930,GYNE-LOTRIMIN
+MEDCODF,13999,HALCION
+MEDCODF,14000,HALDOL
+MEDCODF,14002,APIXABAN
+MEDCODF,14006,GADOBUTROL
+MEDCODF,14008,ANORO ELLIPTA
+MEDCODF,14013,BREO ELLIPTA
+MEDCODF,14014,ACETAMINOPHEN/BUTALBITAL/CAFFEINE
+MEDCODF,14019,IMBRUVICA
+MEDCODF,14023,OTEZLA
+MEDCODF,14040,HALOPERIDOL
+MEDCODF,14046,ATOVAQUONE-PROGUANIL
+MEDCODF,14076,DAPAGLIFLOZIN
+MEDCODF,14087,FARXIGA
+MEDCODF,14102,JARDIANCE
+MEDCODF,14122,TIVICAY
+MEDCODF,14131,ABACAVIR-DOLUTEGRAVIR-LAMIVUDINE
+MEDCODF,14225,HEP-LOCK
+MEDCODF,14240,HEPARIN
+MEDCODF,14415,HIBICLENS
+MEDCODF,14727,HUMULIN
+MEDCODF,14730,HURRICAINE
+MEDCODF,14750,HYALURONIDASE
+MEDCODF,14840,HYDRALAZINE
+MEDCODF,14875,HYDREA
+MEDCODF,14930,HYDROCHLOROTHIAZIDE
+MEDCODF,14955,HYDROCODONE
+MEDCODF,14965,HYDROCORTISONE
+MEDCODF,14985,HYDRODIURIL
+MEDCODF,14990,HYDROGEN PEROXIDE
+MEDCODF,15005,HYDROMORPHONE
+MEDCODF,15019,GLYXAMBI
+MEDCODF,15023,NEXTERONE
+MEDCODF,15046,HYOPHEN
+MEDCODF,15070,HYDROXYCHLOROQUINE
+MEDCODF,15090,HYDROXYUREA
+MEDCODF,15100,HYDROXYZINE
+MEDCODF,15105,HYDROXYZINE PAMOATE
+MEDCODF,15115,HYGROTON
+MEDCODF,15195,HYPERAB
+MEDCODF,15307,HYTRIN
+MEDCODF,15395,IBUPROFEN
+MEDCODF,15455,ICY HOT ANALGESIC BALM
+MEDCODF,15495,ILOTYCIN
+MEDCODF,15545,IMODIUM
+MEDCODF,15548,IMOVAX RABIES
+MEDCODF,15555,IMURAN
+MEDCODF,15560,INAPSINE
+MEDCODF,15575,INDERAL
+MEDCODF,15590,INDOCIN
+MEDCODF,15600,INDOMETHACIN
+MEDCODF,15680,INSULIN
+MEDCODF,15730,IODINE
+MEDCODF,15805,IOPIDINE
+MEDCODF,15985,ISOLYTE
+MEDCODF,15990,ISONIAZID
+MEDCODF,16000,DICLEGIS
+MEDCODF,16007,GENVOYA
+MEDCODF,16009,INCRUSE ELLIPTA
+MEDCODF,16016,TOUJEO SOLOSTAR
+MEDCODF,16018,TRULICITY
+MEDCODF,16020,ISOPROPYL ALCOHOL
+MEDCODF,16051,VELTASSA
+MEDCODF,16061,ENTRESTO
+MEDCODF,16076,INSULIN DEGLUDEC
+MEDCODF,16077,VRAYLAR
+MEDCODF,16089,KCENTRA
+MEDCODF,16090,ISOPTO TEARS
+MEDCODF,16095,ISORDIL
+MEDCODF,16096,JADENU
+MEDCODF,16104,INSULIN LISPRO
+MEDCODF,16105,ISOSORBIDE
+MEDCODF,16106,ALOGLIPTIN
+MEDCODF,16108,FLUTICASONE FUROATE
+MEDCODF,16111,OTOVEL
+MEDCODF,16112,EUCRISA
+MEDCODF,16113,NUPLAZID
+MEDCODF,16114,STIOLTO RESPIMAT
+MEDCODF,16123,DUPIXENT
+MEDCODF,16124,LACTOBACILLUS RHAMNOSUS
+MEDCODF,16128,TRULANCE
+MEDCODF,16132,SACUBITRIL
+MEDCODF,16134,OPTICAINE
+MEDCODF,16136,AMPICILLIN/SULBACTAM
+MEDCODF,16139,SACUBITRIL/VALSARTAN
+MEDCODF,16141,TETANUS-DIPTHERIA TOXOIDS-TD
+MEDCODF,16143,VENELEX
+MEDCODF,16157,NUCALA
+MEDCODF,16164,AIMOVIG
+MEDCODF,16167,TRELEGY ELLIPTA
+MEDCODF,16169,BIKTARVY
+MEDCODF,16181,CLENPIQ
+MEDCODF,16186,OZEMPIC
+MEDCODF,16192,CANNABIDIOL
+MEDCODF,16196,CLEVIDIPINE
+MEDCODF,16197,GADOTERATE MEGLUMINE
+MEDCODF,16214,EFINACONAZOLE
+MEDCODF,16215,K-LYTE DS
+MEDCODF,16217,VASOPRESSIN
+MEDCODF,16218,DORNASE ALPHA (PULMOZYME)
+MEDCODF,16219,DIPHENHYDRAMINE/LIDOCAINE/NYSTATIN TOPI
+MEDCODF,16221,CAPSAICIN-MENTHOL TOPICAL
+MEDCODF,16224,LIDOCAINE-MENTHOL TOPICAL
+MEDCODF,16229,ELVITEG/COBI/EMTRIC/TENOFO ALA
+MEDCODF,16232,TIOTROPIUM-OLODATEROL
+MEDCODF,16238,BACILLUS COAGULANS
+MEDCODF,16243,MAGNESIUM GLYCINATE
+MEDCODF,16259,VITAMIN A & D TOPICAL
+MEDCODF,16264,IXEKIZUMAB
+MEDCODF,16271,ZINC ACETATE
+MEDCODF,16275,PRUCALOPRIDE
+MEDCODF,16276,RETACRIT
+MEDCODF,16281,ADMELOG
+MEDCODF,16283,SEMAGLUTIDE
+MEDCODF,16286,BONJESTA
+MEDCODF,16291,EMGALITY
+MEDCODF,16292,AJOVY
+MEDCODF,16299,EMPAGLIFLOZIN
+MEDCODF,16301,TRESIBA
+MEDCODF,16323,SYMTUZA
+MEDCODF,16324,REMDESIVIR
+MEDCODF,16326,SODIUM ZIRCONIUM CYCLOSILICATE
+MEDCODF,16327,TRINTELLIX
+MEDCODF,16332,BREXPIPRAZOLE
+MEDCODF,16334,BASAGLAR
+MEDCODF,16336,CORLANOR
+MEDCODF,16338,NURTEC ODT
+MEDCODF,16341,ESLICARBAZEPINE ACETATE
+MEDCODF,16346,NINJACOF-D
+MEDCODF,16348,NALOXEGOL
+MEDCODF,16351,LOKELMA
+MEDCODF,16354,PAXLOVID
+MEDCODF,16357,VEKLURY
+MEDCODF,16359,DULAGLUTIDE
+MEDCODF,16362,BARICITINIB
+MEDCODF,16363,UMECLIDINIUM-VILANTEROL
+MEDCODF,16364,ERENUMAB-AOOE
+MEDCODF,16365,KAOPECTATE
+MEDCODF,16367,UBREVLY
+MEDCODF,16369,GALCANEZUMAB
+MEDCODF,16371,BAMLANIVIMAB
+MEDCODF,16373,ADDYI
+MEDCODF,16379,SUVOREXANT
+MEDCODF,16383,PERAMPANEL
+MEDCODF,16384,LEVOMEFOLATE
+MEDCODF,16386,"COVID-19 VACCINE, MODERNA"
+MEDCODF,16387,BREZTRI-AEROSPHERE
+MEDCODF,16388,REGEN-COV
+MEDCODF,16389,COVID-19 VACCINE
+MEDCODF,16391,SOTROVIMAB
+MEDCODF,16392,UBROGEPANT
+MEDCODF,16393,CILNIDIPINE
+MEDCODF,16394,MEPHENTERMINE
+MEDCODF,16396,HEATHER
+MEDCODF,16397,COVID-19 BNT162B2
+MEDCODF,16398,DORAVIRINE
+MEDCODF,16399,WIXELA
+MEDCODF,16400,DAPAGLIFLOZIN-METFORMIN
+MEDCODF,16401,BEBTELOVIMAB
+MEDCODF,16402,MYXREDLIN
+MEDCODF,16403,SYMJEPI
+MEDCODF,16404,SHAROBEL
+MEDCODF,16406,BAQSIMI
+MEDCODF,16407,CABENUVA
+MEDCODF,16408,LAGEVRIO
+MEDCODF,16409,NOZIN
+MEDCODF,16410,VERICIGUAT
+MEDCODF,16411,UPADACITINIB
+MEDCODF,16412,VALTOCO
+MEDCODF,16413,CLARISCAN
+MEDCODF,16414,DIACOMIT
+MEDCODF,16416,NAYZILAM
+MEDCODF,16417,MOUNJARO
+MEDCODF,16418,TECOVIRIMAT
+MEDCODF,16419,ARTESUNATE
+MEDCODF,16421,SEMGLEE
+MEDCODF,16455,KAYEXALATE
+MEDCODF,16475,KEFLEX
+MEDCODF,16505,KENALOG
+MEDCODF,16585,KETALAR
+MEDCODF,16590,KETAMINE
+MEDCODF,16710,KLOR-CON
+MEDCODF,16800,KONSYL
+MEDCODF,16955,LACTOBACILLUS ACIDOPHILUS
+MEDCODF,16975,LACTULOSE
+MEDCODF,17070,LANOLIN
+MEDCODF,17115,LANOXIN
+MEDCODF,17165,LASIX
+MEDCODF,17243,LAXATIVE
+MEDCODF,17355,LEVOPHED
+MEDCODF,17365,LEVOTHROID
+MEDCODF,17370,LEVOTHYROXINE
+MEDCODF,17375,LEVSIN
+MEDCODF,17450,LIBRIUM
+MEDCODF,17475,LIDEX
+MEDCODF,17485,LIDOCAINE
+MEDCODF,17490,LIDOCAINE HCL
+MEDCODF,17495,LIDOCAINE HCL W/EPINEPHRINE
+MEDCODF,17560,LIORESAL
+MEDCODF,17563,LIOTHYRONINE SODIUM
+MEDCODF,17595,LIPODERM
+MEDCODF,17715,LITHIUM
+MEDCODF,17725,LITHOBID
+MEDCODF,17833,LOCAL ANESTHETIC
+MEDCODF,17840,LOESTRIN
+MEDCODF,17865,LOMOTIL
+MEDCODF,17880,LOPERAMIDE
+MEDCODF,17883,LOPID
+MEDCODF,17885,LOPRESSOR
+MEDCODF,17888,LORAZEPAM
+MEDCODF,17925,LOTRIMIN
+MEDCODF,18015,LUMINAL
+MEDCODF,18050,LYSINE
+MEDCODF,18125,MAALOX
+MEDCODF,18189,MAGNESIUM CARBONATE
+MEDCODF,18190,MAGNESIUM CHLORIDE
+MEDCODF,18195,MAGNESIUM CITRATE
+MEDCODF,18200,MAGNESIUM GLUCONATE
+MEDCODF,18215,MAGNESIUM SULFATE
+MEDCODF,18220,MAGNESIUM TRISILICATE
+MEDCODF,18315,MANDELAMINE
+MEDCODF,18345,MANNITOL
+MEDCODF,18395,MARCAINE
+MEDCODF,18400,MARCAINE HCL W/EPINEPHRN
+MEDCODF,18523,MAXZIDE
+MEDCODF,18555,MECLIZINE
+MEDCODF,18640,MEDROL
+MEDCODF,18643,MEDROXYPROGESTERONE
+MEDCODF,18655,MEGACE
+MEDCODF,18663,MEGESTROL
+MEDCODF,18745,MENTHOL
+MEDCODF,18760,MEPERIDINE
+MEDCODF,18930,METAMUCIL
+MEDCODF,18985,METHADONE
+MEDCODF,19035,METHENAMINE
+MEDCODF,19070,METHOCARBAMOL
+MEDCODF,19090,METHOTREXATE
+MEDCODF,19130,METHYL SALICYLATE
+MEDCODF,19140,METHYLCELLULOSE
+MEDCODF,19175,METHYLPHENIDATE
+MEDCODF,19180,METHYLPREDNISOLONE
+MEDCODF,19208,METOCLOPRAMIDE
+MEDCODF,19210,METOLAZONE
+MEDCODF,19218,METOPROLOL
+MEDCODF,19231,METRO
+MEDCODF,19233,METRONIDAZOLE
+MEDCODF,19242,MEVACOR
+MEDCODF,19280,MICATIN
+MEDCODF,19290,MICONAZOLE
+MEDCODF,19320,MICRONOR
+MEDCODF,19445,MINERAL OIL
+MEDCODF,19455,MINIPRESS
+MEDCODF,19465,MINOCYCLINE
+MEDCODF,19635,MICONAZOLE NITRATE
+MEDCODF,19650,MORPHINE
+MEDCODF,19675,MOTRIN
+MEDCODF,19680,MOUTHWASH
+MEDCODF,19699,MS CONTIN
+MEDCODF,19825,MULTIPLE VITAMINS
+MEDCODF,19840,MULTIVITAMIN
+MEDCODF,20000,MYAMBUTOL
+MEDCODF,20010,MYCELEX
+MEDCODF,20060,MYCOSTATIN
+MEDCODF,20065,MYDFRIN
+MEDCODF,20075,MYDRIACYL
+MEDCODF,20080,MYLANTA
+MEDCODF,20095,MYLICON
+MEDCODF,20260,NAPHCON
+MEDCODF,20285,NAPROSYN
+MEDCODF,20290,NAPROXEN
+MEDCODF,20310,NARCAN
+MEDCODF,20315,NARDIL
+MEDCODF,20595,NEO-SYNEPHRINE
+MEDCODF,20690,NEOMYCIN
+MEDCODF,20693,NEOMYCIN-POLYMYXIN B
+MEDCODF,20735,NEOSTIGMINE
+MEDCODF,20835,NEUTRA-PHOS
+MEDCODF,20885,NIACIN
+MEDCODF,21130,NITRO-BID
+MEDCODF,21145,NITROFURANTOIN
+MEDCODF,21160,NITROGLYCERIN
+MEDCODF,21165,NITROGLYN
+MEDCODF,21185,NITROSTAT
+MEDCODF,21203,NIZORAL
+MEDCODF,21225,NOLVADEX
+MEDCODF,21280,NORFLEX
+MEDCODF,21373,NORMODYNE
+MEDCODF,21403,NORTRIPTYLINE
+MEDCODF,21550,NUBAIN
+MEDCODF,21695,NYSTATIN
+MEDCODF,21750,OCEAN MIST
+MEDCODF,22065,ORPHENADRINE
+MEDCODF,22110,OS-CAL
+MEDCODF,22233,OXACILLIN
+MEDCODF,22287,OXYBUTYNIN CHLORIDE
+MEDCODF,22303,OXYCODONE HCL
+MEDCODF,22305,OXYCODONE HCL & ACETAMINOPHEN
+MEDCODF,22306,OXYCODONE W/APAP
+MEDCODF,22315,OXYGEN
+MEDCODF,22323,OXYMETAZOLINE HCL
+MEDCODF,22520,PAMELOR
+MEDCODF,22643,PANCRELIPASE
+MEDCODF,22810,PARAFON FORTE
+MEDCODF,23120,PEDIALYTE
+MEDCODF,23215,PENICILLIN
+MEDCODF,23221,PENICILLIN G POTASSIUM
+MEDCODF,23225,PENICILLIN V
+MEDCODF,23228,PENICILLIN V POTASSIUM
+MEDCODF,23230,PENICILLIN VK
+MEDCODF,23340,PEPPERMINT OIL
+MEDCODF,23370,PEPTO-BISMOL
+MEDCODF,23385,PERCOCET-5
+MEDCODF,23430,PERI-COLACE
+MEDCODF,23440,PERIACTIN
+MEDCODF,23523,PERPHENAZINE
+MEDCODF,23585,PETROLATUM
+MEDCODF,23660,PHENAPHEN
+MEDCODF,23715,PHENAZOPYRIDINE
+MEDCODF,23755,PHENERGAN
+MEDCODF,23798,PHENERGAN W/CODEINE
+MEDCODF,23845,PHENOBARBITAL
+MEDCODF,23935,PHENOL
+MEDCODF,23970,PHENTERMINE
+MEDCODF,24015,PHENYLEPHRINE
+MEDCODF,24045,PHENYTOIN
+MEDCODF,24175,PHYTONADIONE
+MEDCODF,24190,PILOCAR
+MEDCODF,24255,PITOCIN
+MEDCODF,24300,PLAQUENIL
+MEDCODF,24310,PLASMA-LYTE
+MEDCODF,24470,POLYMYXIN
+MEDCODF,24510,POLYSPORIN
+MEDCODF,24555,PONTOCAINE
+MEDCODF,24590,POT CHLOR
+MEDCODF,24653,POTASSIUM CHLORIDE
+MEDCODF,24695,POTASSIUM GLUCONATE
+MEDCODF,24730,POTASSIUM PHOSPHATE
+MEDCODF,24765,POVIDONE
+MEDCODF,24805,PRAZOSIN
+MEDCODF,24850,PRED FORTE
+MEDCODF,24885,PREDNISOLONE
+MEDCODF,24890,PREDNISONE
+MEDCODF,24950,PREMARIN
+MEDCODF,25055,PRIMIDONE
+MEDCODF,25078,PRINIVIL
+MEDCODF,25213,PROCARDIA
+MEDCODF,25220,PROCHLORPERAZINE
+MEDCODF,25240,PROCTOCORT
+MEDCODF,25250,PROCTOFOAM
+MEDCODF,25255,PROCTOFOAM-HC
+MEDCODF,25305,PROGESTERONE
+MEDCODF,25355,PROMAZINE
+MEDCODF,25365,PROMETHAZINE
+MEDCODF,25432,PROMETHAZINE W/CODEINE
+MEDCODF,25433,PROMETHAZINE W/DM
+MEDCODF,25485,PROPARACAINE
+MEDCODF,25638,PROVENTIL
+MEDCODF,25640,PROVERA
+MEDCODF,25660,PROXENE
+MEDCODF,25674,PROZAC
+MEDCODF,25695,PSEUDOEPHEDRINE
+MEDCODF,25810,PYRIDIUM
+MEDCODF,25825,PYRIDOXINE HCL
+MEDCODF,25965,QUESTRAN
+MEDCODF,26090,RABIES VACCINE
+MEDCODF,26255,REGLAN
+MEDCODF,26453,RESTORIL
+MEDCODF,26475,RETIN-A
+MEDCODF,26477,RETROVIR
+MEDCODF,26685,RIBOFLAVIN
+MEDCODF,26705,RIFADIN
+MEDCODF,26715,RIFAMPIN
+MEDCODF,26760,RITALIN
+MEDCODF,26785,ROBAXIN
+MEDCODF,26805,ROBINUL
+MEDCODF,26830,ROBITUSSIN
+MEDCODF,26835,ROBITUSSIN A-C SYRUP
+MEDCODF,26870,ROCALTROL
+MEDCODF,27340,SALICYLATE
+MEDCODF,27345,SALICYLIC ACID
+MEDCODF,27368,SALINE
+MEDCODF,27405,SALSALATE
+MEDCODF,27445,SANTYL
+MEDCODF,27545,SCOPOLAMINE
+MEDCODF,27725,SELENIUM
+MEDCODF,27749,SENEXON
+MEDCODF,27770,SENNA
+MEDCODF,27785,SENOKOT
+MEDCODF,27795,SENOKOT S
+MEDCODF,27816,SENSORCAINE
+MEDCODF,27835,SEPTRA
+MEDCODF,27840,SEPTRA DS
+MEDCODF,27985,SILVADENE
+MEDCODF,27995,SILVER NITRATE
+MEDCODF,28015,SILVER SULFADIAZINE
+MEDCODF,28030,SIMETHICONE
+MEDCODF,28080,SINEMET
+MEDCODF,28085,SINEQUAN
+MEDCODF,28350,SKELAXIN
+MEDCODF,28391,SLOW-MAG
+MEDCODF,28455,SODIUM BICARBONATE
+MEDCODF,28495,SODIUM CHLORIDE
+MEDCODF,28560,SODIUM CHLORIDE IRRIGATION
+MEDCODF,28595,SODIUM FLUORIDE
+MEDCODF,28665,SODIUM PHOSPHATE
+MEDCODF,28670,SODIUM PHOSPHATE & BIPHOSPHATE
+MEDCODF,28685,SODIUM SULFATE
+MEDCODF,28790,SOLU-CORTEF
+MEDCODF,28800,SOLU-MEDROL
+MEDCODF,28833,SOMINEX
+MEDCODF,28910,SORBITOL
+MEDCODF,29250,SPIRONOLACTONE
+MEDCODF,29255,SPIRONOLACTONE W/HYDROCHLOROTHIAZIDE
+MEDCODF,29285,STADOL
+MEDCODF,29498,STEROID(S)
+MEDCODF,29645,SUBLIMAZE
+MEDCODF,29660,SUCCINYLCHOLINE
+MEDCODF,29705,SUDAFED
+MEDCODF,29840,SULFAMETHOXAZOLE
+MEDCODF,29865,SULFASALAZINE
+MEDCODF,30215,SURGICEL
+MEDCODF,30305,SYMMETREL
+MEDCODF,30395,SYNTHROID
+MEDCODF,30553,TAMOXIFEN
+MEDCODF,30585,TAPAZOLE
+MEDCODF,30615,TARTARIC ACID
+MEDCODF,30730,TEGRETOL
+MEDCODF,30756,TEMAZEPAM
+MEDCODF,30782,TENORMIN
+MEDCODF,30805,TERBUTALINE
+MEDCODF,30880,TESSALON PERLE
+MEDCODF,30915,TESTOSTERONE
+MEDCODF,31005,TETANUS DIPHTHERIA TOXOID
+MEDCODF,31015,TETANUS TOXOID
+MEDCODF,31025,TETRACAINE
+MEDCODF,31030,TETRACAINE HCL
+MEDCODF,31045,TETRACYCLINE
+MEDCODF,31050,TETRACYCLINE HCL
+MEDCODF,31225,THEOPHYL
+MEDCODF,31325,THERAGRAN
+MEDCODF,31455,THIAMINE
+MEDCODF,31550,THORAZINE
+MEDCODF,31585,THROAT LOZENGE NEO-VADRIN
+MEDCODF,31655,TIGAN
+MEDCODF,31658,TIMOLOL
+MEDCODF,31660,TIMOPTIC
+MEDCODF,31723,TOBRADEX
+MEDCODF,31725,TOBRAMYCIN
+MEDCODF,31728,TOBREX OPHTHALMIC
+MEDCODF,31927,TRANDATE
+MEDCODF,31939,TRANSDERM-SCOP
+MEDCODF,31945,TRANXENE
+MEDCODF,31997,TRAZODONE
+MEDCODF,32195,TRIAMCINOLONE
+MEDCODF,32200,TRIAMCINOLONE ACETONIDE
+MEDCODF,32273,TRIAMTERENE
+MEDCODF,32353,TRIDIL
+MEDCODF,32363,TRIFLUOPERAZINE
+MEDCODF,32390,TRIHEXYPHENIDYL
+MEDCODF,32438,TRIMETHOPRIM
+MEDCODF,32515,TRIPLE ANTIBIOTIC
+MEDCODF,32658,TROPICAMIDE
+MEDCODF,32735,TUMS
+MEDCODF,32905,TYLENOL
+MEDCODF,32920,TYLENOL NO. 3
+MEDCODF,32925,TYLENOL NO. 4
+MEDCODF,32930,TYLENOL W/CODEINE
+MEDCODF,33550,VALISONE
+MEDCODF,33555,VALIUM
+MEDCODF,33573,VALPROIC ACID
+MEDCODF,33580,VANCOCIN
+MEDCODF,33588,VANCOMYCIN
+MEDCODF,33625,VAPONEFRIN
+MEDCODF,33670,VASELINE
+MEDCODF,33780,VEETIDS
+MEDCODF,33843,VENTOLIN
+MEDCODF,33858,VERAPAMIL
+MEDCODF,34085,VIBRA
+MEDCODF,34090,VIBRAMYCIN
+MEDCODF,34103,VICKS VAPORUB
+MEDCODF,34110,VICODIN
+MEDCODF,34260,VISINE
+MEDCODF,34270,VISTARIL
+MEDCODF,34360,VITAMIN A
+MEDCODF,34425,VITAMIN B COMPLEX
+MEDCODF,34455,VITAMIN B-1
+MEDCODF,34495,VITAMIN B-12
+MEDCODF,34510,VITAMIN B-6
+MEDCODF,34520,VITAMIN C
+MEDCODF,34565,VITAMIN D
+MEDCODF,34575,VITAMIN E
+MEDCODF,34623,VITAMIN K
+MEDCODF,34725,VOLTAREN
+MEDCODF,34775,WARFARIN
+MEDCODF,34855,WESTCORT
+MEDCODF,35023,XANAX
+MEDCODF,35050,XEROFOAM DRESSING
+MEDCODF,35060,XYLOCAINE
+MEDCODF,35080,XYLOCAINE HCL W/EPINEPHRINE
+MEDCODF,35085,XYLOCAINE VISCOUS
+MEDCODF,35095,XYLOMETAZOLINE
+MEDCODF,35224,ZESTRIL
+MEDCODF,35240,ZINC
+MEDCODF,35245,ZINC GLUCONATE
+MEDCODF,35250,ZINC OXIDE
+MEDCODF,35260,ZINC SULFATE
+MEDCODF,35295,ZINCATE
+MEDCODF,35341,ZOVIRAX
+MEDCODF,35350,ZYLOPRIM
+MEDCODF,35430,ANTIEMETIC AGENT
+MEDCODF,35450,ANTIHISTAMINE
+MEDCODF,35495,ANTIPYRETIC AGENT
+MEDCODF,35590,TRIMETHOBENZAMIDE HCL
+MEDCODF,35595,TRIMETHOPRIM/SULFAMETHOXAZOLE
+MEDCODF,40285,CALTRATE
+MEDCODF,40455,CYCLOPENTOLATE
+MEDCODF,40520,DESYREL
+MEDCODF,40540,DEXTROSE SODIUM CHLORIDE
+MEDCODF,40605,DIPHENOXY/ATROP
+MEDCODF,40610,DIPHENOXYLATE
+MEDCODF,40905,ISOPTIN
+MEDCODF,41150,NASALCROM
+MEDCODF,41315,POLYETHYLENE GLYCOL
+MEDCODF,41495,SODIUM POLYSTYRENE SULFON
+MEDCODF,41505,SPECTAZOLE
+MEDCODF,41780,ZANTAC
+MEDCODF,41830,PSYLLIUM
+MEDCODF,41840,HYOSCINE
+MEDCODF,41860,FOLATE
+MEDCODF,42425,GOLYTELY
+MEDCODF,42780,NEOSPORIN OPHTHALMIC
+MEDCODF,42800,NORMAL SALINE
+MEDCODF,42985,PROPRANOLOL
+MEDCODF,60115,AUGMENTIN
+MEDCODF,60125,AUGMENTIN 500
+MEDCODF,60150,BACITRACIN OPHTHALMIC
+MEDCODF,60180,BENZTROPINE MESYLATE
+MEDCODF,60195,BETAMETHASONE SOD PHOSPHATE
+MEDCODF,60205,BETOPTIC
+MEDCODF,60265,BUPRENEX
+MEDCODF,60270,BUSPAR
+MEDCODF,60325,CITRUCEL
+MEDCODF,60370,CORDARONE
+MEDCODF,60415,DEXAMETHASONE/NEOMYCIN/POLYMIX
+MEDCODF,60550,EYE DROPS
+MEDCODF,60565,FENTANYL CITRATE
+MEDCODF,60595,FIORICET
+MEDCODF,60640,GENTAMICIN OPHTHALMIC
+MEDCODF,60665,GLYCERIN
+MEDCODF,60735,INFLUENZA VIRUS VACC
+MEDCODF,60765,ISOVUE
+MEDCODF,60790,KLONOPIN
+MEDCODF,60795,LACHYDRIN
+MEDCODF,60800,LACTATED RINGER'S
+MEDCODF,60835,LOTRISONE
+MEDCODF,60995,NALOXONE HCL
+MEDCODF,61025,NICORETTE
+MEDCODF,61035,NIX
+MEDCODF,61080,OMNIPAQUE
+MEDCODF,61160,PEPCID
+MEDCODF,61185,PIPERACILLIN
+MEDCODF,61205,POVIDONE-IODINE
+MEDCODF,61245,PROPRANOLOL HCL
+MEDCODF,61295,ROCEPHIN
+MEDCODF,61405,TAMBOCOR
+MEDCODF,61440,TEMOVATE
+MEDCODF,61480,TOLNAFTATE
+MEDCODF,61570,VERSED
+MEDCODF,61605,WELLBUTRIN
+MEDCODF,61625,TRIAMTERENE W/HCTZ
+MEDCODF,70078,CANNABIS
+MEDCODF,89010,BETAMETHASONE DIPROPIONATE
+MEDCODF,89012,BROMFED-DM
+MEDCODF,89013,BROMPHEN DX
+MEDCODF,89014,BUPIVACAINE W/EPINEPHRINE
+MEDCODF,89016,"CHARCOAL, ACTIVATED W/ SORBITOL"
+MEDCODF,89018,CLINDAMYCIN HCL
+MEDCODF,89019,CLONIDINE HCL
+MEDCODF,89020,CYCLOBENZAPRINE HCL
+MEDCODF,89021,CYKLOKAPRON
+MEDCODF,89025,DOXEPIN HCL
+MEDCODF,89035,FLUOCINONIDE
+MEDCODF,89039,HYDROCODONE W/ACETAMINOPHEN
+MEDCODF,89040,HYDROCORTISONE ACETATE
+MEDCODF,89041,HYDROCORTISONE SOD SUCCINATE
+MEDCODF,89045,LIDOCAINE HCL VISCOUS
+MEDCODF,89049,METHYLPREDNISOLONE ACETATE
+MEDCODF,89050,MOTRIN IB
+MEDCODF,89053,NITROFURANTOIN MACROCRYSTALS
+MEDCODF,89061,POLYTRIM
+MEDCODF,89062,PRAZOSIN HCL
+MEDCODF,89066,PRELONE
+MEDCODF,89067,PROCARDIA XL
+MEDCODF,89068,PROCHLORPERAZINE EDISYLATE
+MEDCODF,89069,PROCHLORPERAZINE MALEATE
+MEDCODF,89076,SUPRAX
+MEDCODF,89080,TIMOLOL MALEATE
+MEDCODF,91000,ALBUTEROL SULFATE
+MEDCODF,91002,AMILORIDE HCL
+MEDCODF,91008,BROMATANE DX
+MEDCODF,91009,BUTALBITAL/APAP/CAFFAINE
+MEDCODF,91015,DOXYCYCLINE HYCLATE
+MEDCODF,91027,GUAIFENESIN AC
+MEDCODF,91028,HALOPERIDOL LACTATE
+MEDCODF,91029,HYDROXYZINE HCL
+MEDCODF,91039,NIFEDIPINE
+MEDCODF,91043,PRILOSEC
+MEDCODF,91052,SSD
+MEDCODF,91061,ACYCLOVIR
+MEDCODF,91062,ALPRAZOLAM
+MEDCODF,91063,ATENOLOL
+MEDCODF,91064,AZTREONAM
+MEDCODF,91066,BUSPIRONE HCL
+MEDCODF,91068,CEFTAZIDIME
+MEDCODF,91069,CEFTRIAXONE
+MEDCODF,91072,DILTIAZEM HCL
+MEDCODF,91074,ENALAPRIL
+MEDCODF,91079,FLUOXETINE
+MEDCODF,91081,GLIPIZIDE
+MEDCODF,91084,IPRATROPIUM BROMIDE
+MEDCODF,91085,KETOCONAZOLE
+MEDCODF,91088,LOVASTATIN
+MEDCODF,91089,METHIMAZOLE
+MEDCODF,91091,MISOPROSTOL
+MEDCODF,91096,OMEPRAZOLE
+MEDCODF,91099,RANITIDINE
+MEDCODF,91102,TRETINOIN
+MEDCODF,91103,IBU
+MEDCODF,92000,ACCUPRIL
+MEDCODF,92003,ALTACE
+MEDCODF,92006,BIAXIN
+MEDCODF,92012,CARDURA
+MEDCODF,92015,CILOXAN
+MEDCODF,92016,CLOZARIL
+MEDCODF,92019,DEXTRAN
+MEDCODF,92024,DURAGESIC
+MEDCODF,92031,FLOXIN
+MEDCODF,92033,FLUPHENAZINE DECANOATE
+MEDCODF,92038,GENTAMICIN SULFATE
+MEDCODF,92043,HYOSCYAMINE SULFATE
+MEDCODF,92051,LODINE
+MEDCODF,92052,LOTENSIN
+MEDCODF,92055,MIACALCIN
+MEDCODF,92061,NASACORT
+MEDCODF,92076,PRAVACHOL
+MEDCODF,92087,STERILE WATER
+MEDCODF,92104,ZEASORB-AF
+MEDCODF,92105,ZOFRAN
+MEDCODF,92107,BENAZEPRIL
+MEDCODF,92109,CEFACLOR
+MEDCODF,92110,CEFIXIME
+MEDCODF,92111,CIPROFLOXACIN
+MEDCODF,92112,CLARITHROMYCIN
+MEDCODF,92115,CLOZAPINE
+MEDCODF,92116,DICLOFENAC
+MEDCODF,92120,DOXAZOSIN MESYLATE
+MEDCODF,92122,EPOETIN ALFA
+MEDCODF,92124,ETODOLAC
+MEDCODF,92125,FELODIPINE
+MEDCODF,92126,FLUTICASONE
+MEDCODF,92130,HALOBETASOL
+MEDCODF,92134,LEVONORGESTREL
+MEDCODF,92135,MESALAMINE
+MEDCODF,92137,METROGEL
+MEDCODF,92138,NADOLOL
+MEDCODF,92140,OFLOXACIN
+MEDCODF,92141,ONDANSETRON
+MEDCODF,92143,PENTOXIFYLLINE
+MEDCODF,92150,RAMIPRIL
+MEDCODF,92152,TERCONAZOLE
+MEDCODF,92153,TRANEXAMIC ACID
+MEDCODF,92156,DIFLUCAN
+MEDCODF,92157,ELIMITE
+MEDCODF,92160,PRINZIDE
+MEDCODF,92161,TORADOL
+MEDCODF,92164,LISINOPRIL
+MEDCODF,92178,HUMIBID
+MEDCODF,92180,LORTAB
+MEDCODF,93009,ALBUMIN
+MEDCODF,93014,ALLERGY MEDICATION
+MEDCODF,93022,ARTIFICIAL TEAR SOLUTION
+MEDCODF,93023,ASACOL
+MEDCODF,93024,ASPERCREME
+MEDCODF,93036,CARDENE
+MEDCODF,93040,CELLUVISC
+MEDCODF,93041,CITRACAL
+MEDCODF,93048,DILACOR-XR
+MEDCODF,93049,DIPHEN
+MEDCODF,93057,ENULOSE
+MEDCODF,93059,EPOGEN
+MEDCODF,93062,FISH OIL
+MEDCODF,93065,GAS-X
+MEDCODF,93090,MACROBID
+MEDCODF,93094,ROMAZICON (MAZICON)
+MEDCODF,93098,MONODOX
+MEDCODF,93101,NASAL SPRAY
+MEDCODF,93105,NICODERM
+MEDCODF,93107,NICOTROL
+MEDCODF,93109,NUTRITIONAL SUPPLEMENT
+MEDCODF,93113,OCUVITE
+MEDCODF,93121,PERIDEX
+MEDCODF,93127,PROSCAR
+MEDCODF,93131,REFRESH
+MEDCODF,93136,RHOGAM
+MEDCODF,93143,SHUR-CLENS
+MEDCODF,93151,SUPPOSITORY
+MEDCODF,93152,TAC
+MEDCODF,93156,TOPROL XL
+MEDCODF,93166,VANTIN
+MEDCODF,93179,ZITHROMAX
+MEDCODF,93181,ZOCOR
+MEDCODF,93183,ZOLOFT
+MEDCODF,93185,ZOSTRIX
+MEDCODF,93187,NORVASC
+MEDCODF,93188,NALTREXONE
+MEDCODF,93193,SERTRALINE
+MEDCODF,93200,ACTIGALL
+MEDCODF,93202,CYCLOSPORINE
+MEDCODF,93203,LABETALOL
+MEDCODF,93211,AMIODARONE
+MEDCODF,93212,PAXIL
+MEDCODF,93213,GEMFIBROZIL
+MEDCODF,93214,AZITHROMYCIN
+MEDCODF,93215,FLUCONAZOLE
+MEDCODF,93220,KETOROLAC
+MEDCODF,93221,FELBAMATE
+MEDCODF,93224,CLARITIN
+MEDCODF,93231,IMITREX
+MEDCODF,93237,SIMVASTATIN
+MEDCODF,93238,BETAPACE
+MEDCODF,93243,LAMISIL
+MEDCODF,93245,HALFPRIN
+MEDCODF,93248,SUMATRIPTAN
+MEDCODF,93249,VALPROATE
+MEDCODF,93257,LORATADINE
+MEDCODF,93262,MIDAZOLAM HCL
+MEDCODF,93305,GLYBURIDE
+MEDCODF,93306,ADENOCARD
+MEDCODF,93309,BENZODIAZEPINES
+MEDCODF,93313,DOBUTAMINE
+MEDCODF,93325,EMLA
+MEDCODF,93337,PROPOFOL
+MEDCODF,93344,SOAP
+MEDCODF,93345,DIPRIVAN
+MEDCODF,93347,AMBIEN
+MEDCODF,93348,PHOSLO
+MEDCODF,93352,FAMOTIDINE
+MEDCODF,93355,BUPROPION
+MEDCODF,93356,ANTIGEN
+MEDCODF,93371,MIDODRINE
+MEDCODF,93386,GI COCKTAIL
+MEDCODF,93387,CEFOXITIN
+MEDCODF,93396,AMLODIPINE
+MEDCODF,93400,NEBULIZER
+MEDCODF,93404,SUCRALFATE
+MEDCODF,93405,SANDOSTATIN
+MEDCODF,93418,FILGRASTIM
+MEDCODF,93422,FLUNISOLIDE
+MEDCODF,93424,FLUDROCORTISONE ACETATE
+MEDCODF,93437,THIAZIDE
+MEDCODF,93447,EMOLLIENT / LOTION / CREAM /MOISTURIZER
+MEDCODF,93449,RABIES IMMUNE GLOBULIN
+MEDCODF,93451,CLOMIPRAMINE
+MEDCODF,94001,SOTALOL
+MEDCODF,94002,BENZONATE
+MEDCODF,94004,PAROXETINE
+MEDCODF,94007,ENEMA
+MEDCODF,94011,CATAFLAM
+MEDCODF,94014,VENLAFAXINE
+MEDCODF,94016,ZIAC
+MEDCODF,94027,SHAMPOO
+MEDCODF,94029,NULYTELY
+MEDCODF,94031,IMDUR
+MEDCODF,94035,ZOLPIDEM TARTRATE
+MEDCODF,94048,METROGEL VAGINAL
+MEDCODF,94049,OYSTER SHELL CALCIUM
+MEDCODF,94062,MONOKET
+MEDCODF,94070,EFFEXOR
+MEDCODF,94072,NSAID
+MEDCODF,94073,OCUFLOX
+MEDCODF,94079,CORTICOSTEROID(S)
+MEDCODF,94080,DESMOPRESSIN
+MEDCODF,94081,DIVALPROEX SODIUM
+MEDCODF,94099,NEURONTIN
+MEDCODF,94103,QUININE
+MEDCODF,94104,RISPERIDONE
+MEDCODF,94110,LOZENGES
+MEDCODF,94114,GABAPENTIN
+MEDCODF,94116,HUMULIN R
+MEDCODF,94117,LOVENOX
+MEDCODF,94124,CHOLESTYRAMINE
+MEDCODF,94125,ALEVE
+MEDCODF,94126,DEMADEX
+MEDCODF,94128,DAYQUIL
+MEDCODF,94133,TERAZOSIN
+MEDCODF,94134,DESONIDE
+MEDCODF,94139,CEFPODOXIME
+MEDCODF,94145,OINTMENT
+MEDCODF,94146,PENICILLIN G BENZATHINE
+MEDCODF,94158,RISPERDAL
+MEDCODF,94173,ACEBUTOLOL
+MEDCODF,94175,ANTIBACTERIAL AGENT
+MEDCODF,94188,FENTANYL
+MEDCODF,94189,FLUMAZENIL
+MEDCODF,94190,MG
+MEDCODF,94191,MONISTAT
+MEDCODF,94196,OCTREOTIDE
+MEDCODF,95003,ECONAZOLE
+MEDCODF,95005,FLONASE
+MEDCODF,95016,ADDERALL
+MEDCODF,95017,FAMVIR
+MEDCODF,95020,NICARDIPINE
+MEDCODF,95023,CHILDRENS MOTRIN
+MEDCODF,95024,FLUVOXAMINE
+MEDCODF,95036,BUPRENORPHINE
+MEDCODF,95042,NOREPINEPHRINE
+MEDCODF,95044,ROBITUSSIN W/ CODEINE
+MEDCODF,95045,TYLENOL PM
+MEDCODF,95046,AMYLASE
+MEDCODF,95050,ULTRAM
+MEDCODF,95052,OPTIRAY
+MEDCODF,95057,DTAP
+MEDCODF,95065,ZEMURON
+MEDCODF,95072,BENZTROPINE
+MEDCODF,95089,METAXALONE
+MEDCODF,95092,PRAVASTATIN
+MEDCODF,95097,CARDIOLITE
+MEDCODF,95100,PROTEIN SUPPLEMENT
+MEDCODF,95111,GLUCOPHAGE
+MEDCODF,95114,TRUSOPT
+MEDCODF,95116,CAPSAICIN
+MEDCODF,95118,HEPATITIS A VACCINE
+MEDCODF,95122,PREVACID
+MEDCODF,95133,METFORMIN
+MEDCODF,95144,LOTREL
+MEDCODF,95149,ZOSYN
+MEDCODF,95152,COZAAR
+MEDCODF,95155,FLAX SEED OIL
+MEDCODF,95157,COLESTIPOL
+MEDCODF,95160,CLIMARA
+MEDCODF,95164,DORZOLAMIDE
+MEDCODF,95171,HYZAAR
+MEDCODF,95173,LEVBID
+MEDCODF,95174,PROGRAF
+MEDCODF,95177,FINASTERIDE
+MEDCODF,95178,FIORICET/ CODEINE
+MEDCODF,95181,LAMICTAL
+MEDCODF,95183,FOSAMAX
+MEDCODF,95186,ESMOLOL
+MEDCODF,95191,EPIVIR
+MEDCODF,95192,CASODEX
+MEDCODF,96003,PERMETHRIN
+MEDCODF,96005,ALENDRONATE SODIUM
+MEDCODF,96007,CETIRIZINE
+MEDCODF,96009,BENZOCAINE
+MEDCODF,96022,ZYRTEC
+MEDCODF,96024,CLOBETASOL
+MEDCODF,96027,DOCUSATE SODIUM
+MEDCODF,96028,ACETAMINOPHEN-HYDROCODONE
+MEDCODF,96029,ALBENDAZOLE
+MEDCODF,96031,DRONABINOL
+MEDCODF,96034,RIFAPENTINE
+MEDCODF,96038,MUPIROCIN
+MEDCODF,96041,TRAMADOL
+MEDCODF,96043,VALTREX
+MEDCODF,96045,DEMEROL
+MEDCODF,96065,GEMCITABINE
+MEDCODF,96087,VIBRA-TABS
+MEDCODF,96091,FLOVENT
+MEDCODF,96095,ETOMIDATE
+MEDCODF,96105,TEGADERM
+MEDCODF,96107,BUMETANIDE
+MEDCODF,96122,REMERON
+MEDCODF,96123,ZEBETA
+MEDCODF,96125,MELATONIN
+MEDCODF,96130,LANSOPRAZOLE
+MEDCODF,96135,PHENERGAN DM
+MEDCODF,96138,AMARYL
+MEDCODF,96147,CELLCEPT
+MEDCODF,96164,BETIMOL
+MEDCODF,96167,XALATAN
+MEDCODF,96169,ACIDOPHILUS
+MEDCODF,96173,ZYPREXA
+MEDCODF,96174,ALLEGRA
+MEDCODF,96177,IMMUNO THERAPY
+MEDCODF,97002,OLANZAPINE
+MEDCODF,97005,CEREBYX
+MEDCODF,97011,MIGRAINE AGENT
+MEDCODF,97016,ARICEPT
+MEDCODF,97017,HUMALOG
+MEDCODF,97019,SAW PALMETTO
+MEDCODF,97020,LIPITOR
+MEDCODF,97028,ALPHAGAN
+MEDCODF,97030,NEOCATE
+MEDCODF,97035,ASTELIN
+MEDCODF,97036,DIOVAN
+MEDCODF,97037,PATANOL
+MEDCODF,97045,LEVAQUIN
+MEDCODF,97047,MAGNESIUM
+MEDCODF,97049,TOPAMAX
+MEDCODF,97050,VISIPAQUE
+MEDCODF,97056,MIRTAZAPINE
+MEDCODF,97073,LOSARTAN
+MEDCODF,97084,ROCURONIUM
+MEDCODF,97085,TORSEMIDE
+MEDCODF,97089,GUANFACINE
+MEDCODF,97098,PRAMIPEXOLE
+MEDCODF,97103,ALA-CORT
+MEDCODF,97105,COMBIVENT
+MEDCODF,97113,ZANAFLEX
+MEDCODF,97126,FLOMAX
+MEDCODF,97130,TACROLIMUS
+MEDCODF,97132,MAXIPIME
+MEDCODF,97134,PLASMA
+MEDCODF,97135,VALACYCLOVIR
+MEDCODF,97136,LAMOTRIGINE
+MEDCODF,97142,COREG
+MEDCODF,97145,AVAPRO
+MEDCODF,97150,REQUIP
+MEDCODF,97152,MIRAPEX
+MEDCODF,97157,ATORVASTATIN
+MEDCODF,97159,CALCITRIOL
+MEDCODF,97162,FOSPHENYTOIN
+MEDCODF,97163,LEVOFLOXACIN
+MEDCODF,97168,SEROQUEL
+MEDCODF,97170,CENTRUM SILVER
+MEDCODF,97174,BABY ASPIRIN
+MEDCODF,98001,MAG-OX
+MEDCODF,98008,CARVEDILOL
+MEDCODF,98010,NASONEX
+MEDCODF,98025,MONUROL
+MEDCODF,98033,ALDARA
+MEDCODF,98036,NORCO
+MEDCODF,98038,SINGULAIR
+MEDCODF,98041,VIAGRA
+MEDCODF,98046,MICROZIDE
+MEDCODF,98049,DONEPEZIL HCL
+MEDCODF,98075,CALCIUM CITRATE
+MEDCODF,98085,NIASPAN
+MEDCODF,98086,PLAVIX
+MEDCODF,98089,TERBINAFINE
+MEDCODF,98090,ARIMIDEX
+MEDCODF,98093,MONTELUKAST
+MEDCODF,98098,COSOPT
+MEDCODF,98109,CHLORHEXIDINE GLUCONATE
+MEDCODF,98115,CELEXA
+MEDCODF,98117,FENOFIBRATE
+MEDCODF,98131,TOPIRAMATE
+MEDCODF,98139,TIZANIDINE
+MEDCODF,98141,VALSARTAN
+MEDCODF,98156,MAXALT
+MEDCODF,98158,TRICOR
+MEDCODF,99001,CEFEPIME
+MEDCODF,99002,CELEBREX
+MEDCODF,99005,REMICADE
+MEDCODF,99008,ALLEGRA D
+MEDCODF,99014,OMNICEF
+MEDCODF,99016,PRIMROSE OIL
+MEDCODF,99026,GLUCOSAMINE
+MEDCODF,99029,PREDNISOLONE ACETATE OPHTHALMIC
+MEDCODF,99033,CLOPIDOGREL
+MEDCODF,99036,GLUCOSAMINE CHONDROITIN
+MEDCODF,99042,PACERONE
+MEDCODF,99043,PROAMATINE
+MEDCODF,99052,ACTIVATED CHARCOAL
+MEDCODF,99054,FERATAB
+MEDCODF,99056,GLIMEPIRIDE
+MEDCODF,99059,MICARDIS
+MEDCODF,99062,PRIMACOR
+MEDCODF,99074,CITALOPRAM
+MEDCODF,99075,ENBREL
+MEDCODF,99080,MIRALAX
+MEDCODF,99090,ACTOS
+MEDCODF,99099,PLETAL
+MEDCODF,99101,QUETIAPINE FUMARATE
+MEDCODF,99102,THERATEARS
+MEDCODF,99106,XOPENEX
+MEDCODF,99107,ZADITOR
+MEDCODF,99109,BUFFERED LIDOCAINE
+MEDCODF,99112,D-5-W
+MEDCODF,99123,MORPHINE SULFATE
+MEDCODF,99127,LIDOCAINE/EPINEPHRINE/TETRACAINE
+MEDCODF,99128,LIPASE
+MEDCODF,99132,EVISTA
+MEDCODF,99133,ALBUTEROL
+MEDCODF,99136,HELIOX
+MEDCODF,99137,HERBS
+MEDCODF,99139,MAGIC MOUTHWASH
+MEDCODF,99144,RACEMIC EPINEPHRINE
+MEDCODF,99161,ROPINIROLE HCL
+MEDCODF,99167,COQ-10
+MEDCODF,99174,PHOSPHORUS
+MEDCODF,99187,ACTICIN
+MEDCODF,99201,ORTHO-CYCLEN
+MEDCODF,99207,BRIMONIDINE
+MEDCODF,99213,DIASTAT
+MEDCODF,99214,DIOVAN HCT
+MEDCODF,99216,FEXOFENADINE
+MEDCODF,99224,OMEGA-3
+MEDCODF,99999,ILLEGIBLE
+LOVF,-9,Blank
+LOSF,-9,Blank
+LOSF,-7,Not Applicable
+LOSF,99,99 days or more
+INTENT15F,-9,Blank
+INTENT15F,-8,Unknown/intent unclear
+INTENT15F,1,Intentional
+INTENT15F,2,Unintentional
+INTENT15F,4,Questionable injury status
+INJURYF,-9,Blank
+INJURYF,-8,Unknown
+INJURYF,0,No
+INJURYF,1,Yes
+INJURYF,2,Questionable injury status
+INJURYENCF,-9,Blank
+INJURYENCF,1,Initial encounter for injury
+INJURYENCF,2,Subsequent encounter for injury
+INJURYENCF,3,Sequela encounter for injury
+INJURYENCF,4,Both initial and subsequent encounter codes present
+INJURYENCF,5,Both initial and sequela encounter codes present
+INJURYENCF,6,Both subsequent and sequela encounter codes present
+INJURYENCF,7,"Initial, subsequent, and sequela codes present"
+INJURY72F,-9,Blank
+INJURY72F,-8,Unknown
+INJURY72F,-7,Not applicable
+INJURY72F,1,Yes
+INJURY72F,2,No
+INJURY72F,3,Questionable injury status
+INJPOISADF,1,"Yes, injury/trauma"
+INJPOISADF,2,"Yes, overdose/poisoning"
+INJPOISADF,3,"Yes, adverse effect of medical/surgical treatment"
+INJPOISADF,4,"No, visit is not related to injury/trauma, overdose/poisoning, or adverse effe"
+INJPOISADF,5,Questionable injury status
+INJPOISADF,-8,Unknown
+INJPOISADF,-9,Blank
+INCSHXF,-9,Blank
+INCSHXF,-8,Unknown
+INCSHXF,1,Yes
+INCSHXF,2,No
+IMPUTF,0,Not imputed
+IMPUTF,1,Imputed
+IMMEDRF,-9,Blank
+IMMEDRF,-8,Unknown
+IMMEDRF,0,No triage for this visit but ESA does conduct triage
+IMMEDRF,1,Immediate
+IMMEDRF,2,Emergent
+IMMEDRF,3,Urgent
+IMMEDRF,4,Semi-urgent
+IMMEDRF,5,Nonurgent
+IMMEDRF,7,Visit occurred in ESA that does not conduct nursing triage
+HLISTF,-9,Blank
+HLISTF,-8,Unknown
+HLISTF,1,Yes
+HLISTF,2,No
+HLISTEDF,-9,Blank
+HLISTEDF,-8,Unknown
+HLISTEDF,-7,Not applicable
+HLISTEDF,1,Yes
+HLISTEDF,2,No
+HHSMUEF,1,Yes
+HHSMUEF,2,No
+HHSMUEF,-6,Refused
+HHSMUEF,-7,Not applicable
+HHSMUEF,-8,Unknown
+HHSMUEF,-9,Blank
+HDSTATF,-9,Blank
+HDSTATF,-8,Unknown (data not available)
+HDSTATF,-7,Not applicable
+HDSTATF,1,Alive
+HDSTATF,2,Dead
+GPMEDF,-9,Blank
+GPMEDF,-7,"Not applicable, no medication listed"
+GPMEDF,1,Given in  ED
+GPMEDF,2,RX at discharge
+GPMEDF,3,Both given and RX marked
+EXPSPACF,-9,Blank
+EXPSPACF,-8,Unknown
+EXPSPACF,-7,Not applicable
+EXPSPACF,1,Yes
+EXPSPACF,2,No
+ETHUNF,-9,Blank
+ETHUNF,1,Hispanic or Latino
+ETHUNF,2,Not Hispanic or Latino
+ETHIMF,1,Hispanic or Latino
+ETHIMF,2,Not Hispanic or Latino
+EPISODEF,-9,Blank
+EPISODEF,-8,Unknown
+EPISODEF,1,Initial visit to this ED
+EPISODEF,2,Follow-up visit to this ED
+EMREDF,-9,Blank
+EMREDF,-8,Unknown
+EMREDF,-6,Refused to answer
+EMREDF,1,"Yes, all electronic"
+EMREDF,2,"Yes, part paper, part electronic"
+EMREDF,3,No
+EHRINSF,-9,Blank
+EHRINSF,-8,Unknown
+EHRINSF,-6,Refused to answer
+EHRINSF,1,Yes
+EHRINSF,2,No
+EHRINSF,3,Maybe
+EDPRIMF,-9,Blank
+EDPRIMF,-8,Unknown
+EDPRIMF,-7,Not applicable
+EDPRIMF,-6,Refused to answer
+EDPRIMF,1,Always
+EDPRIMF,2,Sometimes
+EDPRIMF,3,Rarely
+EDPRIMF,4,Never
+EDINFOF,-9,Blank
+EDINFOF,-8,Unknown
+EDINFOF,1,Yes
+EDINFOF,2,No
+DIAGSCRF,0,No
+DIAGSCRF,1,Yes
+DIAGSCRF,2,"Entire item blank, including 'None' box"
+CONTSUBF,1,Schedule I (research only)
+CONTSUBF,2,Schedule II
+CONTSUBF,3,Schedule III
+CONTSUBF,4,Schedule IV
+CONTSUBF,5,Schedule V
+CONTSUBF,6,No control
+CONTSUBF,7,Undetermined
+CONTSUBF,8,Multiple schedules
+CONTRASTF,-9,Blank
+CONTRASTF,-8,Unknown
+CONTRASTF,-7,Not applicable
+CONTRASTF,1,Yes
+CONTRASTF,2,No
+COMSTATF,1,Single entity drug
+COMSTATF,2,Combination drug
+COMSTATF,3,Undetermined
+BPSYSF,-9,Blank
+BPDIASF,-9,Blank
+BPDIASF,998,"P, Palp, DOP or DOPPLER"
+BOARDHOSF,-9,Blank
+BOARDHOSF,-8,Unknown
+BOARDHOSF,-6,Refused to answer
+BOARDHOSF,1,Yes
+BOARDHOSF,2,No
+BOARDF,-9,Blank
+BOARDF,-8,Unknown
+BOARDF,-6,Refused to answer
+BOARDF,1,Yes
+BOARDF,2,No
+BEDREGF,-9,Blank
+BEDREGF,-8,Unknown
+BEDREGF,-6,Refused to answer
+BEDREGF,1,Yes
+BEDREGF,2,No
+BEDDATAF,-9,Blank
+BEDDATAF,-8,Unknown
+BEDDATAF,1,Instantaneously
+BEDDATAF,2,Every 4 hours
+BEDDATAF,3,Every 8 hours
+BEDDATAF,4,Every 12 hours
+BEDDATAF,5,Every 24 hours
+BEDDATAF,6,Other
+BEDCZARF,-9,Blank
+BEDCZARF,-8,Unknown
+BEDCZARF,1,Yes
+BEDCZARF,2,No
+ARREMSF,-9,Blank
+ARREMSF,-8,Unknown
+ARREMSF,1,Yes
+ARREMSF,2,No
+AMBTRANF,-9,Blank
+AMBTRANF,-8,Unknown
+AMBTRANF,-7,Not applicable
+AMBTRANF,1,Yes
+AMBTRANF,2,No
+AMBDIVF,-9,Blank
+AMBDIVF,-8,Unknown
+AMBDIVF,-6,Refused to answer
+AMBDIVF,1,Hospital's ED went on ambulance diversion in 2021
+AMBDIVF,2,Hospital's ED did not go on diversion in 2021
+AGERF,1,Under 15 years
+AGERF,2,15-24 years
+AGERF,3,25-44 years
+AGERF,4,45-64 years
+AGERF,5,65-74 years
+AGERF,6,75 years and over
+AGEFLF,-9,Age calculated by NCHS based on imputed birth date
+AGEFLF,0,Age calculated by NCHS based on reported date of birth
+AGEFLF,1,Age entered in survey instrument without date of birth
+AGEF,0,Under one year
+AGEF,94,94 years and over
+AGEDAYSF,0,Less than 1 day
+AGEDAYSF,-7,One year or more
+ADMTPHYSF,-9,Blank
+ADMTPHYSF,-8,Unknown
+ADMTPHYSF,-7,Not applicable
+ADMTPHYSF,1,Hospitalist
+ADMTPHYSF,2,Not hospitalist
+ADMITF,-9,Blank
+ADMITF,-8,Unknown (data not available)
+ADMITF,-7,Not applicable
+ADMITF,1,Critical care unit
+ADMITF,2,Stepdown unit
+ADMITF,3,Operating room
+ADMITF,4,Mental health or detox unit
+ADMITF,5,Cardiac catheterization lab
+ADMITF,6,Other bed/unit
+ADMDIVF,-9,Blank
+ADMDIVF,-8,Unknown
+ADMDIVF,-7,Not applicable
+ADMDIVF,1,Yes
+ADMDIVF,2,No
+ADISPF,-9,Blank
+ADISPF,-8,Unknown (data not available)
+ADISPF,-7,Not applicable
+ADISPF,1,Home/Residence
+ADISPF,2,Return/Transfer to nursing home
+ADISPF,3,Transfer to another facility (not usual place of residence)
+ADISPF,4,Other
