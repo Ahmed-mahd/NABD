@@ -118,14 +118,14 @@ class DummyBackend:
 
 
 class HFBackend:
-    def __init__(self, model_id, load_4bit, max_new_tokens, adapter=None):
+    def __init__(self, model_id, load_4bit, max_new_tokens, adapter=None, device_map="auto"):
         import torch
         from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
         self.name = model_id
         self.tok = AutoTokenizer.from_pretrained(model_id)
         bf16 = torch.cuda.is_available() and torch.cuda.is_bf16_supported()
         dtype = torch.bfloat16 if bf16 else torch.float16
-        kw = {"device_map": "auto", "torch_dtype": dtype}
+        kw = {"device_map": device_map, "torch_dtype": dtype}
         if load_4bit:
             kw["quantization_config"] = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=dtype, bnb_4bit_quant_type="nf4")
         self.model = AutoModelForCausalLM.from_pretrained(model_id, **kw)
@@ -164,6 +164,7 @@ def main():
     ap.add_argument("--msa-file", default="", help="eg mode: file with term_id + checked ar_msa (default: Claude drafts)")
     ap.add_argument("--batch-size", type=int, default=12)
     ap.add_argument("--load-4bit", action="store_true")
+    ap.add_argument("--device-map", default="auto", help='e.g. "cuda:0" to force everything onto one GPU')
     ap.add_argument("--max-new-tokens", type=int, default=1536)
     ap.add_argument("--limit", type=int, default=0, help="only the first N pending terms (pilot)")
     ap.add_argument("--categories", default="", help="comma list, e.g. reason_for_visit")
@@ -200,7 +201,7 @@ def main():
         todo = todo.head(a.limit)
     print(f"{len(d)} terms in scope, {len(done)} already done, generating {len(todo)}  [mode={a.mode}]")
 
-    backend = DummyBackend() if a.backend == "dummy" else HFBackend(a.model, a.load_4bit, a.max_new_tokens, a.adapter or None)
+    backend = DummyBackend() if a.backend == "dummy" else HFBackend(a.model, a.load_4bit, a.max_new_tokens, a.adapter or None, a.device_map)
     examples = None if a.no_shots else load_examples()
 
     def run_batch(batch):
