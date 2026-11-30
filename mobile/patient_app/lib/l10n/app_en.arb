@@ -2,25 +2,40 @@
   "@@locale": "en",
 
   "appName": "NABD",
-  "@appName": {
-    "description": "Application name shown in the system task switcher."
-  },
+  "@appName": { "description": "Application name shown in the system task switcher." },
 
   "underConstruction": "Under construction",
-  "@underConstruction": {
-    "description": "Shown on screens that are not built yet."
-  },
+  "@underConstruction": { "description": "Shown on screens that are not built yet." },
 
   "switchLanguage": "Switch language",
-  "@switchLanguage": {
-    "description": "Tooltip of the button that switches between Arabic and English."
-  },
+  "@switchLanguage": { "description": "Tooltip of the button that switches between Arabic and English." },
 
   "screenNumber": "Screen {number}",
   "@screenNumber": {
     "description": "Label showing a screen's number from the task distribution.",
-    "placeholders": {
-      "number": { "type": "int" }
-    }
-  }
+    "placeholders": { "number": { "type": "int" } }
+  },
+
+  "searchTitle": "Finding a doctor",
+  "searchConnecting": "Connecting…",
+  "searchSearching": "Searching for an available doctor",
+  "searchRequestSent": "A doctor is reviewing your request",
+  "searchStayOnScreen": "Please stay on this screen.",
+  "cancelSearch": "Cancel request",
+  "cancelSearchTitle": "Cancel the doctor request?",
+  "cancelSearchBody": "You will not be connected to a doctor if you cancel.",
+  "cancelSearchConfirm": "Yes, cancel",
+  "keepSearching": "Keep searching",
+
+  "noDoctorTitle": "No doctor is available right now",
+  "noDoctorBody": "If this is an emergency, call an ambulance now or go to the nearest hospital.",
+  "@noDoctorBody": { "description": "SAFETY-CRITICAL wording. Must be approved by the clinical reviewer." },
+  "nearbyHospitals": "Nearby hospitals",
+
+  "callAmbulance": "Call ambulance 123",
+  "@callAmbulance": { "description": "Emergency button. 123 is Egypt's ambulance number; keep the number in every language." },
+  "callAmbulanceNotReady": "Direct calling is coming soon. Please dial 123 from your phone now.",
+
+  "somethingWentWrong": "Something went wrong",
+  "tryAgain": "Try again"
 }

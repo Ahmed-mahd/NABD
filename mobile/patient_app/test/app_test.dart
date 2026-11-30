@@ -4,8 +4,32 @@ import 'package:material_ui/material_ui.dart';
 import 'package:nabd_patient/app.dart';
 import 'package:nabd_patient/core/routing/app_routes.dart';
 import 'package:nabd_patient/l10n/locale_controller.dart';
+import 'package:nabd_patient/core/routing/app_router.dart';
 
 void main() {
+    test('screens after sign-in are nested under Home; sign-in screens are not', () {
+    expect(AppScreen.home.isInsideHome, isFalse);
+    expect(AppScreen.login.isInsideHome, isFalse);
+    expect(AppScreen.searchingDoctor.isInsideHome, isTrue);
+    expect(AppScreen.profileSettings.isInsideHome, isTrue);
+    // Screens 9–26 are exactly the ones inside Home.
+    final inside = AppScreen.values.where((s) => s.isInsideHome).map((s) => s.number);
+    expect(inside, List.generate(18, (i) => i + 9));
+  });
+
+  testWidgets('Back from a screen inside Home returns to Home', (tester) async {
+    await tester.pumpWidget(const ProviderScope(child: NabdApp()));
+    await tester.pumpAndSettle();
+
+    final container = ProviderScope.containerOf(tester.element(find.byType(NabdApp)));
+    container.read(appRouterProvider).go(AppScreen.doctorAccepted.path);
+    await tester.pumpAndSettle();
+    expect(find.text('شاشة رقم 13'), findsOneWidget);
+
+    await tester.binding.handlePopRoute(); // simulates the Android Back button
+    await tester.pumpAndSettle();
+    expect(find.text('شاشة رقم 8'), findsOneWidget);
+  });
   test('the app defines exactly 26 screens with unique paths', () {
     expect(AppScreen.values, hasLength(26));
     final paths = AppScreen.values.map((s) => s.path).toSet();

@@ -24,4 +24,58 @@ class AppLocalizationsEn extends AppLocalizations {
   String screenNumber(int number) {
     return 'Screen $number';
   }
+
+  @override
+  String get searchTitle => 'Finding a doctor';
+
+  @override
+  String get searchConnecting => 'Connecting…';
+
+  @override
+  String get searchSearching => 'Searching for an available doctor';
+
+  @override
+  String get searchRequestSent => 'A doctor is reviewing your request';
+
+  @override
+  String get searchStayOnScreen => 'Please stay on this screen.';
+
+  @override
+  String get cancelSearch => 'Cancel request';
+
+  @override
+  String get cancelSearchTitle => 'Cancel the doctor request?';
+
+  @override
+  String get cancelSearchBody =>
+      'You will not be connected to a doctor if you cancel.';
+
+  @override
+  String get cancelSearchConfirm => 'Yes, cancel';
+
+  @override
+  String get keepSearching => 'Keep searching';
+
+  @override
+  String get noDoctorTitle => 'No doctor is available right now';
+
+  @override
+  String get noDoctorBody =>
+      'If this is an emergency, call an ambulance now or go to the nearest hospital.';
+
+  @override
+  String get nearbyHospitals => 'Nearby hospitals';
+
+  @override
+  String get callAmbulance => 'Call ambulance 123';
+
+  @override
+  String get callAmbulanceNotReady =>
+      'Direct calling is coming soon. Please dial 123 from your phone now.';
+
+  @override
+  String get somethingWentWrong => 'Something went wrong';
+
+  @override
+  String get tryAgain => 'Try again';
 }

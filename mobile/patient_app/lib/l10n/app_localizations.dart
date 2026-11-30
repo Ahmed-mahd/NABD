@@ -122,6 +122,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Screen {number}'**
   String screenNumber(int number);
+
+  /// No description provided for @searchTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Finding a doctor'**
+  String get searchTitle;
+
+  /// No description provided for @searchConnecting.
+  ///
+  /// In en, this message translates to:
+  /// **'Connecting…'**
+  String get searchConnecting;
+
+  /// No description provided for @searchSearching.
+  ///
+  /// In en, this message translates to:
+  /// **'Searching for an available doctor'**
+  String get searchSearching;
+
+  /// No description provided for @searchRequestSent.
+  ///
+  /// In en, this message translates to:
+  /// **'A doctor is reviewing your request'**
+  String get searchRequestSent;
+
+  /// No description provided for @searchStayOnScreen.
+  ///
+  /// In en, this message translates to:
+  /// **'Please stay on this screen.'**
+  String get searchStayOnScreen;
+
+  /// No description provided for @cancelSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel request'**
+  String get cancelSearch;
+
+  /// No description provided for @cancelSearchTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel the doctor request?'**
+  String get cancelSearchTitle;
+
+  /// No description provided for @cancelSearchBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You will not be connected to a doctor if you cancel.'**
+  String get cancelSearchBody;
+
+  /// No description provided for @cancelSearchConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes, cancel'**
+  String get cancelSearchConfirm;
+
+  /// No description provided for @keepSearching.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep searching'**
+  String get keepSearching;
+
+  /// No description provided for @noDoctorTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No doctor is available right now'**
+  String get noDoctorTitle;
+
+  /// SAFETY-CRITICAL wording. Must be approved by the clinical reviewer.
+  ///
+  /// In en, this message translates to:
+  /// **'If this is an emergency, call an ambulance now or go to the nearest hospital.'**
+  String get noDoctorBody;
+
+  /// No description provided for @nearbyHospitals.
+  ///
+  /// In en, this message translates to:
+  /// **'Nearby hospitals'**
+  String get nearbyHospitals;
+
+  /// Emergency button. 123 is Egypt's ambulance number; keep the number in every language.
+  ///
+  /// In en, this message translates to:
+  /// **'Call ambulance 123'**
+  String get callAmbulance;
+
+  /// No description provided for @callAmbulanceNotReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Direct calling is coming soon. Please dial 123 from your phone now.'**
+  String get callAmbulanceNotReady;
+
+  /// No description provided for @somethingWentWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong'**
+  String get somethingWentWrong;
+
+  /// No description provided for @tryAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get tryAgain;
 }
 
 class _AppLocalizationsDelegate

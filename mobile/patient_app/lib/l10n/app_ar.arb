@@ -3,5 +3,26 @@
   "appName": "نبض",
   "underConstruction": "قيد التطوير",
   "switchLanguage": "تغيير اللغة",
-  "screenNumber": "شاشة رقم {number}"
+  "screenNumber": "شاشة رقم {number}",
+
+  "searchTitle": "البحث عن طبيب",
+  "searchConnecting": "جارٍ الاتصال…",
+  "searchSearching": "نبحث عن طبيب متاح",
+  "searchRequestSent": "طبيب يراجع طلبك الآن",
+  "searchStayOnScreen": "يُرجى البقاء على هذه الشاشة.",
+  "cancelSearch": "إلغاء الطلب",
+  "cancelSearchTitle": "إلغاء طلب الطبيب؟",
+  "cancelSearchBody": "لن يتم توصيلك بطبيب إذا ألغيت الطلب.",
+  "cancelSearchConfirm": "نعم، إلغاء",
+  "keepSearching": "متابعة البحث",
+
+  "noDoctorTitle": "لا يوجد طبيب متاح الآن",
+  "noDoctorBody": "إذا كانت حالتك طارئة، اتصل بالإسعاف الآن أو توجّه إلى أقرب مستشفى.",
+  "nearbyHospitals": "أقرب المستشفيات",
+
+  "callAmbulance": "اتصل بالإسعاف 123",
+  "callAmbulanceNotReady": "الاتصال المباشر قريبًا. يُرجى الاتصال بـ 123 من هاتفك الآن.",
+
+  "somethingWentWrong": "حدث خطأ ما",
+  "tryAgain": "حاول مرة أخرى"
 }

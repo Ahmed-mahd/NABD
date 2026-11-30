@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../features/emergency/presentation/searching_doctor_screen.dart';
 import '../widgets/placeholder_screen.dart';
 import 'app_routes.dart';
 import 'dev_screen_index.dart';
@@ -16,12 +17,25 @@ final appRouterProvider = Provider<GoRouter>((ref) {
     initialLocation: kDebugMode ? DevScreenIndex.path : AppScreen.splash.path,
     debugLogDiagnostics: kDebugMode,
     routes: [
+      // Screens before sign-in: top level.
       for (final screen in AppScreen.values)
-        GoRoute(
-          path: screen.path,
-          name: screen.name,
-          builder: (context, state) => PlaceholderScreen(screen: screen),
-        ),
+        if (!screen.isInsideHome && screen != AppScreen.home)
+          _route(screen, screen.path),
+
+      // Home, with every in-app screen nested beneath it. Nesting is what
+      // makes go_router put Home underneath them in the back stack.
+      GoRoute(
+        path: AppScreen.home.path,
+        name: AppScreen.home.name,
+        builder: (context, state) => _buildScreen(AppScreen.home, state),
+        routes: [
+          for (final screen in AppScreen.values)
+            if (screen.isInsideHome)
+              // Child paths are relative: '/home/doctors' → 'doctors'.
+              _route(screen, screen.path.substring(AppScreen.home.path.length + 1)),
+        ],
+      ),
+
       if (kDebugMode)
         GoRoute(
           path: DevScreenIndex.path,
@@ -42,3 +56,24 @@ final appRouterProvider = Provider<GoRouter>((ref) {
   ref.onDispose(router.dispose);
   return router;
 });
+
+GoRoute _route(AppScreen screen, String path) {
+  return GoRoute(
+    path: path,
+    name: screen.name,
+    builder: (context, state) => _buildScreen(screen, state),
+  );
+}
+
+/// Real screens replace their placeholders here, one at a time.
+Widget _buildScreen(AppScreen screen, GoRouterState state) {
+  return switch (screen) {
+    AppScreen.searchingDoctor => SearchingDoctorScreen(
+        // SECURITY: a caseId read from a URL is untrusted input. The backend
+        // must verify that the signed-in patient owns this case.
+        // TODO(ali): remove the 'demo-case' default once screen 11 passes a real caseId.
+        caseId: state.uri.queryParameters['caseId'] ?? 'demo-case',
+      ),
+    _ => PlaceholderScreen(screen: screen),
+  };
+}
