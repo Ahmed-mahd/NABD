@@ -1,0 +1,26 @@
+{
+  "@@locale": "en",
+
+  "appName": "NABD",
+  "@appName": {
+    "description": "Application name shown in the system task switcher."
+  },
+
+  "underConstruction": "Under construction",
+  "@underConstruction": {
+    "description": "Shown on screens that are not built yet."
+  },
+
+  "switchLanguage": "Switch language",
+  "@switchLanguage": {
+    "description": "Tooltip of the button that switches between Arabic and English."
+  },
+
+  "screenNumber": "Screen {number}",
+  "@screenNumber": {
+    "description": "Label showing a screen's number from the task distribution.",
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  }
+}

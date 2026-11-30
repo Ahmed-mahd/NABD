@@ -1,0 +1,7 @@
+{
+  "@@locale": "ar",
+  "appName": "نبض",
+  "underConstruction": "قيد التطوير",
+  "switchLanguage": "تغيير اللغة",
+  "screenNumber": "شاشة رقم {number}"
+}

@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/l10n.dart';
 import '../routing/app_routes.dart';
 
 /// Temporary stand-in for a screen that hasn't been built yet.
@@ -12,6 +13,7 @@ class PlaceholderScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final l10n = context.l10n;
 
     return Scaffold(
       appBar: AppBar(title: Text(screen.title)),
@@ -28,6 +30,8 @@ class PlaceholderScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 8),
+              Text(l10n.screenNumber(screen.number), style: theme.textTheme.titleMedium),
+              const SizedBox(height: 4),
               Text(
                 screen.title,
                 style: theme.textTheme.titleLarge,
@@ -36,7 +40,7 @@ class PlaceholderScreen extends StatelessWidget {
               const SizedBox(height: 4),
               Text(screen.path, textDirection: TextDirection.ltr),
               const SizedBox(height: 24),
-              const Text('قيد التطوير'), // "Under construction"
+              Text(l10n.underConstruction),
             ],
           ),
         ),
