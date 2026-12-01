@@ -1,0 +1,269 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1122 18:14:46.639000 1732 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1122 18:14:47.491000 1732 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+2603 terms in scope, 0 already done, generating 2603  [mode=eg]
+Loading weights:   0%|          | 0/444 [00:00<?, ?it/s]Loading weights:   0%|          | 1/444 [00:13<1:36:11, 13.03s/it]Loading weights:   1%|          | 3/444 [00:13<25:55,  3.53s/it]  Loading weights:   1%|1         | 5/444 [00:13<12:51,  1.76s/it]Loading weights:   4%|3         | 16/444 [00:13<02:33,  2.79it/s]Loading weights:   5%|4         | 21/444 [00:13<01:44,  4.06it/s]Loading weights:   7%|6         | 29/444 [00:14<01:00,  6.88it/s]Loading weights:   8%|7         | 34/444 [00:14<00:46,  8.76it/s]Loading weights:   9%|9         | 42/444 [00:14<00:31, 12.63it/s]Loading weights:  11%|#         | 47/444 [00:14<00:28, 14.01it/s]Loading weights:  12%|#2        | 55/444 [00:14<00:20, 18.67it/s]Loading weights:  13%|#3        | 59/444 [00:15<00:21, 17.61it/s]Loading weights:  15%|#4        | 65/444 [00:15<00:17, 21.75it/s]Loading weights:  16%|#5        | 69/444 [00:15<00:18, 19.87it/s]Loading weights:  16%|#6        | 72/444 [00:15<00:17, 20.71it/s]Loading weights:  18%|#8        | 81/444 [00:15<00:13, 26.58it/s]Loading weights:  19%|#9        | 85/444 [00:16<00:15, 22.67it/s]Loading weights:  21%|##1       | 94/444 [00:16<00:11, 30.48it/s]Loading weights:  22%|##2       | 98/444 [00:16<00:12, 28.70it/s]Loading weights:  24%|##4       | 107/444 [00:16<00:09, 35.81it/s]Loading weights:  25%|##5       | 111/444 [00:16<00:11, 28.40it/s]Loading weights:  27%|##7       | 120/444 [00:17<00:09, 34.04it/s]Loading weights:  28%|##7       | 124/444 [00:17<00:11, 28.75it/s]Loading weights:  30%|##9       | 133/444 [00:17<00:08, 34.89it/s]Loading weights:  31%|###       | 137/444 [00:17<00:10, 29.98it/s]Loading weights:  33%|###2      | 146/444 [00:17<00:08, 36.36it/s]Loading weights:  34%|###3      | 150/444 [00:17<00:09, 31.58it/s]Loading weights:  36%|###5      | 159/444 [00:18<00:07, 37.77it/s]Loading weights:  37%|###6      | 163/444 [00:18<00:09, 30.78it/s]Loading weights:  39%|###8      | 172/444 [00:18<00:07, 34.98it/s]Loading weights:  40%|###9      | 176/444 [00:18<00:09, 29.18it/s]Loading weights:  42%|####1     | 185/444 [00:19<00:07, 34.41it/s]Loading weights:  43%|####2     | 189/444 [00:19<00:09, 28.02it/s]Loading weights:  45%|####4     | 198/444 [00:19<00:07, 32.09it/s]Loading weights:  45%|####5     | 202/444 [00:19<00:08, 27.40it/s]Loading weights:  47%|####6     | 208/444 [00:19<00:08, 29.19it/s]Loading weights:  48%|####7     | 212/444 [00:20<00:12, 18.81it/s]Loading weights:  48%|####8     | 215/444 [00:20<00:12, 18.35it/s]Loading weights:  50%|#####     | 222/444 [00:20<00:08, 25.36it/s]Loading weights:  51%|#####     | 226/444 [00:21<00:11, 18.86it/s]Loading weights:  53%|#####3    | 237/444 [00:21<00:07, 27.79it/s]Loading weights:  54%|#####4    | 241/444 [00:21<00:08, 24.61it/s]Loading weights:  56%|#####6    | 250/444 [00:21<00:06, 29.72it/s]Loading weights:  57%|#####7    | 254/444 [00:21<00:07, 25.72it/s]Loading weights:  59%|#####9    | 263/444 [00:22<00:05, 32.64it/s]Loading weights:  60%|######    | 267/444 [00:22<00:06, 28.83it/s]Loading weights:  62%|######2   | 276/444 [00:22<00:04, 35.21it/s]Loading weights:  63%|######3   | 280/444 [00:22<00:05, 30.47it/s]Loading weights:  65%|######5   | 289/444 [00:22<00:04, 36.82it/s]Loading weights:  66%|######5   | 293/444 [00:23<00:04, 31.31it/s]Loading weights:  68%|######8   | 302/444 [00:23<00:03, 37.02it/s]Loading weights:  69%|######8   | 306/444 [00:23<00:04, 31.47it/s]Loading weights:  71%|#######   | 315/444 [00:23<00:03, 37.83it/s]Loading weights:  72%|#######1  | 319/444 [00:23<00:03, 31.98it/s]Loading weights:  74%|#######3  | 328/444 [00:23<00:03, 36.44it/s]Loading weights:  75%|#######4  | 332/444 [00:24<00:03, 29.49it/s]Loading weights:  77%|#######6  | 341/444 [00:24<00:02, 34.50it/s]Loading weights:  78%|#######7  | 345/444 [00:24<00:03, 28.62it/s]Loading weights:  80%|#######9  | 354/444 [00:24<00:02, 33.20it/s]Loading weights:  81%|########  | 358/444 [00:25<00:03, 28.13it/s]Loading weights:  83%|########2 | 367/444 [00:25<00:02, 33.13it/s]Loading weights:  84%|########3 | 371/444 [00:25<00:02, 27.96it/s]Loading weights:  86%|########5 | 380/444 [00:25<00:01, 32.73it/s]Loading weights:  86%|########6 | 384/444 [00:25<00:02, 27.41it/s]Loading weights:  89%|########8 | 393/444 [00:26<00:01, 32.60it/s]Loading weights:  89%|########9 | 397/444 [00:26<00:01, 27.40it/s]Loading weights:  91%|#########1| 406/444 [00:26<00:01, 32.59it/s]Loading weights:  92%|#########2| 410/444 [00:26<00:01, 27.31it/s]Loading weights:  94%|#########4| 419/444 [00:26<00:00, 32.20it/s]Loading weights:  95%|#########5| 423/444 [00:27<00:00, 27.42it/s]Loading weights:  97%|#########7| 432/444 [00:27<00:00, 32.12it/s]Loading weights:  98%|#########8| 436/444 [00:27<00:00, 27.41it/s]Loading weights: 100%|##########| 444/444 [00:27<00:00, 16.01it/s]
+10/2603 done  (4.1s per term)
+20/2603 done  (3.8s per term)
+30/2603 done  (3.7s per term)
+40/2603 done  (3.7s per term)
+50/2603 done  (3.7s per term)
+60/2603 done  (3.6s per term)
+70/2603 done  (3.6s per term)
+80/2603 done  (3.6s per term)
+90/2603 done  (3.6s per term)
+100/2603 done  (3.6s per term)
+110/2603 done  (3.6s per term)
+120/2603 done  (3.6s per term)
+130/2603 done  (3.7s per term)
+140/2603 done  (3.7s per term)
+150/2603 done  (3.7s per term)
+160/2603 done  (3.7s per term)
+170/2603 done  (3.6s per term)
+180/2603 done  (3.6s per term)
+190/2603 done  (3.6s per term)
+200/2603 done  (3.6s per term)
+210/2603 done  (3.7s per term)
+220/2603 done  (3.7s per term)
+230/2603 done  (3.7s per term)
+240/2603 done  (3.7s per term)
+250/2603 done  (3.7s per term)
+260/2603 done  (3.7s per term)
+270/2603 done  (3.6s per term)
+280/2603 done  (3.6s per term)
+290/2603 done  (3.6s per term)
+300/2603 done  (3.6s per term)
+310/2603 done  (3.8s per term)
+320/2603 done  (3.8s per term)
+330/2603 done  (3.8s per term)
+340/2603 done  (3.8s per term)
+350/2603 done  (3.8s per term)
+360/2603 done  (3.8s per term)
+370/2603 done  (3.8s per term)
+380/2603 done  (3.7s per term)
+390/2603 done  (3.7s per term)
+400/2603 done  (3.7s per term)
+410/2603 done  (3.7s per term)
+420/2603 done  (3.7s per term)
+430/2603 done  (3.7s per term)
+440/2603 done  (3.7s per term)
+450/2603 done  (3.7s per term)
+460/2603 done  (3.7s per term)
+470/2603 done  (3.7s per term)
+480/2603 done  (3.7s per term)
+490/2603 done  (3.7s per term)
+500/2603 done  (3.7s per term)
+510/2603 done  (3.7s per term)
+520/2603 done  (3.7s per term)
+530/2603 done  (3.7s per term)
+540/2603 done  (3.7s per term)
+550/2603 done  (3.7s per term)
+560/2603 done  (3.7s per term)
+570/2603 done  (3.7s per term)
+580/2603 done  (3.7s per term)
+590/2603 done  (3.7s per term)
+600/2603 done  (3.6s per term)
+610/2603 done  (3.6s per term)
+620/2603 done  (3.6s per term)
+630/2603 done  (3.6s per term)
+640/2603 done  (3.6s per term)
+650/2603 done  (3.6s per term)
+660/2603 done  (3.6s per term)
+670/2603 done  (3.6s per term)
+680/2603 done  (3.6s per term)
+690/2603 done  (3.6s per term)
+700/2603 done  (3.6s per term)
+710/2603 done  (3.6s per term)
+720/2603 done  (3.6s per term)
+730/2603 done  (3.6s per term)
+740/2603 done  (3.6s per term)
+750/2603 done  (3.6s per term)
+760/2603 done  (3.6s per term)
+770/2603 done  (3.6s per term)
+780/2603 done  (3.6s per term)
+790/2603 done  (3.6s per term)
+800/2603 done  (3.6s per term)
+810/2603 done  (3.6s per term)
+820/2603 done  (3.6s per term)
+830/2603 done  (3.6s per term)
+840/2603 done  (3.6s per term)
+850/2603 done  (3.6s per term)
+860/2603 done  (3.6s per term)
+870/2603 done  (3.6s per term)
+880/2603 done  (3.6s per term)
+890/2603 done  (3.6s per term)
+900/2603 done  (3.6s per term)
+910/2603 done  (3.6s per term)
+920/2603 done  (3.6s per term)
+930/2603 done  (3.6s per term)
+940/2603 done  (3.6s per term)
+950/2603 done  (3.6s per term)
+960/2603 done  (3.6s per term)
+970/2603 done  (3.6s per term)
+980/2603 done  (3.6s per term)
+990/2603 done  (3.6s per term)
+1000/2603 done  (3.6s per term)
+1010/2603 done  (3.6s per term)
+1020/2603 done  (3.6s per term)
+1030/2603 done  (3.6s per term)
+1040/2603 done  (3.6s per term)
+1050/2603 done  (3.6s per term)
+1060/2603 done  (3.6s per term)
+1070/2603 done  (3.6s per term)
+1080/2603 done  (3.6s per term)
+1090/2603 done  (3.7s per term)
+1100/2603 done  (3.7s per term)
+1110/2603 done  (3.7s per term)
+1120/2603 done  (3.7s per term)
+1130/2603 done  (3.7s per term)
+1140/2603 done  (3.7s per term)
+1150/2603 done  (3.7s per term)
+1160/2603 done  (3.7s per term)
+1170/2603 done  (3.7s per term)
+1180/2603 done  (3.7s per term)
+1190/2603 done  (3.7s per term)
+1200/2603 done  (3.7s per term)
+1210/2603 done  (3.7s per term)
+1220/2603 done  (3.7s per term)
+1230/2603 done  (3.6s per term)
+1240/2603 done  (3.6s per term)
+1250/2603 done  (3.6s per term)
+1260/2603 done  (3.6s per term)
+1270/2603 done  (3.6s per term)
+1280/2603 done  (3.6s per term)
+1290/2603 done  (3.6s per term)
+1300/2603 done  (3.6s per term)
+1310/2603 done  (3.6s per term)
+1320/2603 done  (3.6s per term)
+1330/2603 done  (3.6s per term)
+1340/2603 done  (3.6s per term)
+1350/2603 done  (3.6s per term)
+1360/2603 done  (3.6s per term)
+1370/2603 done  (3.6s per term)
+1380/2603 done  (3.6s per term)
+1390/2603 done  (3.6s per term)
+1400/2603 done  (3.6s per term)
+1410/2603 done  (3.6s per term)
+1420/2603 done  (3.6s per term)
+1430/2603 done  (3.6s per term)
+1440/2603 done  (3.6s per term)
+1450/2603 done  (3.6s per term)
+1460/2603 done  (3.6s per term)
+1470/2603 done  (3.6s per term)
+1480/2603 done  (3.6s per term)
+1490/2603 done  (3.6s per term)
+1500/2603 done  (3.6s per term)
+1510/2603 done  (3.6s per term)
+1520/2603 done  (3.6s per term)
+1530/2603 done  (3.6s per term)
+1540/2603 done  (3.6s per term)
+1550/2603 done  (3.6s per term)
+1560/2603 done  (3.6s per term)
+1570/2603 done  (3.6s per term)
+1580/2603 done  (3.6s per term)
+1590/2603 done  (3.6s per term)
+1600/2603 done  (3.6s per term)
+1610/2603 done  (3.6s per term)
+1620/2603 done  (3.6s per term)
+1630/2603 done  (3.6s per term)
+1640/2603 done  (3.6s per term)
+1650/2603 done  (3.6s per term)
+1660/2603 done  (3.6s per term)
+1670/2603 done  (3.6s per term)
+1680/2603 done  (3.6s per term)
+1690/2603 done  (3.6s per term)
+1700/2603 done  (3.6s per term)
+1710/2603 done  (3.6s per term)
+1720/2603 done  (3.6s per term)
+1730/2603 done  (3.6s per term)
+1740/2603 done  (3.6s per term)
+1750/2603 done  (3.6s per term)
+1760/2603 done  (3.6s per term)
+1770/2603 done  (3.6s per term)
+1780/2603 done  (3.7s per term)
+1790/2603 done  (3.7s per term)
+1800/2603 done  (3.7s per term)
+1810/2603 done  (3.7s per term)
+1820/2603 done  (3.7s per term)
+1830/2603 done  (3.7s per term)
+1840/2603 done  (3.7s per term)
+1850/2603 done  (3.7s per term)
+1860/2603 done  (3.6s per term)
+1870/2603 done  (3.6s per term)
+1880/2603 done  (3.7s per term)
+1890/2603 done  (3.7s per term)
+1900/2603 done  (3.7s per term)
+1910/2603 done  (3.6s per term)
+1920/2603 done  (3.6s per term)
+1930/2603 done  (3.6s per term)
+1940/2603 done  (3.6s per term)
+1950/2603 done  (3.6s per term)
+1960/2603 done  (3.6s per term)
+1970/2603 done  (3.6s per term)
+1980/2603 done  (3.6s per term)
+1990/2603 done  (3.6s per term)
+2000/2603 done  (3.6s per term)
+2010/2603 done  (3.6s per term)
+2020/2603 done  (3.6s per term)
+2030/2603 done  (3.6s per term)
+2040/2603 done  (3.6s per term)
+2050/2603 done  (3.6s per term)
+2060/2603 done  (3.6s per term)
+2070/2603 done  (3.6s per term)
+2080/2603 done  (3.6s per term)
+2090/2603 done  (3.6s per term)
+2100/2603 done  (3.6s per term)
+2110/2603 done  (3.6s per term)
+2120/2603 done  (3.6s per term)
+2130/2603 done  (3.6s per term)
+2140/2603 done  (3.6s per term)
+2150/2603 done  (3.6s per term)
+2160/2603 done  (3.6s per term)
+2170/2603 done  (3.6s per term)
+2180/2603 done  (3.6s per term)
+2190/2603 done  (3.6s per term)
+2200/2603 done  (3.6s per term)
+2210/2603 done  (3.6s per term)
+2220/2603 done  (3.6s per term)
+2230/2603 done  (3.6s per term)
+2240/2603 done  (3.6s per term)
+2250/2603 done  (3.6s per term)
+2260/2603 done  (3.6s per term)
+2270/2603 done  (3.6s per term)
+2280/2603 done  (3.6s per term)
+2290/2603 done  (3.6s per term)
+2300/2603 done  (3.7s per term)
+2310/2603 done  (3.7s per term)
+2320/2603 done  (3.7s per term)
+2330/2603 done  (3.7s per term)
+2340/2603 done  (3.7s per term)
+2350/2603 done  (3.7s per term)
+2360/2603 done  (3.7s per term)
+2370/2603 done  (3.7s per term)
+2380/2603 done  (3.7s per term)
+2390/2603 done  (3.7s per term)
+2400/2603 done  (3.7s per term)
+2410/2603 done  (3.7s per term)
+2420/2603 done  (3.7s per term)
+2430/2603 done  (3.7s per term)
+2440/2603 done  (3.7s per term)
+2450/2603 done  (3.7s per term)
+2460/2603 done  (3.7s per term)
+2470/2603 done  (3.7s per term)
+2480/2603 done  (3.7s per term)
+2490/2603 done  (3.7s per term)
+2500/2603 done  (3.7s per term)
+2510/2603 done  (3.7s per term)
+2520/2603 done  (3.7s per term)
+2530/2603 done  (3.7s per term)
+2540/2603 done  (3.7s per term)
+2550/2603 done  (3.7s per term)
+2560/2603 done  (3.7s per term)
+2570/2603 done  (3.7s per term)
+2580/2603 done  (3.7s per term)
+2590/2603 done  (3.7s per term)
+2600/2603 done  (3.7s per term)
+2603/2603 done  (3.7s per term)
+status
+ok       2529
+check      74

@@ -1,0 +1,102 @@
+﻿variable,label_en,label_ar
+VMONTH,Month of Visit,شهر الزيارة
+VDAYR,Day of Week of Visit,يوم الأسبوع للزيارة
+ARRTIME,Arrival time (military time),وقت الوصول (بنظام الأربع والعشرين ساعة)
+WAITTIME,"Wait time to first provider (Physician/APRN/PA) contact, in minutes",مدة الانتظار حتى أول تواصل مع مقدم الرعاية (طبيب/ممرض ممارس متقدم/مساعد طبيب)، بالدقائق
+LOS,"If admitted, length of stay in hospital in days",مدة الإقامة في المستشفى بالأيام في حال الدخول
+PATWT,Patient visit weight,وزن الزيارة الإحصائي
+CSTRATM,Clustered CSTRATM -- masked,المتغير CSTRATM المُجمَّع -- مُقنَّع
+CPSUM,Clustered CPSUM -- masked,المتغير CPSUM المُجمَّع -- مُقنَّع
+REGION,Geographic region,المنطقة الجغرافية
+MSA,Metropolitan statistical area status,حالة المنطقة الإحصائية الحضرية
+AGE,Patient age in years,عمر المريض بالسنوات
+AGER,Age recode,فئة العمر (إعادة ترميز)
+SEX,Patient sex,جنس المريض
+RACERETH,RACER and ETHNIC combination,الجمع بين العرق (RACER) والأصل الإثني (ETHNIC)
+RESIDNCE,Patient residence,محل إقامة المريض
+PAYTYPER,Recoded primary expected source of payment for this visit (based on hierarchy),المصدر الأساسي المتوقع لدفع تكلفة هذه الزيارة بعد إعادة الترميز (بناءً على التسلسل الهرمي)
+ARREMS,Arrival by ambulance,الوصول بسيارة إسعاف
+AMBTRANSFER,Was the patient transferred from another hospital or urgent care facility?,هل نُقل المريض من مستشفى آخر أو منشأة رعاية عاجلة؟
+SEEN72,Was patient seen in this ED within the last 72 hours?,هل فُحص المريض في قسم الطوارئ هذا خلال آخر 72 ساعة؟
+EPISODE,Episode of care,نوبة الرعاية
+IMMEDR,Immediacy with which patient should be seen (unimputed),مدى إلحاح ضرورة فحص المريض (دون تعويض القيم المفقودة)
+TEMPF,Initial vital signs: Temperature (Fahrenheit),العلامات الحيوية الأولية: درجة الحرارة (فهرنهايت)
+PULSE,Initial vital signs: Heart rate per minute,العلامات الحيوية الأولية: معدل ضربات القلب في الدقيقة
+RESPR,Initial vital signs: Respiratory rate per minute,العلامات الحيوية الأولية: معدل التنفس في الدقيقة
+BPSYS,Initial vital signs: Blood pressure - Systolic,العلامات الحيوية الأولية: ضغط الدم - الانقباضي
+BPDIAS,Initial vital signs: Blood pressure - Diastolic,العلامات الحيوية الأولية: ضغط الدم - الانبساطي
+POPCT,Initial vital signs: Pulse oximetry (percent),العلامات الحيوية الأولية: قياس تشبع الأكسجين بالنبض (نسبة مئوية)
+PAINSCALE,Pain scale (0-10),مقياس الألم (0-10)
+RFV1,"Patient's complaint, symptom, or other reason for visit #1 - detailed category",شكوى المريض أو عرضه أو سبب آخر للزيارة رقم 1 - فئة تفصيلية
+RFV2,"Patient's complaint, symptom, or other reason for visit #2 - detailed category",شكوى المريض أو عرضه أو سبب آخر للزيارة رقم 2 - فئة تفصيلية
+RFV3,"Patient's complaint, symptom, or other reason for visit #3 - detailed category",شكوى المريض أو عرضه أو سبب آخر للزيارة رقم 3 - فئة تفصيلية
+RFV4,"Patient's complaint, symptom, or other reason for visit #4 - detailed category",شكوى المريض أو عرضه أو سبب آخر للزيارة رقم 4 - فئة تفصيلية
+RFV5,"Patient's complaint, symptom, or other reason for visit #5 - detailed category",شكوى المريض أو عرضه أو سبب آخر للزيارة رقم 5 - فئة تفصيلية
+INJURY,"Is visit related to an injury/trauma, overdose/poisoning, or adverse effect of m",هل الزيارة مرتبطة بإصابة/رضح أو جرعة زائدة/تسمم أو تأثير ضار لعلاج طبي/جراحي
+INJPOISAD,"Is visit related to an injury/trauma, overdose/poisoning or adverse effect of me",هل الزيارة مرتبطة بإصابة/رضح أو جرعة زائدة/تسمم أو تأثير ضار لعلاج طبي (حسب النوع)
+INJURY72,"Did the injury/trauma, overdose/poisoning, or adverse effect occur within 72 hou",هل حدثت الإصابة/الرضح أو الجرعة الزائدة/التسمم أو التأثير الضار خلال 72 ساعة قبل الزيارة
+INTENT15,Is this injury/trauma or overdose/poisoning intentional or unintentional?,هل هذه الإصابة/الرضح أو الجرعة الزائدة/التسمم متعمدة أم غير متعمدة؟
+INJURY_ENC,Type of encounter for injury visits,نوع الزيارة في حالات الإصابة
+CAUSE1,"Cause #1 of injury/trauma, overdose/poisoning, or adverse effect  of medical/sur",السبب رقم 1 للإصابة/الرضح أو الجرعة الزائدة/التسمم أو التأثير الضار لعلاج طبي/جراحي
+CAUSE2,"Cause #2 of injury/trauma, overdose/poisoning, or adverse effect  of medical/sur",السبب رقم 2 للإصابة/الرضح أو الجرعة الزائدة/التسمم أو التأثير الضار لعلاج طبي/جراحي
+CAUSE3,"Cause #3 of injury/trauma, overdose/poisoning, or adverse effect  of medical/sur",السبب رقم 3 للإصابة/الرضح أو الجرعة الزائدة/التسمم أو التأثير الضار لعلاج طبي/جراحي
+DIAG1,Diagnosis #1,التشخيص رقم 1
+DIAG2,Diagnosis #2,التشخيص رقم 2
+DIAG3,Diagnosis #3,التشخيص رقم 3
+DIAG4,Diagnosis #4,التشخيص رقم 4
+DIAG5,Diagnosis #5,التشخيص رقم 5
+ETOHAB,"Does patient have: Alcohol misuse, abuse, or dependence",هل لدى المريض: سوء استخدام الكحول أو تعاطيه أو الاعتماد عليه
+ALZHD,Does patient have: Alzheimer's disease/Dementia,هل لدى المريض: مرض ألزهايمر/الخرف
+ASTHMA,Does patient have: Asthma,هل لدى المريض: الربو
+CANCER,Does patient have: Cancer,هل لدى المريض: السرطان
+CEBVD,Does patient have:  Cerebrovascular disease/History of stroke (CVA) or transient,هل لدى المريض: مرض الأوعية الدموية الدماغية/تاريخ سكتة دماغية (CVA) أو نوبة إقفارية عابرة
+CKD,Does patient have: Chronic kidney disease (CKD),هل لدى المريض: مرض الكلى المزمن (CKD)
+COPD,Does patient have: Chronic obstructive pulmonary disease (COPD),هل لدى المريض: مرض الانسداد الرئوي المزمن (COPD)
+CHF,Does patient have: Congestive heart failure (CHF),هل لدى المريض: فشل القلب الاحتقاني (CHF)
+CAD,"Does patient have: Coronary artery disease (CAD), ischemic heart disease (IHD) o",هل لدى المريض: مرض الشريان التاجي (CAD) أو مرض القلب الإقفاري (IHD) أو تاريخ احتشاء عضلة القلب
+DEPRN,Does patient have: Depression,هل لدى المريض: الاكتئاب
+DIABTYP1,Does patient have: Diabetes mellitus (DM) - Type I,هل لدى المريض: داء السكري (DM) - النوع الأول
+DIABTYP2,Does patient have: Diabetes mellitus (DM) - Type II,هل لدى المريض: داء السكري (DM) - النوع الثاني
+DIABTYP0,Does patient have: Diabetes mellitus (DM) - Type unspecified,هل لدى المريض: داء السكري (DM) - نوع غير محدد
+ESRD,Does patient have: End-stage renal disease (ESRD),هل لدى المريض: مرض الكلى في المرحلة النهائية (ESRD)
+HPE,"Does patient have: History of pulmonary embolism (PE), deep vein thrombosis (DVT",هل لدى المريض: تاريخ انصمام رئوي (PE)، خثار وريدي عميق (DVT)
+EDHIV,Does patient have: HIV infection/AIDS,هل لدى المريض: عدوى فيروس نقص المناعة البشرية/الإيدز
+HYPLIPID,Does patient have: Hyperlipidemia,هل لدى المريض: فرط شحميات الدم
+HTN,Does patient have: Hypertension,هل لدى المريض: ارتفاع ضغط الدم
+OBESITY,Does patient have: Obesity (BMI >=30),هل لدى المريض: السمنة (مؤشر كتلة الجسم 30 أو أكثر)
+OSA,Does patient have: Obstructive sleep apnea (OSA),هل لدى المريض: انقطاع النفس الانسدادي أثناء النوم (OSA)
+OSTPRSIS,Does patient have: Osteoporosis,هل لدى المريض: هشاشة العظام
+SUBSTAB,Does patient have: Substance abuse or dependence,هل لدى المريض: تعاطي المواد أو الاعتماد عليها
+NOCHRON,Does patient have: None of the above,هل لدى المريض: لا شيء مما سبق
+TOTCHRON,Total number of chronic conditions,العدد الكلي للحالات المزمنة
+NODISP,No answer to disposition item,لا توجد إجابة عن بند مآل الزيارة
+NOFU,No follow-up planned,لا توجد متابعة مخططة
+RETRNED,Return to ED,العودة إلى قسم الطوارئ
+RETREFFU,Return/refer to physician/clinic for FU,العودة/الإحالة إلى طبيب/عيادة للمتابعة
+LWBS,Left without being seen (LWBS),غادر دون أن يُفحص (LWBS)
+LBTC,Left before treatment complete (LBTC),غادر قبل اكتمال العلاج (LBTC)
+LEFTAMA,Left AMA (against medical advice),غادر خلافًا للمشورة الطبية (AMA)
+DOA,DOA,متوفى عند الوصول (DOA)
+DIEDED,Died in ED,توفي في قسم الطوارئ
+TRANNH,Return/Transfer to nursing home,العودة/النقل إلى دار رعاية المسنين
+TRANPSYC,Transfer to psychiatric hospital,النقل إلى مستشفى للأمراض النفسية
+TRANOTH,Transfer to non-psychiatric hospital,النقل إلى مستشفى غير نفسي
+ADMITHOS,Admit to this hospital,الدخول إلى هذا المستشفى
+OBSHOS,"Admit to observation unit, then hospitalized",الدخول إلى وحدة الملاحظة ثم إلى المستشفى
+OBSDIS,"Admit to observation unit, then discharged",الدخول إلى وحدة الملاحظة ثم الخروج
+OTHDISP,Other disposition,مآل آخر للزيارة
+ADMIT,Admitted to:,أُدخل إلى:
+temp_c,Temperature (deg C),درجة الحرارة (درجة مئوية)
+heart_rate,Heart rate per minute,معدل ضربات القلب في الدقيقة
+resp_rate,Respiratory rate per minute,معدل التنفس في الدقيقة
+sbp,Systolic blood pressure (mmHg),ضغط الدم الانقباضي (ملم زئبق)
+dbp,Diastolic blood pressure (mmHg),ضغط الدم الانبساطي (ملم زئبق)
+spo2,Oxygen saturation (%),تشبع الأكسجين (%)
+pain_0_10,Pain score (0-10),درجة الألم (0-10)
+chronic_status,Chronic conditions item status,حالة بند الأمراض المزمنة
+disposition_status,Disposition item status,حالة بند مآل الزيارة
+rfv,Reason for visit,سبب الزيارة
+diag_icd,Diagnosis (ICD-10-CM),التشخيص (ICD-10-CM)
+cause_icd,Cause of injury (ICD-10-CM),سبب الإصابة (ICD-10-CM)
+status,Measurement status,حالة القياس
+implausible,Implausible value flag,مؤشر القيمة غير المعقولة

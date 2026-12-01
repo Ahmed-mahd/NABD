@@ -1,0 +1,101 @@
+﻿term_id,category,english,ar_msa,ar_eg,status,problems,model,prompt_version,run,time
+T00375,reason_for_visit,"Abdominal pain, cramps, spasms, NOS",ألم أو تقلصات أو تشنجات في البطن، غير محدد,وجع في البطن / مغص / بطني بتوجعني,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:25:46
+T00371,reason_for_visit,Vomiting,قيء,ترجيع / برجّع / عمال أرجّع,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:25:46
+T00331,reason_for_visit,Cough,سعال,كحة / بكح / عندي كحة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:25:46
+T00324,reason_for_visit,Shortness of breath,ضيق التنفس,ضيق نفس / نفسي مقطوع / مش عارف آخد نفسي,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:25:46
+T00370,reason_for_visit,Nausea,غثيان,غثيان / بحس بغثيان / حاسس بالغثيان,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:25:46
+T00194,reason_for_visit,Fever,حُمّى,حرارة / جسمي سخن / سخنة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:25:46
+T00210,reason_for_visit,Chest pain,ألم في الصدر,وجع في الصدر / صدري بيوجعني / صدري تاقل,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:25:46
+T00258,reason_for_visit,"Headache, pain in head",صداع، ألم في الرأس,صداع / راسي بتوجعني / وجع في الراس,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:25:46
+T00778,reason_for_visit,"Accident, NOS",حادث، غير محدد,حادثة / حصل حادثة / اتعرض لحادثة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:25:46
+T00264,reason_for_visit,Vertigo - dizziness,دُوار,دوخة / دايخ / الدنيا بتلف بيا,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:25:46
+T00492,reason_for_visit,"Back pain, ache, soreness, discomfort",ألم أو وجع أو إيلام أو انزعاج في الظهر,وجع في الضهر / باجيلي وجع في ضهري / باجيلي إيلام في ضهري,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:25:46
+T00315,reason_for_visit,Nasal congestion,احتقان الأنف,انسداد أنف / الأنف مسدود / الأنف متسد,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:25:46
+T00254,reason_for_visit,"Other symptoms or problems relating to psychological and mental disorders, NEC",أعراض أو مشكلات أخرى تتعلق بالاضطرابات النفسية والعقلية، غير مصنفة في موضع آخر,مشاكل نفسية وعقلية تانية، غير محددة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:16
+T00391,reason_for_visit,Diarrhea,إسهال,إسهال,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:16
+T00336,reason_for_visit,Throat soreness,التهاب الحلق,التهاب حلق,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:16
+T00198,reason_for_visit,General weakness,ضعف عام,ضعف عام,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:16
+T00218,reason_for_visit,"Pain, unspecified",ألم، غير محدد,ألم، غير محدد,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:16
+T00603,reason_for_visit,Hypertension,ارتفاع ضغط الدم,ضغط عالي,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:16
+T00749,reason_for_visit,"Injury, other and unspecified of head, neck, and face",إصابة أخرى وغير محددة في الرأس والرقبة والوجه,إصابة في الرأس والرقبة والوش، غير محددة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:16
+T00680,reason_for_visit,"Medication, other and unspecified kinds",أدوية، أنواع أخرى وغير محددة,أدوية، أنواع تانية وغير محددة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:16
+T00502,reason_for_visit,"Leg pain, ache, soreness, discomfort",ألم أو وجع أو إيلام أو انزعاج في الساق,وجع في الرجل، ألم، إيلام، إزعاج,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:16
+T00232,reason_for_visit,Anxiety and nervousness,قلق وعصبية,قلق وشدة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:16
+T00215,reason_for_visit,"Side pain, flank pain",ألم في الجنب، ألم في الخاصرة,ألم في الجنب، ألم في الخاصرة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:16
+T00777,reason_for_visit,"Motor vehicle accident, type of injury unspecified",حادث سيارة، نوع الإصابة غير محدد,حادثة عربية، نوع الإصابة غير محدد,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:16
+T00197,reason_for_visit,"Tiredness, exhaustion",تعب، إنهاك,تعبان / تعبان / حاسس إني تعبان,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:48
+T00521,reason_for_visit,"Shoulder pain, ache, soreness, discomfort",ألم أو وجع أو إيلام أو انزعاج في الكتف,وجع في الكتف / كتفي بيوجعني,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:48
+T00703,reason_for_visit,"Medical counseling, NOS",استشارة طبية، غير محددة,استشارة طبية / استشارة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:48
+T00509,reason_for_visit,"Knee pain, ache, soreness, discomfort",ألم أو وجع أو إيلام أو انزعاج في الركبة,وجع في الركبة / ركبي بتوجعني,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:48
+T00376,reason_for_visit,"Lower abdominal pain, cramps, spasms,",ألم أو تقلصات أو تشنجات في أسفل البطن,وجع في البطن / بطني بتوجعني,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:48
+T00616,reason_for_visit,Asthma,الربو,ربو / عندي ربو,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:48
+T00487,reason_for_visit,"Neck pain, ache, soreness, discomfort",ألم أو وجع أو إيلام أو انزعاج في الرقبة,وجع في الرقبة / رقبتي بتوجعني,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:48
+T00325,reason_for_visit,Labored or difficult breathing (dyspnea),تنفس مجهد أو صعب (عسر التنفس),تنفس صعب / مش قادر آخد نفسي,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:48
+T00498,reason_for_visit,"Low back pain, ache, soreness, discomfort",ألم أو وجع أو إيلام أو انزعاج في أسفل الظهر,وجع في الضهر / ضهري بيوجعني,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:48
+T00620,reason_for_visit,"COVID-19, virus not identified",كوفيد-19، الفيروس غير مُثبت مخبريًا,كورونا / كورونا,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:48
+T00309,reason_for_visit,"Earache, pain",ألم الأذن,وجع في ودني / ودني بتوجعني,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:48
+T00193,reason_for_visit,Chills,قشعريرة,قشعريرة / قشعريرة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:26:48
+T00470,reason_for_visit,Skin rash,طفح جلدي,طفح جلدي,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:16
+T00619,reason_for_visit,COVID-19,كوفيد-19,كورونا,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:16
+T00517,reason_for_visit,"Foot and toe pain, ache, soreness, discomfort",ألم أو وجع أو إيلام أو انزعاج في القدم وأصابع القدم,وجع في رجلي وصباعي,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:16
+T00377,reason_for_visit,"Upper abdominal pain, cramps, spasms",ألم أو تقلصات أو تشنجات في أعلى البطن,وجع في بطني العلوية,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:16
+T00801,reason_for_visit,Complications of surgical or medical procedures and treatments,مضاعفات الإجراءات والعلاجات الجراحية أو الطبية,,check,eg_missing,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:16
+T00200,reason_for_visit,Fainting (syncope),إغماء (غشي),غشيت,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:16
+T00234,reason_for_visit,Depression,اكتئاب,زعلان,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:16
+T00526,reason_for_visit,"Arm pain, ache, soreness, discomfort",ألم أو وجع أو إيلام أو انزعاج في الذراع,وجع في دراعي,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:16
+T00213,reason_for_visit,"Pain, specified site not referable to a specific body system",ألم في موضع محدد لا يُنسب إلى جهاز معين في الجسم,وجع في مكان مش معروف,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:16
+T00256,reason_for_visit,Convulsions,تشنجات,تشنج,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:16
+T00500,reason_for_visit,"Hip pain, ache, soreness, discomfort",ألم أو وجع أو إيلام أو انزعاج في الورك,وجع في وركي,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:16
+T00541,reason_for_visit,"Hand and finger pain, ache, soreness, discomfort",ألم أو وجع أو إيلام أو انزعاج في اليد والأصابع,وجع في ايدي وصوابعي,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:16
+T00384,reason_for_visit,Decreased appetite,نقص الشهية,نقص شهية / مش جعان / مش عايز آكل,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:55
+T00261,reason_for_visit,Loss of feeling (anesthesia),فقدان الإحساس (خدر),,check,eg_missing,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:55
+T00736,reason_for_visit,Laceration/cut of upper extremity,تمزق/جرح قطعي في الطرف العلوي,,check,eg_missing,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:55
+T00249,reason_for_visit,Abnormal drug usage,استخدام غير طبيعي للأدوية,,check,eg_missing,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:55
+T00390,reason_for_visit,Constipation,إمساك,,check,eg_missing,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:55
+T00585,reason_for_visit,Functional psychoses,ذهانات وظيفية,,check,eg_missing,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:55
+T00211,reason_for_visit,"Chest discomfort, pressure, tightness",انزعاج أو ضغط أو ضيق في الصدر,,check,eg_missing,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:55
+T00408,reason_for_visit,Painful urination,ألم أثناء التبول,,check,eg_missing,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:55
+T00202,reason_for_visit,Edema,وذمة (تورم بسبب احتباس السوائل),,check,eg_missing,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:55
+T00506,reason_for_visit,Swelling of leg,تورم الساق,,check,eg_missing,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:55
+T00326,reason_for_visit,Wheezing,أزيز (صفير الصدر),,check,eg_missing,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:55
+T00514,reason_for_visit,"Ankle pain, ache, soreness, discomfort",ألم أو وجع أو إيلام أو انزعاج في الكاحل,,check,eg_missing,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:27:55
+T00269,reason_for_visit,Abnormal pulsations and palpitations,نبضات غير طبيعية وخفقان,نبضات مش طبيعية وخفقان,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:28:29
+T00653,reason_for_visit,General psychiatric or psychological examination (mental health),فحص نفسي أو طب نفسي عام (الصحة النفسية),فحص نفسي أو طب نفسي عام (الصحة النفسية),ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:28:29
+T00763,reason_for_visit,"Injury, multiple or unspecified",إصابة متعددة أو غير محددة,إصابة متعددة أو غير محددة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:28:29
+T00642,reason_for_visit,"Carbuncle, furuncle, boil, cellulitis, abscess, NEC (includes genital)",جمرة، دمل، خراج جلدي، التهاب النسيج الخلوي، خراج، غير مصنفة في موضع آخر (تشمل المنطقة التناسلية),جمرة، دمل، خراج جلدي، التهاب النسيج الخلوي، خراج، غير مصنفة في موضع آخر (تشمل المنطقة التناسلية),ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:28:29
+T00819,reason_for_visit,Inadequate data base,قاعدة بيانات غير كافية,قاعدة بيانات غير كافية,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:28:29
+T00625,reason_for_visit,Other respiratory diseases,أمراض تنفسية أخرى,أمراض تنفسية تانية,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:28:29
+T00682,reason_for_visit,Postoperative visit,زيارة ما بعد الجراحة,زيارة ما بعد الجراحة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:28:29
+T00248,reason_for_visit,Alcohol-related problems,مشكلات مرتبطة بالكحول,مشاكل مرتبطة بالكحول,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:28:29
+T00231,reason_for_visit,Disorders of motor functions,اضطرابات الوظائف الحركية,اضطرابات الوظائف الحركية,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:28:29
+T00268,reason_for_visit,Other symptoms referable to the nervous system,أعراض أخرى تخص الجهاز العصبي,أعراض تانية تخص الجهاز العصبي,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:28:29
+T00762,reason_for_visit,"Injury, other and unspecified, of hand and finger(s)",إصابة أخرى وغير محددة في اليد والأصابع,إصابة تانية وغير محددة في اليد والأصابع,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:28:29
+T00635,reason_for_visit,Urinary tract disease except cystitis,مرض المسالك البولية باستثناء التهاب المثانة,مرض المسالك البولية باستثناء التهاب المثانة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:28:29
+T00262,reason_for_visit,Abnormal sensation (paresthesia),إحساس غير طبيعي (تنمل/مذل),إحساس غريب / تنميل / مدي / مش حاسس حاجة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:07
+T00579,reason_for_visit,Diabetes mellitus,داء السكري,سكري / عندي سكر / سكر,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:07
+T00797,reason_for_visit,Adverse effect of alcohol,تأثير ضار للكحول,شرب خمرة / شربت خمرة / شربت خمرة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:07
+T00605,reason_for_visit,Other heart disease,أمراض قلب أخرى,أمراض قلب تانية / أمراض قلبي تانية / أمراض قلب,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:07
+T00789,reason_for_visit,Unconscious on arrival,فاقد للوعي عند الوصول,فاقد الوعي / فاقد وعيي / فاقد وعيي,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:07
+T00611,reason_for_visit,Other disease of circulatory system,أمراض أخرى في الجهاز الدوري,أمراض تانية في الدورة الدموية / أمراض دورية تانية / أمراض دورية,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:07
+T00733,reason_for_visit,Laceration/cut of facial area,تمزق/جرح قطعي في منطقة الوجه,جرح في وشي / جرح في وشي / جرح في وشي,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:07
+T00439,reason_for_visit,Uterine and vaginal bleeding,نزيف رحمي ومهبلي,نزيف مهبلي / نزيف مهبلي / نزيف مهبلي,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:07
+T00779,reason_for_visit,"Violence, NOS",عنف، غير محدد,عنف / عنف / عنف,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:07
+T00270,reason_for_visit,Increased heartbeat,تسارع ضربات القلب,قلبي بيدق بسرعة / قلبي بيدق جامد / قلبي بيدق,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:07
+T00352,reason_for_visit,Toothache,ألم الأسنان,وجع سنان / سناني بتوجعني / سناني بتوجعني,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:07
+T00536,reason_for_visit,"Wrist pain, ache, soreness, discomfort",ألم أو وجع أو إيلام أو انزعاج في الرسغ,رسغي واجعني / رسغي واجعني / رسغي واجعني,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:07
+T00462,reason_for_visit,Discoloration or abnormal pigmentation,تغير لون الجلد أو تصبغ غير طبيعي,بقعة / تغير لون / جلدي باهت,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:39
+T00581,reason_for_visit,"Other endocrine, nutritional, metabolic and immunity diseases",أمراض أخرى في الغدد الصماء والتغذية والاستقلاب والمناعة,أمراض تانية في الغدد والصم والتغذية والاستقلاب والمناعة,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:39
+T00214,reason_for_visit,Rib pain,ألم في الضلوع,وجع في الضلوع / صدري بيوجعني,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:39
+T00453,reason_for_visit,Pain during pregnancy,ألم أثناء الحمل,وجع وقت الحمل / بطني بتوجعني,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:39
+T00217,reason_for_visit,Facial pain,ألم في الوجه,وجع في وشي / وشه بيوجعني,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:39
+T00802,reason_for_visit,For results of blood glucose tests,لمعرفة نتائج تحاليل سكر الدم,عشان نطلع نتيجة التحليل,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:39
+T00334,reason_for_visit,Flu,الإنفلونزا,إنفلونزا / برد,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:39
+T00407,reason_for_visit,Frequency and urgency of urination,كثرة التبول والإلحاح البولي,بتتبول كتير وبتحتاج على طول,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:39
+T00626,reason_for_visit,"Diseases of the esophagus, stomach, and duodenum",أمراض المريء والمعدة والاثني عشر,أمراض المريء والمعدة والاثنى عشر,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:39
+T00776,reason_for_visit,"Animal, human bite",عضة حيوان أو إنسان,عضة حيوان أو إنسان,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:39
+T00796,reason_for_visit,Adverse effect of drug abuse,تأثير ضار لتعاطي المخدرات,تأثير ضار للمخدرات,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:39
+T00199,reason_for_visit,General ill feeling,شعور عام بالمرض (توعك),حاسس تعبان / حاسس إن أنا تعبان,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:39
+T00582,reason_for_visit,Anemia,فقر الدم (أنيميا),فقر دم / أنيميا,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:51
+T00230,reason_for_visit,"Allergy, NOS",حساسية، غير محددة,حساسية / حساسية,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:51
+T00238,reason_for_visit,Behavioral disturbances,اضطرابات سلوكية,,check,eg_missing,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:51
+T00405,reason_for_visit,Blood in urine (hematuria),دم في البول (بيلة دموية),دم في البول / بول فيه دم,ok,,MBZUAI-Paris/Nile-Chat-4B,eg-v1,nilechat_eg_pilot,2026-11-21 13:29:51
