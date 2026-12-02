@@ -89,6 +89,46 @@ class AppLocalizationsEn extends AppLocalizations {
   String get backToHome => 'Back to home';
 
   @override
+  String get confirmAppBarTitle => 'Emergency';
+
+  @override
+  String get confirmQuestion => 'Is this a life-threatening emergency?';
+
+  @override
+  String get dangerSignsTitle => 'Call an ambulance immediately if the person:';
+
+  @override
+  String get dangerSignUnconscious => 'is unconscious or not responding';
+
+  @override
+  String get dangerSignBreathing =>
+      'is not breathing or is struggling to breathe';
+
+  @override
+  String get dangerSignChestPain => 'has severe chest pain';
+
+  @override
+  String get dangerSignBleeding => 'is bleeding heavily';
+
+  @override
+  String get dangerSignStroke =>
+      'has sudden face drooping, arm weakness or slurred speech';
+
+  @override
+  String get confirmOtherwise =>
+      'If not, describe how you feel to the NABD assistant. It will help connect you with a doctor.';
+
+  @override
+  String get talkToAssistant => 'Talk to the NABD assistant';
+
+  @override
+  String get assistantDisclaimer =>
+      'The assistant does not diagnose. If in doubt, call 123.';
+
+  @override
+  String get notNow => 'Not now';
+
+  @override
   String get callAmbulance => 'Call ambulance 123';
 
   @override

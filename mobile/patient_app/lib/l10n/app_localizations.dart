@@ -243,6 +243,78 @@ abstract class AppLocalizations {
   /// **'Back to home'**
   String get backToHome;
 
+  /// No description provided for @confirmAppBarTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Emergency'**
+  String get confirmAppBarTitle;
+
+  /// No description provided for @confirmQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Is this a life-threatening emergency?'**
+  String get confirmQuestion;
+
+  /// SAFETY-CRITICAL: this title and the dangerSign* list must be approved by the clinical reviewer.
+  ///
+  /// In en, this message translates to:
+  /// **'Call an ambulance immediately if the person:'**
+  String get dangerSignsTitle;
+
+  /// No description provided for @dangerSignUnconscious.
+  ///
+  /// In en, this message translates to:
+  /// **'is unconscious or not responding'**
+  String get dangerSignUnconscious;
+
+  /// No description provided for @dangerSignBreathing.
+  ///
+  /// In en, this message translates to:
+  /// **'is not breathing or is struggling to breathe'**
+  String get dangerSignBreathing;
+
+  /// No description provided for @dangerSignChestPain.
+  ///
+  /// In en, this message translates to:
+  /// **'has severe chest pain'**
+  String get dangerSignChestPain;
+
+  /// No description provided for @dangerSignBleeding.
+  ///
+  /// In en, this message translates to:
+  /// **'is bleeding heavily'**
+  String get dangerSignBleeding;
+
+  /// No description provided for @dangerSignStroke.
+  ///
+  /// In en, this message translates to:
+  /// **'has sudden face drooping, arm weakness or slurred speech'**
+  String get dangerSignStroke;
+
+  /// No description provided for @confirmOtherwise.
+  ///
+  /// In en, this message translates to:
+  /// **'If not, describe how you feel to the NABD assistant. It will help connect you with a doctor.'**
+  String get confirmOtherwise;
+
+  /// No description provided for @talkToAssistant.
+  ///
+  /// In en, this message translates to:
+  /// **'Talk to the NABD assistant'**
+  String get talkToAssistant;
+
+  /// No description provided for @assistantDisclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'The assistant does not diagnose. If in doubt, call 123.'**
+  String get assistantDisclaimer;
+
+  /// No description provided for @notNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Not now'**
+  String get notNow;
+
   /// Emergency button. 123 is Egypt's ambulance number; keep the number in every language.
   ///
   /// In en, this message translates to:

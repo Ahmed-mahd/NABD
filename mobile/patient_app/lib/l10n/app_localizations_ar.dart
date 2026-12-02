@@ -88,6 +88,45 @@ class AppLocalizationsAr extends AppLocalizations {
   String get backToHome => 'العودة إلى الرئيسية';
 
   @override
+  String get confirmAppBarTitle => 'طوارئ';
+
+  @override
+  String get confirmQuestion => 'هل هذه حالة طارئة تهدد الحياة؟';
+
+  @override
+  String get dangerSignsTitle => 'اتصل بالإسعاف فورًا إذا كان الشخص:';
+
+  @override
+  String get dangerSignUnconscious => 'فاقدًا للوعي أو لا يستجيب';
+
+  @override
+  String get dangerSignBreathing => 'لا يتنفس أو يتنفس بصعوبة شديدة';
+
+  @override
+  String get dangerSignChestPain => 'يعاني من ألم شديد في الصدر';
+
+  @override
+  String get dangerSignBleeding => 'ينزف بشدة';
+
+  @override
+  String get dangerSignStroke =>
+      'يعاني فجأة من ارتخاء في الوجه أو ضعف في الذراع أو صعوبة في الكلام';
+
+  @override
+  String get confirmOtherwise =>
+      'إن لم يكن كذلك، صِف ما تشعر به لمساعد نبض، وسيساعدك في التواصل مع طبيب.';
+
+  @override
+  String get talkToAssistant => 'تحدّث مع مساعد نبض';
+
+  @override
+  String get assistantDisclaimer =>
+      'المساعد لا يشخّص الحالات. إذا كنت في شك، اتصل بـ 123.';
+
+  @override
+  String get notNow => 'ليس الآن';
+
+  @override
   String get callAmbulance => 'اتصل بالإسعاف 123';
 
   @override
