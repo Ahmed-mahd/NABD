@@ -67,6 +67,28 @@ class AppLocalizationsEn extends AppLocalizations {
   String get nearbyHospitals => 'Nearby hospitals';
 
   @override
+  String get acceptedAppBarTitle => 'Doctor found';
+
+  @override
+  String get acceptedTitle => 'A doctor accepted your request';
+
+  @override
+  String get acceptedYourDoctor => 'Your doctor';
+
+  @override
+  String get acceptedNextStep =>
+      'The doctor will see you on a video call. Find a quiet place with a good internet connection.';
+
+  @override
+  String get startVideoConsultation => 'Start video consultation';
+
+  @override
+  String get requestNotFound => 'This request could not be found.';
+
+  @override
+  String get backToHome => 'Back to home';
+
+  @override
   String get callAmbulance => 'Call ambulance 123';
 
   @override

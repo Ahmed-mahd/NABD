@@ -66,6 +66,28 @@ class AppLocalizationsAr extends AppLocalizations {
   String get nearbyHospitals => 'أقرب المستشفيات';
 
   @override
+  String get acceptedAppBarTitle => 'تم العثور على طبيب';
+
+  @override
+  String get acceptedTitle => 'وافق طبيب على طلبك';
+
+  @override
+  String get acceptedYourDoctor => 'طبيبك';
+
+  @override
+  String get acceptedNextStep =>
+      'سيقابلك الطبيب في مكالمة فيديو. اختر مكانًا هادئًا واتصالًا جيدًا بالإنترنت.';
+
+  @override
+  String get startVideoConsultation => 'بدء الاستشارة بالفيديو';
+
+  @override
+  String get requestNotFound => 'تعذّر العثور على هذا الطلب.';
+
+  @override
+  String get backToHome => 'العودة إلى الرئيسية';
+
+  @override
   String get callAmbulance => 'اتصل بالإسعاف 123';
 
   @override

@@ -36,3 +36,4 @@ request_sent → searching (doctor declined, try the next one)
 2. Does `request_sent → searching` (doctor declined) happen automatically, and how many doctors are tried?
 3. Delivery: Firestore real-time document, or another mechanism? Depends on the backend decision.
 4. Who can set each status? (Security: the patient may only set `cancelled`.)
+5. Screen 13 shows only `doctor_name`. Should the accepted request also carry `doctor_id`, `specialty`, a photo URL and a `verified` flag (from Mark's doctor verification)? (Fadi, Mark)

@@ -26,7 +26,12 @@ class SearchingDoctorScreen extends ConsumerWidget {
     ref.listen(doctorSearchProvider(caseId), (previous, next) {
       switch (next.value?.status) {
         case EmergencyStatus.accepted:
-          context.go(AppScreen.doctorAccepted.path);
+          context.go(
+            Uri(
+              path: AppScreen.doctorAccepted.path,
+              queryParameters: {'requestId': next.requireValue.id},
+            ).toString(),
+          );
         case EmergencyStatus.cancelled:
           context.go(AppScreen.home.path);
         default:

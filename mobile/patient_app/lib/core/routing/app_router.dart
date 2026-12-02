@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../features/emergency/presentation/doctor_accepted_screen.dart';
 import '../../features/emergency/presentation/searching_doctor_screen.dart';
 import '../widgets/placeholder_screen.dart';
 import 'app_routes.dart';
@@ -73,6 +74,10 @@ Widget _buildScreen(AppScreen screen, GoRouterState state) {
         // must verify that the signed-in patient owns this case.
         // TODO(ali): remove the 'demo-case' default once screen 11 passes a real caseId.
         caseId: state.uri.queryParameters['caseId'] ?? 'demo-case',
+      ),
+    AppScreen.doctorAccepted => DoctorAcceptedScreen(
+        // SECURITY: untrusted input. The backend must verify the patient owns this request.
+        requestId: state.uri.queryParameters['requestId'],
       ),
     _ => PlaceholderScreen(screen: screen),
   };

@@ -31,6 +31,13 @@
   "noDoctorBody": "If this is an emergency, call an ambulance now or go to the nearest hospital.",
   "@noDoctorBody": { "description": "SAFETY-CRITICAL wording. Must be approved by the clinical reviewer." },
   "nearbyHospitals": "Nearby hospitals",
+  "acceptedAppBarTitle": "Doctor found",
+  "acceptedTitle": "A doctor accepted your request",
+  "acceptedYourDoctor": "Your doctor",
+  "acceptedNextStep": "The doctor will see you on a video call. Find a quiet place with a good internet connection.",
+  "startVideoConsultation": "Start video consultation",
+  "requestNotFound": "This request could not be found.",
+  "backToHome": "Back to home",
 
   "callAmbulance": "Call ambulance 123",
   "@callAmbulance": { "description": "Emergency button. 123 is Egypt's ambulance number; keep the number in every language." },

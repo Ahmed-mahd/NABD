@@ -201,6 +201,48 @@ abstract class AppLocalizations {
   /// **'Nearby hospitals'**
   String get nearbyHospitals;
 
+  /// No description provided for @acceptedAppBarTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Doctor found'**
+  String get acceptedAppBarTitle;
+
+  /// No description provided for @acceptedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'A doctor accepted your request'**
+  String get acceptedTitle;
+
+  /// No description provided for @acceptedYourDoctor.
+  ///
+  /// In en, this message translates to:
+  /// **'Your doctor'**
+  String get acceptedYourDoctor;
+
+  /// No description provided for @acceptedNextStep.
+  ///
+  /// In en, this message translates to:
+  /// **'The doctor will see you on a video call. Find a quiet place with a good internet connection.'**
+  String get acceptedNextStep;
+
+  /// No description provided for @startVideoConsultation.
+  ///
+  /// In en, this message translates to:
+  /// **'Start video consultation'**
+  String get startVideoConsultation;
+
+  /// No description provided for @requestNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This request could not be found.'**
+  String get requestNotFound;
+
+  /// No description provided for @backToHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to home'**
+  String get backToHome;
+
   /// Emergency button. 123 is Egypt's ambulance number; keep the number in every language.
   ///
   /// In en, this message translates to:

@@ -24,7 +24,9 @@ Widget _app(EmergencyRepository repository) {
       ),
       GoRoute(
         path: AppScreen.doctorAccepted.path,
-        builder: (_, _) => const Scaffold(body: Text('ACCEPTED SCREEN')),
+        builder: (_, state) => Scaffold(
+          body: Text('ACCEPTED ${state.uri.queryParameters['requestId']}'),
+        ),
       ),
       GoRoute(
         path: AppScreen.home.path,
@@ -85,7 +87,7 @@ void main() {
 
     await _advance(tester);
     await _advance(tester, const Duration(milliseconds: 500)); // page transition
-    expect(find.text('ACCEPTED SCREEN'), findsOneWidget);
+    expect(find.text('ACCEPTED mock-request-1'), findsOneWidget);
   });
 
   testWidgets('when no doctor accepts, shows hospitals and 123', (tester) async {

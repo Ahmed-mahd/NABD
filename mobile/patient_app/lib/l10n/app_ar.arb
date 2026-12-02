@@ -19,6 +19,13 @@
   "noDoctorTitle": "لا يوجد طبيب متاح الآن",
   "noDoctorBody": "إذا كانت حالتك طارئة، اتصل بالإسعاف الآن أو توجّه إلى أقرب مستشفى.",
   "nearbyHospitals": "أقرب المستشفيات",
+  "acceptedAppBarTitle": "تم العثور على طبيب",
+  "acceptedTitle": "وافق طبيب على طلبك",
+  "acceptedYourDoctor": "طبيبك",
+  "acceptedNextStep": "سيقابلك الطبيب في مكالمة فيديو. اختر مكانًا هادئًا واتصالًا جيدًا بالإنترنت.",
+  "startVideoConsultation": "بدء الاستشارة بالفيديو",
+  "requestNotFound": "تعذّر العثور على هذا الطلب.",
+  "backToHome": "العودة إلى الرئيسية",
 
   "callAmbulance": "اتصل بالإسعاف 123",
   "dialerUnavailableTitle": "تعذّر فتح تطبيق الهاتف",

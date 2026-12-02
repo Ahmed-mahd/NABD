@@ -7,7 +7,13 @@ import 'package:nabd_patient/l10n/locale_controller.dart';
 import 'package:nabd_patient/core/routing/app_router.dart';
 
 void main() {
-    test('screens after sign-in are nested under Home; sign-in screens are not', () {
+  test('the app defines exactly 26 screens with unique paths', () {
+    expect(AppScreen.values, hasLength(26));
+    final paths = AppScreen.values.map((s) => s.path).toSet();
+    expect(paths, hasLength(26));
+  });
+
+  test('screens after sign-in are nested under Home; sign-in screens are not', () {
     expect(AppScreen.home.isInsideHome, isFalse);
     expect(AppScreen.login.isInsideHome, isFalse);
     expect(AppScreen.searchingDoctor.isInsideHome, isTrue);
@@ -22,18 +28,16 @@ void main() {
     await tester.pumpAndSettle();
 
     final container = ProviderScope.containerOf(tester.element(find.byType(NabdApp)));
-    container.read(appRouterProvider).go(AppScreen.doctorAccepted.path);
+    final router = container.read(appRouterProvider);
+    String currentPath() => router.routerDelegate.currentConfiguration.uri.path;
+
+    router.go(AppScreen.doctorAccepted.path);
     await tester.pumpAndSettle();
-    expect(find.text('شاشة رقم 13'), findsOneWidget);
+    expect(currentPath(), AppScreen.doctorAccepted.path);
 
     await tester.binding.handlePopRoute(); // simulates the Android Back button
     await tester.pumpAndSettle();
-    expect(find.text('شاشة رقم 8'), findsOneWidget);
-  });
-  test('the app defines exactly 26 screens with unique paths', () {
-    expect(AppScreen.values, hasLength(26));
-    final paths = AppScreen.values.map((s) => s.path).toSet();
-    expect(paths, hasLength(26));
+    expect(currentPath(), AppScreen.home.path);
   });
 
   test('LocaleController starts in Arabic and toggles to English and back', () {
