@@ -7,6 +7,8 @@ import '../../features/emergency/presentation/doctor_accepted_screen.dart';
 import '../../features/emergency/presentation/emergency_confirmation_screen.dart';
 import '../../features/emergency/presentation/searching_doctor_screen.dart';
 import '../../features/home/presentation/home_screen.dart';
+import '../../features/vital_signs/presentation/keychain_pairing_screen.dart';
+import '../../features/vital_signs/presentation/keychain_status_screen.dart';
 import '../widgets/placeholder_screen.dart';
 import 'app_routes.dart';
 import 'dev_screen_index.dart';
@@ -83,6 +85,8 @@ Widget _buildScreen(AppScreen screen, GoRouterState state) {
         // SECURITY: untrusted input. The backend must verify the patient owns this request.
         requestId: state.uri.queryParameters['requestId'],
       ),
+    AppScreen.keychainPairing => const KeychainPairingScreen(),
+    AppScreen.keychainStatus => const KeychainStatusScreen(),
     _ => PlaceholderScreen(screen: screen),
   };
 }

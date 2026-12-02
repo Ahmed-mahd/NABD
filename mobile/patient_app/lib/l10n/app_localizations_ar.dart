@@ -170,6 +170,74 @@ class AppLocalizationsAr extends AppLocalizations {
   String get navProfile => 'الملف الشخصي والإعدادات';
 
   @override
+  String get keychainPairingTitle => 'ربط جهاز نبض';
+
+  @override
+  String get keychainPairingIntro => 'شغّل جهاز نبض وضعه بالقرب من هاتفك.';
+
+  @override
+  String get keychainSearching => 'جارٍ البحث عن الأجهزة القريبة…';
+
+  @override
+  String get keychainNoneFound =>
+      'لم يتم العثور على أي جهاز. تأكد من تشغيله وقربه من هاتفك.';
+
+  @override
+  String get keychainSearchAgain => 'البحث مرة أخرى';
+
+  @override
+  String get keychainConnect => 'ربط';
+
+  @override
+  String get keychainConnectFailed =>
+      'تعذّر الاتصال بالجهاز. يُرجى المحاولة مرة أخرى.';
+
+  @override
+  String get keychainPrototypeNote =>
+      'جهاز نبض نموذج أولي وليس جهازًا طبيًا معتمدًا. قراءاته للاطلاع فقط ولا تُغني عن فحص الطبيب.';
+
+  @override
+  String get keychainStatusTitle => 'الجهاز والعلامات الحيوية';
+
+  @override
+  String get keychainConnected => 'متصل';
+
+  @override
+  String get keychainNotConnected => 'الجهاز غير متصل';
+
+  @override
+  String get keychainConnectAction => 'ربط الجهاز';
+
+  @override
+  String get keychainDisconnect => 'قطع الاتصال';
+
+  @override
+  String get vitalHeartRate => 'نبض القلب';
+
+  @override
+  String get vitalOxygen => 'نسبة الأكسجين في الدم';
+
+  @override
+  String get vitalTemperature => 'درجة الحرارة';
+
+  @override
+  String get vitalNoContact => 'الحساس لا يلامس الجلد';
+
+  @override
+  String get vitalUnavailable => 'غير متوفر';
+
+  @override
+  String get vitalWaiting => 'في انتظار القراءات…';
+
+  @override
+  String vitalsUpdatedAt(String time) {
+    return 'آخر تحديث $time';
+  }
+
+  @override
+  String get unitBpm => 'نبضة/دقيقة';
+
+  @override
   String get callAmbulance => 'اتصل بالإسعاف 123';
 
   @override

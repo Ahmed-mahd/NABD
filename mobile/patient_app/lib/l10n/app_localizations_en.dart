@@ -173,6 +173,75 @@ class AppLocalizationsEn extends AppLocalizations {
   String get navProfile => 'Profile and settings';
 
   @override
+  String get keychainPairingTitle => 'Connect keychain';
+
+  @override
+  String get keychainPairingIntro =>
+      'Turn on your NABD keychain and keep it close to your phone.';
+
+  @override
+  String get keychainSearching => 'Searching for nearby devices…';
+
+  @override
+  String get keychainNoneFound =>
+      'No keychain found. Make sure it is turned on and close to your phone.';
+
+  @override
+  String get keychainSearchAgain => 'Search again';
+
+  @override
+  String get keychainConnect => 'Connect';
+
+  @override
+  String get keychainConnectFailed =>
+      'Couldn\'t connect to the keychain. Please try again.';
+
+  @override
+  String get keychainPrototypeNote =>
+      'The NABD keychain is a prototype, not a certified medical device. Its readings are for information only and do not replace a doctor\'s examination.';
+
+  @override
+  String get keychainStatusTitle => 'Keychain and vital signs';
+
+  @override
+  String get keychainConnected => 'Connected';
+
+  @override
+  String get keychainNotConnected => 'Keychain not connected';
+
+  @override
+  String get keychainConnectAction => 'Connect keychain';
+
+  @override
+  String get keychainDisconnect => 'Disconnect';
+
+  @override
+  String get vitalHeartRate => 'Heart rate';
+
+  @override
+  String get vitalOxygen => 'Blood oxygen (SpO₂)';
+
+  @override
+  String get vitalTemperature => 'Temperature';
+
+  @override
+  String get vitalNoContact => 'Sensor not touching the skin';
+
+  @override
+  String get vitalUnavailable => 'Not available';
+
+  @override
+  String get vitalWaiting => 'Waiting for readings…';
+
+  @override
+  String vitalsUpdatedAt(String time) {
+    return 'Updated at $time';
+  }
+
+  @override
+  String get unitBpm => 'bpm';
+
+  @override
   String get callAmbulance => 'Call ambulance 123';
 
   @override

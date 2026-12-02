@@ -399,6 +399,132 @@ abstract class AppLocalizations {
   /// **'Profile and settings'**
   String get navProfile;
 
+  /// No description provided for @keychainPairingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect keychain'**
+  String get keychainPairingTitle;
+
+  /// No description provided for @keychainPairingIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on your NABD keychain and keep it close to your phone.'**
+  String get keychainPairingIntro;
+
+  /// No description provided for @keychainSearching.
+  ///
+  /// In en, this message translates to:
+  /// **'Searching for nearby devices…'**
+  String get keychainSearching;
+
+  /// No description provided for @keychainNoneFound.
+  ///
+  /// In en, this message translates to:
+  /// **'No keychain found. Make sure it is turned on and close to your phone.'**
+  String get keychainNoneFound;
+
+  /// No description provided for @keychainSearchAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Search again'**
+  String get keychainSearchAgain;
+
+  /// No description provided for @keychainConnect.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect'**
+  String get keychainConnect;
+
+  /// No description provided for @keychainConnectFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t connect to the keychain. Please try again.'**
+  String get keychainConnectFailed;
+
+  /// SAFETY-CRITICAL: must be shown with every keychain reading. Wording to be approved by the clinical reviewer.
+  ///
+  /// In en, this message translates to:
+  /// **'The NABD keychain is a prototype, not a certified medical device. Its readings are for information only and do not replace a doctor\'s examination.'**
+  String get keychainPrototypeNote;
+
+  /// No description provided for @keychainStatusTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Keychain and vital signs'**
+  String get keychainStatusTitle;
+
+  /// No description provided for @keychainConnected.
+  ///
+  /// In en, this message translates to:
+  /// **'Connected'**
+  String get keychainConnected;
+
+  /// No description provided for @keychainNotConnected.
+  ///
+  /// In en, this message translates to:
+  /// **'Keychain not connected'**
+  String get keychainNotConnected;
+
+  /// No description provided for @keychainConnectAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect keychain'**
+  String get keychainConnectAction;
+
+  /// No description provided for @keychainDisconnect.
+  ///
+  /// In en, this message translates to:
+  /// **'Disconnect'**
+  String get keychainDisconnect;
+
+  /// No description provided for @vitalHeartRate.
+  ///
+  /// In en, this message translates to:
+  /// **'Heart rate'**
+  String get vitalHeartRate;
+
+  /// No description provided for @vitalOxygen.
+  ///
+  /// In en, this message translates to:
+  /// **'Blood oxygen (SpO₂)'**
+  String get vitalOxygen;
+
+  /// No description provided for @vitalTemperature.
+  ///
+  /// In en, this message translates to:
+  /// **'Temperature'**
+  String get vitalTemperature;
+
+  /// No description provided for @vitalNoContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Sensor not touching the skin'**
+  String get vitalNoContact;
+
+  /// No description provided for @vitalUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Not available'**
+  String get vitalUnavailable;
+
+  /// No description provided for @vitalWaiting.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for readings…'**
+  String get vitalWaiting;
+
+  /// When the latest keychain reading was taken.
+  ///
+  /// In en, this message translates to:
+  /// **'Updated at {time}'**
+  String vitalsUpdatedAt(String time);
+
+  /// Unit for heart rate: beats per minute.
+  ///
+  /// In en, this message translates to:
+  /// **'bpm'**
+  String get unitBpm;
+
   /// Emergency button. 123 is Egypt's ambulance number; keep the number in every language.
   ///
   /// In en, this message translates to:
