@@ -69,8 +69,14 @@ class AppLocalizationsAr extends AppLocalizations {
   String get callAmbulance => 'اتصل بالإسعاف 123';
 
   @override
-  String get callAmbulanceNotReady =>
-      'الاتصال المباشر قريبًا. يُرجى الاتصال بـ 123 من هاتفك الآن.';
+  String get dialerUnavailableTitle => 'تعذّر فتح تطبيق الهاتف';
+
+  @override
+  String get dialerUnavailableBody =>
+      'يُرجى الاتصال بالإسعاف بنفسك على هذا الرقم:';
+
+  @override
+  String get ok => 'حسنًا';
 
   @override
   String get somethingWentWrong => 'حدث خطأ ما';

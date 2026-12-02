@@ -207,11 +207,23 @@ abstract class AppLocalizations {
   /// **'Call ambulance 123'**
   String get callAmbulance;
 
-  /// No description provided for @callAmbulanceNotReady.
+  /// No description provided for @dialerUnavailableTitle.
   ///
   /// In en, this message translates to:
-  /// **'Direct calling is coming soon. Please dial 123 from your phone now.'**
-  String get callAmbulanceNotReady;
+  /// **'Couldn\'t open the phone app'**
+  String get dialerUnavailableTitle;
+
+  /// No description provided for @dialerUnavailableBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Please call the ambulance yourself on this number:'**
+  String get dialerUnavailableBody;
+
+  /// No description provided for @ok.
+  ///
+  /// In en, this message translates to:
+  /// **'OK'**
+  String get ok;
 
   /// No description provided for @somethingWentWrong.
   ///

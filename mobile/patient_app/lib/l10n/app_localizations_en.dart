@@ -70,8 +70,14 @@ class AppLocalizationsEn extends AppLocalizations {
   String get callAmbulance => 'Call ambulance 123';
 
   @override
-  String get callAmbulanceNotReady =>
-      'Direct calling is coming soon. Please dial 123 from your phone now.';
+  String get dialerUnavailableTitle => 'Couldn\'t open the phone app';
+
+  @override
+  String get dialerUnavailableBody =>
+      'Please call the ambulance yourself on this number:';
+
+  @override
+  String get ok => 'OK';
 
   @override
   String get somethingWentWrong => 'Something went wrong';

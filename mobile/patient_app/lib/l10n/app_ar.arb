@@ -21,7 +21,9 @@
   "nearbyHospitals": "أقرب المستشفيات",
 
   "callAmbulance": "اتصل بالإسعاف 123",
-  "callAmbulanceNotReady": "الاتصال المباشر قريبًا. يُرجى الاتصال بـ 123 من هاتفك الآن.",
+  "dialerUnavailableTitle": "تعذّر فتح تطبيق الهاتف",
+  "dialerUnavailableBody": "يُرجى الاتصال بالإسعاف بنفسك على هذا الرقم:",
+  "ok": "حسنًا",
 
   "somethingWentWrong": "حدث خطأ ما",
   "tryAgain": "حاول مرة أخرى"

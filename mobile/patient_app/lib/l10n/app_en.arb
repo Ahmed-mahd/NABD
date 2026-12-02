@@ -34,7 +34,9 @@
 
   "callAmbulance": "Call ambulance 123",
   "@callAmbulance": { "description": "Emergency button. 123 is Egypt's ambulance number; keep the number in every language." },
-  "callAmbulanceNotReady": "Direct calling is coming soon. Please dial 123 from your phone now.",
+  "dialerUnavailableTitle": "Couldn't open the phone app",
+  "dialerUnavailableBody": "Please call the ambulance yourself on this number:",
+  "ok": "OK",
 
   "somethingWentWrong": "Something went wrong",
   "tryAgain": "Try again"
