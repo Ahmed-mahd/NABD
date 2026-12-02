@@ -129,6 +129,50 @@ class AppLocalizationsEn extends AppLocalizations {
   String get notNow => 'Not now';
 
   @override
+  String get homeGreeting => 'Welcome to NABD';
+
+  @override
+  String get homeSubtitle => 'How can we help you today?';
+
+  @override
+  String get homeEmergencyTitle => 'I need medical help now';
+
+  @override
+  String get homeEmergencySubtitle =>
+      'Get connected to a doctor, or call an ambulance';
+
+  @override
+  String get homeKeychainTitle => 'NABD keychain';
+
+  @override
+  String get homeKeychainSubtitle =>
+      'Connect your device to share heart rate, oxygen and temperature';
+
+  @override
+  String get homeServicesTitle => 'Services';
+
+  @override
+  String get navDoctors => 'Doctors';
+
+  @override
+  String get navAppointments => 'Appointments';
+
+  @override
+  String get navMedicalRecords => 'Medical records';
+
+  @override
+  String get navPrescriptions => 'Prescriptions';
+
+  @override
+  String get navNearby => 'Nearby hospitals and pharmacies';
+
+  @override
+  String get navNotifications => 'Notifications';
+
+  @override
+  String get navProfile => 'Profile and settings';
+
+  @override
   String get callAmbulance => 'Call ambulance 123';
 
   @override

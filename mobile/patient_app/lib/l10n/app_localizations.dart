@@ -315,6 +315,90 @@ abstract class AppLocalizations {
   /// **'Not now'**
   String get notNow;
 
+  /// No description provided for @homeGreeting.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome to NABD'**
+  String get homeGreeting;
+
+  /// No description provided for @homeSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'How can we help you today?'**
+  String get homeSubtitle;
+
+  /// No description provided for @homeEmergencyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'I need medical help now'**
+  String get homeEmergencyTitle;
+
+  /// No description provided for @homeEmergencySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Get connected to a doctor, or call an ambulance'**
+  String get homeEmergencySubtitle;
+
+  /// No description provided for @homeKeychainTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'NABD keychain'**
+  String get homeKeychainTitle;
+
+  /// No description provided for @homeKeychainSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect your device to share heart rate, oxygen and temperature'**
+  String get homeKeychainSubtitle;
+
+  /// No description provided for @homeServicesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Services'**
+  String get homeServicesTitle;
+
+  /// No description provided for @navDoctors.
+  ///
+  /// In en, this message translates to:
+  /// **'Doctors'**
+  String get navDoctors;
+
+  /// No description provided for @navAppointments.
+  ///
+  /// In en, this message translates to:
+  /// **'Appointments'**
+  String get navAppointments;
+
+  /// No description provided for @navMedicalRecords.
+  ///
+  /// In en, this message translates to:
+  /// **'Medical records'**
+  String get navMedicalRecords;
+
+  /// No description provided for @navPrescriptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Prescriptions'**
+  String get navPrescriptions;
+
+  /// No description provided for @navNearby.
+  ///
+  /// In en, this message translates to:
+  /// **'Nearby hospitals and pharmacies'**
+  String get navNearby;
+
+  /// No description provided for @navNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get navNotifications;
+
+  /// No description provided for @navProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile and settings'**
+  String get navProfile;
+
   /// Emergency button. 123 is Egypt's ambulance number; keep the number in every language.
   ///
   /// In en, this message translates to:

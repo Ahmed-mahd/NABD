@@ -127,6 +127,49 @@ class AppLocalizationsAr extends AppLocalizations {
   String get notNow => 'ليس الآن';
 
   @override
+  String get homeGreeting => 'أهلًا بك في نبض';
+
+  @override
+  String get homeSubtitle => 'كيف يمكننا مساعدتك اليوم؟';
+
+  @override
+  String get homeEmergencyTitle => 'أحتاج مساعدة طبية الآن';
+
+  @override
+  String get homeEmergencySubtitle => 'تواصل مع طبيب أو اتصل بالإسعاف';
+
+  @override
+  String get homeKeychainTitle => 'جهاز نبض';
+
+  @override
+  String get homeKeychainSubtitle =>
+      'اربط جهازك لمشاركة نبض القلب والأكسجين ودرجة الحرارة';
+
+  @override
+  String get homeServicesTitle => 'الخدمات';
+
+  @override
+  String get navDoctors => 'الأطباء';
+
+  @override
+  String get navAppointments => 'المواعيد';
+
+  @override
+  String get navMedicalRecords => 'السجلات الطبية';
+
+  @override
+  String get navPrescriptions => 'الوصفات الطبية';
+
+  @override
+  String get navNearby => 'المستشفيات والصيدليات القريبة';
+
+  @override
+  String get navNotifications => 'الإشعارات';
+
+  @override
+  String get navProfile => 'الملف الشخصي والإعدادات';
+
+  @override
   String get callAmbulance => 'اتصل بالإسعاف 123';
 
   @override

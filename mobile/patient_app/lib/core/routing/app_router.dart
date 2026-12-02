@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../features/emergency/presentation/doctor_accepted_screen.dart';
 import '../../features/emergency/presentation/emergency_confirmation_screen.dart';
 import '../../features/emergency/presentation/searching_doctor_screen.dart';
+import '../../features/home/presentation/home_screen.dart';
 import '../widgets/placeholder_screen.dart';
 import 'app_routes.dart';
 import 'dev_screen_index.dart';
@@ -70,6 +71,7 @@ GoRoute _route(AppScreen screen, String path) {
 /// Real screens replace their placeholders here, one at a time.
 Widget _buildScreen(AppScreen screen, GoRouterState state) {
   return switch (screen) {
+    AppScreen.home => const HomeScreen(),
     AppScreen.emergencyConfirmation => const EmergencyConfirmationScreen(),
     AppScreen.searchingDoctor => SearchingDoctorScreen(
         // SECURITY: a caseId read from a URL is untrusted input. The backend
