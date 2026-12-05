@@ -97,13 +97,21 @@ def build_messages(batch, examples=None, mode="eg"):
 
 
 def parse(text, batch):
-    """Extract the JSON list; return {term_id: dict}."""
+    """Extract the JSON list; return {term_id: dict}.
+    Some models (observed with Qwen2.5) emit near-valid JSON with a stray brace or
+    similar slip; json_repair fixes these without silently inventing content."""
     m = re.search(r"\[.*\]", text, re.S)
     if not m:
         return {}
     try:
         data = json.loads(m.group(0))
     except json.JSONDecodeError:
+        try:
+            from json_repair import repair_json
+            data = json.loads(repair_json(m.group(0)))
+        except Exception:
+            return {}
+    if not isinstance(data, list):
         return {}
     ids = set(batch.term_id)
     return {d.get("id"): d for d in data if isinstance(d, dict) and d.get("id") in ids}
